@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:e4elbtctnfqocyfcml6h2lf7/app.bsky.labeler.service/self",
-  "cid": "bafyreiasura7llc4rhdwcljwglgefhmwoujbjiwk7aeqsevdnbddfjk6ry",
+  "cid": "bafyreig7aqt7647h2j4vgm5kaxu3aqzjup4zdwlgg7of2mjvkp4yhrrq2y",
   "creator": {
     "did": "did:plc:e4elbtctnfqocyfcml6h2lf7",
     "handle": "skywatch.blue",
@@ -20,10 +20,24 @@
     "description": "Independent Labeling Service | Not able to perform takedowns.\n\nNot associated with SkySentry.",
     "indexedAt": "2026-09-12T15:49:49.958Z"
   },
-  "indexedAt": "2026-11-14T17:28:45.256Z",
+  "indexedAt": "2026-11-28T15:12:34.646Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "listifications-user",
+        "locales": [
+          {
+            "description": "Applied to accounts which follow listifications.app",
+            "lang": "en",
+            "name": "Listifications User"
+          }
+        ],
+        "severity": "inform"
+      },
       {
         "adultOnly": false,
         "blurs": "content",
@@ -535,6 +549,7 @@
       "intolerance",
       "inverted-red-triangle",
       "low-quality-replies",
+      "listifications-user",
       "maga-trump",
       "nazi-symbolism",
       "platform-manipulation",

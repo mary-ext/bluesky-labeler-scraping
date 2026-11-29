@@ -1,0 +1,88 @@
+{
+  "uri": "at://did:plc:r6sagtrc3w4cfqvv7liwgsej/app.bsky.labeler.service/self",
+  "cid": "bafyreifc2o72pwpi2cpf5wvkyboa4ukfial5h736rqfg55qpdtlwjmn3ki",
+  "creator": {
+    "did": "did:plc:r6sagtrc3w4cfqvv7liwgsej",
+    "handle": "metronome-lab.bsky.social",
+    "displayName": "Metronome Like 🩷 Labeler",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:r6sagtrc3w4cfqvv7liwgsej/bafkreier2fshttaazxpilkwmuo5byytumpj4vadcdyhp2rx7hqquorqk54",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-11-22T14:09:27.949Z",
+    "description": "Labels accounts that behave like automation: machine-paced liking, bot waves, repost-only accounts, mention blasting. Behaviour, not intent. Same rules for every account; labels expire when the pattern stops. Wrong label? Report it here.",
+    "indexedAt": "2026-11-28T11:53:14.941Z"
+  },
+  "indexedAt": "2026-11-28T11:43:13.043Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "automated-liking",
+        "locales": [
+          {
+            "description": "Likes at a pace and around the clock no person keeps. Often a liking tool or a growth service.",
+            "lang": "en",
+            "name": "Automated liking"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bot-wave",
+        "locales": [
+          {
+            "description": "Created in a short burst of generated-looking accounts.",
+            "lang": "en",
+            "name": "Bot wave account"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "repost-only",
+        "locales": [
+          {
+            "description": "Reposts at a steady machine pace and posts nothing of its own.",
+            "lang": "en",
+            "name": "Repost-only account"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "mention-blast",
+        "locales": [
+          {
+            "description": "Mentions many unrelated accounts in a short time.",
+            "lang": "en",
+            "name": "Mention blasting"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "automated-liking",
+      "bot-wave",
+      "repost-only",
+      "mention-blast"
+    ]
+  }
+}

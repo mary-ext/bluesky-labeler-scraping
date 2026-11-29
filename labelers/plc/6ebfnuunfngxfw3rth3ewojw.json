@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:6ebfnuunfngxfw3rth3ewojw/app.bsky.labeler.service/self",
-  "cid": "bafyreieimfatikqfso3rh3abjvyltmnpsfzktod6ijrbvb4l6sgyy2sjg4",
+  "cid": "bafyreibpt5qsph22sgwzgmddarmemj6ss7oyc3xi7kn2qj3vvlo6scikzi",
   "creator": {
     "did": "did:plc:6ebfnuunfngxfw3rth3ewojw",
     "handle": "label.haus",
@@ -14,10 +14,10 @@
     },
     "labels": [],
     "createdAt": "2026-04-17T06:26:36.050Z",
-    "description": "NOTE: Work In Progress. Labels may be inaccurate",
-    "indexedAt": "2026-05-08T12:13:16.759Z"
+    "description": "opinionated automoderator",
+    "indexedAt": "2026-11-28T10:28:17.945Z"
   },
-  "indexedAt": "2026-11-20T10:26:52.042Z",
+  "indexedAt": "2026-11-28T20:30:45.148Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -28,7 +28,7 @@
         "identifier": "fucked-up-replyref",
         "locales": [
           {
-            "description": "This post has a fucked up replyRef",
+            "description": "This post has malformed metadata, indicative of a shoddily implemented client or bot",
             "lang": "en",
             "name": "Fucked up replyRef"
           }
@@ -42,7 +42,7 @@
         "identifier": "doesnt-know-how-replyrefs-work",
         "locales": [
           {
-            "description": "Has posted a fucked-up replyRef within the last 30 days",
+            "description": "Has posted with malformed metadata within the last 30 days, indicative of a shoddily implemented client or bot",
             "lang": "en",
             "name": "Has posts with fucked up replyRefs"
           }
@@ -202,6 +202,20 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "listifications-user",
+        "locales": [
+          {
+            "description": "Follows @listifications.app.",
+            "lang": "en",
+            "name": "Listifications user"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -217,7 +231,8 @@
       "followers-takendown-twenty",
       "followers-takendown-thirty",
       "followers-takendown-forty",
-      "followers-takendown-fifty"
+      "followers-takendown-fifty",
+      "listifications-user"
     ]
   }
 }

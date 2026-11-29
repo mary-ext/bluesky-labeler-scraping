@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:diitczh77g62vvea5fjbbz6b/app.bsky.labeler.service/self",
-  "cid": "bafyreicej4qz4a7qzrrnftsxhklxak2e4aelheyjccikcvfscusb6n2qba",
+  "cid": "bafyreihu2tapxev3g5uydb57uzqsv37mp3auim6mgyfqyosec4qq5pd37m",
   "creator": {
     "did": "did:plc:diitczh77g62vvea5fjbbz6b",
     "handle": "nyt-labeler-dev.bsky.social",
@@ -25,7 +25,7 @@
     "description": "This labeler will add annotations to any skeet that contains a link to a NY Times article. It will add what section of the paper it is from and sometimes also the author, so you can tell if you are about to click into a hellscape before you do it.",
     "indexedAt": "2026-10-27T02:58:13.775Z"
   },
-  "indexedAt": "2026-11-27T07:01:24.347Z",
+  "indexedAt": "2026-11-28T07:01:14.255Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -1488,6 +1488,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "mack-liederman",
+        "locales": [
+          {
+            "description": "Articles authored by Mack Liederman for The New York Times",
+            "lang": "en",
+            "name": "Mack Liederman"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "ann-e-marimow",
         "locales": [
           {
@@ -1514,12 +1527,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "mack-liederman",
+        "identifier": "luke-broadwater",
         "locales": [
           {
-            "description": "Articles authored by Mack Liederman for The New York Times",
+            "description": "Articles authored by Luke Broadwater for The New York Times",
             "lang": "en",
-            "name": "Mack Liederman"
+            "name": "Luke Broadwater"
           }
         ],
         "severity": "inform"
@@ -1533,19 +1546,6 @@
             "description": "Articles authored by Devlin Barrett for The New York Times",
             "lang": "en",
             "name": "Devlin Barrett"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "luke-broadwater",
-        "locales": [
-          {
-            "description": "Articles authored by Luke Broadwater for The New York Times",
-            "lang": "en",
-            "name": "Luke Broadwater"
           }
         ],
         "severity": "inform"
@@ -1748,6 +1748,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "carl-hulse",
+        "locales": [
+          {
+            "description": "Articles authored by Carl Hulse for The New York Times",
+            "lang": "en",
+            "name": "Carl Hulse"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "karoun-demirjian",
         "locales": [
           {
@@ -1806,19 +1819,6 @@
             "description": "Articles authored by Abbie VanSickle for The New York Times",
             "lang": "en",
             "name": "Abbie VanSickle"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "carl-hulse",
-        "locales": [
-          {
-            "description": "Articles authored by Carl Hulse for The New York Times",
-            "lang": "en",
-            "name": "Carl Hulse"
           }
         ],
         "severity": "inform"
@@ -2307,12 +2307,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "michelle-goldberg",
+        "identifier": "michael-crowley",
         "locales": [
           {
-            "description": "Articles authored by Michelle Goldberg for The New York Times",
+            "description": "Articles authored by Michael Crowley for The New York Times",
             "lang": "en",
-            "name": "Michelle Goldberg"
+            "name": "Michael Crowley"
           }
         ],
         "severity": "inform"
@@ -2320,12 +2320,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "michael-crowley",
+        "identifier": "michelle-goldberg",
         "locales": [
           {
-            "description": "Articles authored by Michael Crowley for The New York Times",
+            "description": "Articles authored by Michelle Goldberg for The New York Times",
             "lang": "en",
-            "name": "Michael Crowley"
+            "name": "Michelle Goldberg"
           }
         ],
         "severity": "inform"
@@ -3022,6 +3022,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "elizabeth-williamson",
+        "locales": [
+          {
+            "description": "Articles authored by Elizabeth Williamson for The New York Times",
+            "lang": "en",
+            "name": "Elizabeth Williamson"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "matt-zdun",
         "locales": [
           {
@@ -3067,19 +3080,6 @@
             "description": "Articles authored by Sharon LaFraniere for The New York Times",
             "lang": "en",
             "name": "Sharon LaFraniere"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "elizabeth-williamson",
-        "locales": [
-          {
-            "description": "Articles authored by Elizabeth Williamson for The New York Times",
-            "lang": "en",
-            "name": "Elizabeth Williamson"
           }
         ],
         "severity": "inform"
@@ -6201,11 +6201,11 @@
       "john-yoon",
       "jess-bidgood",
       "michael-gold",
+      "mack-liederman",
       "ann-e-marimow",
       "emily-davies",
-      "mack-liederman",
-      "devlin-barrett",
       "luke-broadwater",
+      "devlin-barrett",
       "hamed-aleaziz",
       "farnaz-fassihi",
       "kellen-browning",
@@ -6221,12 +6221,12 @@
       "edward-wong",
       "erica-l-green",
       "david-ovalle",
+      "carl-hulse",
       "karoun-demirjian",
       "tony-romm",
       "chris-cameron",
       "david-french",
       "abbie-vansickle",
-      "carl-hulse",
       "jenna-russell",
       "john-ismay",
       "nick-corasaniti",
@@ -6264,8 +6264,8 @@
       "adam-liptak",
       "campbell-robertson",
       "jessica-grose",
-      "michelle-goldberg",
       "michael-crowley",
+      "michelle-goldberg",
       "sheryl-gay-stolberg",
       "olivia-diaz",
       "caroline-soler",
@@ -6319,11 +6319,11 @@
       "carlos-lozada",
       "derek-arthur",
       "kenneth-p-vogel",
+      "elizabeth-williamson",
       "matt-zdun",
       "natasha-sarin",
       "nicholas-nehamas",
       "sharon-lafraniere",
-      "elizabeth-williamson",
       "new-york-times-opinion",
       "tressie-mcmillan-cottom",
       "alexandra-berzon",
