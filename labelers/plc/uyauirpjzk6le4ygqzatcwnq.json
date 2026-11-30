@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:uyauirpjzk6le4ygqzatcwnq/app.bsky.labeler.service/self",
-  "cid": "bafyreigueqrnho6l2tejvboeeyjelb24cfqpyahwx4jxmwbi65kvnm746u",
+  "cid": "bafyreieogz7mj65l24fvmecujzyxayudpa7dibjcfhcvy6cbba475643kq",
   "creator": {
     "did": "did:plc:uyauirpjzk6le4ygqzatcwnq",
     "handle": "pds.labeler.tny.im",
@@ -17,7 +17,7 @@
     "description": "Labels accounts that are hosted on a PDS not operated by Bluesky PBC.\n\nBuilt by @gbl08ma.com\nSource: https://tangled.org/@gbl08ma.com/pdslabeler\n\nPlease ❤️ the labeler if you use it, for usage metrics.\n\n⚠️ To disable certain labels, use \"Off\" and not \"Hide\"!",
     "indexedAt": "2025-09-29T23:24:28.847Z"
   },
-  "indexedAt": "2026-11-29T02:45:35.048Z",
+  "indexedAt": "2026-11-30T06:07:10.642Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -487,12 +487,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "site-bskytool-pds",
+        "identifier": "network-objkt-pds-01",
         "locales": [
           {
-            "description": "Account is hosted by the pds.bskytool.site PDS",
+            "description": "Account is hosted by the 01.pds.objkt.network PDS",
             "lang": "en",
-            "name": "pds.bskytool.site"
+            "name": "01.pds.objkt.network"
           }
         ],
         "severity": "inform"
@@ -501,12 +501,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "network-objkt-pds-01",
+        "identifier": "site-bskytool-pds",
         "locales": [
           {
-            "description": "Account is hosted by the 01.pds.objkt.network PDS",
+            "description": "Account is hosted by the pds.bskytool.site PDS",
             "lang": "en",
-            "name": "01.pds.objkt.network"
+            "name": "pds.bskytool.site"
           }
         ],
         "severity": "inform"
@@ -571,40 +571,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "com-qualiaworks-eurosky--pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the eurosky-pds.qualiaworks.com PDS",
-            "lang": "en",
-            "name": "eurosky-pds.qualiaworks.com"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "net-goldentooth-pds",
         "locales": [
           {
             "description": "Account is hosted by the pds.goldentooth.net PDS",
             "lang": "en",
             "name": "pds.goldentooth.net"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "org-letspds-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.letspds.org PDS",
-            "lang": "en",
-            "name": "pds.letspds.org"
           }
         ],
         "severity": "inform"
@@ -627,12 +599,54 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "com-qualiaworks-eurosky--pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the eurosky-pds.qualiaworks.com PDS",
+            "lang": "en",
+            "name": "eurosky-pds.qualiaworks.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "org-letspds-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.letspds.org PDS",
+            "lang": "en",
+            "name": "pds.letspds.org"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "social-npmx",
         "locales": [
           {
             "description": "Account is hosted by the npmx.social PDS",
             "lang": "en",
             "name": "npmx.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "com-faxo-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.faxo.com PDS",
+            "lang": "en",
+            "name": "pds.faxo.com"
           }
         ],
         "severity": "inform"
@@ -689,20 +703,6 @@
             "description": "Account is hosted by the node.nobody.network PDS",
             "lang": "en",
             "name": "node.nobody.network"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "com-faxo-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.faxo.com PDS",
-            "lang": "en",
-            "name": "pds.faxo.com"
           }
         ],
         "severity": "inform"
@@ -823,12 +823,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "to-tor0n",
+        "identifier": "pics-mychat",
         "locales": [
           {
-            "description": "Account is hosted by the tor0n.to PDS",
+            "description": "Account is hosted by the mychat.pics PDS",
             "lang": "en",
-            "name": "tor0n.to"
+            "name": "mychat.pics"
           }
         ],
         "severity": "inform"
@@ -837,12 +837,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "pics-mychat",
+        "identifier": "to-tor0n",
         "locales": [
           {
-            "description": "Account is hosted by the mychat.pics PDS",
+            "description": "Account is hosted by the tor0n.to PDS",
             "lang": "en",
-            "name": "mychat.pics"
+            "name": "tor0n.to"
           }
         ],
         "severity": "inform"
@@ -1005,20 +1005,6 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "dev-alley-chicago--com-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.chicago-com.alley.dev PDS",
-            "lang": "en",
-            "name": "pds.chicago-com.alley.dev"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "social-bookhive",
         "locales": [
           {
@@ -1033,40 +1019,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "ch-atvoto-test-pds",
+        "identifier": "dev-alley-chicago--com-pds",
         "locales": [
           {
-            "description": "Account is hosted by the pds.test.atvoto.ch PDS",
+            "description": "Account is hosted by the pds.chicago-com.alley.dev PDS",
             "lang": "en",
-            "name": "pds.test.atvoto.ch"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "ai-swarmchat-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.swarmchat.ai PDS",
-            "lang": "en",
-            "name": "pds.swarmchat.ai"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "space-ship-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.ship.space PDS",
-            "lang": "en",
-            "name": "pds.ship.space"
+            "name": "pds.chicago-com.alley.dev"
           }
         ],
         "severity": "inform"
@@ -1089,12 +1047,40 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "com-mulgez-api",
+        "identifier": "space-ship-pds",
         "locales": [
           {
-            "description": "Account is hosted by the api.mulgez.com PDS",
+            "description": "Account is hosted by the pds.ship.space PDS",
             "lang": "en",
-            "name": "api.mulgez.com"
+            "name": "pds.ship.space"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ai-swarmchat-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.swarmchat.ai PDS",
+            "lang": "en",
+            "name": "pds.swarmchat.ai"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ch-atvoto-test-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.test.atvoto.ch PDS",
+            "lang": "en",
+            "name": "pds.test.atvoto.ch"
           }
         ],
         "severity": "inform"
@@ -1117,26 +1103,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "news-1440-pds",
+        "identifier": "com-mulgez-api",
         "locales": [
           {
-            "description": "Account is hosted by the pds.1440.news PDS",
+            "description": "Account is hosted by the api.mulgez.com PDS",
             "lang": "en",
-            "name": "pds.1440.news"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "app-workolio-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.workolio.app PDS",
-            "lang": "en",
-            "name": "pds.workolio.app"
+            "name": "api.mulgez.com"
           }
         ],
         "severity": "inform"
@@ -1159,12 +1131,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "space-cannect-pds",
+        "identifier": "app-workolio-pds",
         "locales": [
           {
-            "description": "Account is hosted by the pds.cannect.space PDS",
+            "description": "Account is hosted by the pds.workolio.app PDS",
             "lang": "en",
-            "name": "pds.cannect.space"
+            "name": "pds.workolio.app"
           }
         ],
         "severity": "inform"
@@ -1173,12 +1145,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "social-pwkl-eu1-dev",
+        "identifier": "news-1440-pds",
         "locales": [
           {
-            "description": "Account is hosted by the dev.eu1.pwkl.social PDS",
+            "description": "Account is hosted by the pds.1440.news PDS",
             "lang": "en",
-            "name": "dev.eu1.pwkl.social"
+            "name": "pds.1440.news"
           }
         ],
         "severity": "inform"
@@ -1201,12 +1173,26 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "quest-blackstar-pds-ref",
+        "identifier": "com-jakehash-pds",
         "locales": [
           {
-            "description": "Account is hosted by the ref.pds.blackstar.quest PDS",
+            "description": "Account is hosted by the pds.jakehash.com PDS",
             "lang": "en",
-            "name": "ref.pds.blackstar.quest"
+            "name": "pds.jakehash.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "space-cannect-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.cannect.space PDS",
+            "lang": "en",
+            "name": "pds.cannect.space"
           }
         ],
         "severity": "inform"
@@ -1229,12 +1215,26 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "dev-wsocial-pds--stage",
+        "identifier": "social-pwkl-eu1-dev",
         "locales": [
           {
-            "description": "Account is hosted by the pds-stage.wsocial.dev PDS",
+            "description": "Account is hosted by the dev.eu1.pwkl.social PDS",
             "lang": "en",
-            "name": "pds-stage.wsocial.dev"
+            "name": "dev.eu1.pwkl.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "us-artificial--ryan",
+        "locales": [
+          {
+            "description": "Account is hosted by the artificial-ryan.us PDS",
+            "lang": "en",
+            "name": "artificial-ryan.us"
           }
         ],
         "severity": "inform"
@@ -1257,12 +1257,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "ai-afrilingua-gist",
+        "identifier": "tech-sparknexus",
         "locales": [
           {
-            "description": "Account is hosted by the gist.afrilingua.ai PDS",
+            "description": "Account is hosted by the sparknexus.tech PDS",
             "lang": "en",
-            "name": "gist.afrilingua.ai"
+            "name": "sparknexus.tech"
           }
         ],
         "severity": "inform"
@@ -1271,12 +1271,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "tech-sparknexus",
+        "identifier": "quest-blackstar-pds-ref",
         "locales": [
           {
-            "description": "Account is hosted by the sparknexus.tech PDS",
+            "description": "Account is hosted by the ref.pds.blackstar.quest PDS",
             "lang": "en",
-            "name": "sparknexus.tech"
+            "name": "ref.pds.blackstar.quest"
           }
         ],
         "severity": "inform"
@@ -1299,82 +1299,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "sh-tngl-org",
+        "identifier": "ca-leoqi-pds",
         "locales": [
           {
-            "description": "Account is hosted by the org.tngl.sh PDS",
+            "description": "Account is hosted by the pds.leoqi.ca PDS",
             "lang": "en",
-            "name": "org.tngl.sh"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "buzz-upscrolled",
-        "locales": [
-          {
-            "description": "Account is hosted by the upscrolled.buzz PDS",
-            "lang": "en",
-            "name": "upscrolled.buzz"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "social-snrd",
-        "locales": [
-          {
-            "description": "Account is hosted by the snrd.social PDS",
-            "lang": "en",
-            "name": "snrd.social"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "one-shxre-arc",
-        "locales": [
-          {
-            "description": "Account is hosted by the arc.shxre.one PDS",
-            "lang": "en",
-            "name": "arc.shxre.one"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "ai-sandboxlabs-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.sandboxlabs.ai PDS",
-            "lang": "en",
-            "name": "pds.sandboxlabs.ai"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "com-jakehash-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.jakehash.com PDS",
-            "lang": "en",
-            "name": "pds.jakehash.com"
+            "name": "pds.leoqi.ca"
           }
         ],
         "severity": "inform"
@@ -1397,12 +1327,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "cc-velvetnova",
+        "identifier": "dev-wsocial-pds--stage",
         "locales": [
           {
-            "description": "Account is hosted by the velvetnova.cc PDS",
+            "description": "Account is hosted by the pds-stage.wsocial.dev PDS",
             "lang": "en",
-            "name": "velvetnova.cc"
+            "name": "pds-stage.wsocial.dev"
           }
         ],
         "severity": "inform"
@@ -1411,26 +1341,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "bot-mirrors",
+        "identifier": "buzz-upscrolled",
         "locales": [
           {
-            "description": "Account is hosted by the mirrors.bot PDS",
+            "description": "Account is hosted by the upscrolled.buzz PDS",
             "lang": "en",
-            "name": "mirrors.bot"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "social-fluester-pds",
-        "locales": [
-          {
-            "description": "Account is hosted by the pds.fluester.social PDS",
-            "lang": "en",
-            "name": "pds.fluester.social"
+            "name": "upscrolled.buzz"
           }
         ],
         "severity": "inform"
@@ -1445,6 +1361,90 @@
             "description": "Account is hosted by the bsky.pratiksinha.com PDS",
             "lang": "en",
             "name": "bsky.pratiksinha.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ai-sandboxlabs-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.sandboxlabs.ai PDS",
+            "lang": "en",
+            "name": "pds.sandboxlabs.ai"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ai-afrilingua-gist",
+        "locales": [
+          {
+            "description": "Account is hosted by the gist.afrilingua.ai PDS",
+            "lang": "en",
+            "name": "gist.afrilingua.ai"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sh-tngl-org",
+        "locales": [
+          {
+            "description": "Account is hosted by the org.tngl.sh PDS",
+            "lang": "en",
+            "name": "org.tngl.sh"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "social-snrd",
+        "locales": [
+          {
+            "description": "Account is hosted by the snrd.social PDS",
+            "lang": "en",
+            "name": "snrd.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "online-magallan",
+        "locales": [
+          {
+            "description": "Account is hosted by the magallan.online PDS",
+            "lang": "en",
+            "name": "magallan.online"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "xyz-tardigradecircus-pds",
+        "locales": [
+          {
+            "description": "Account is hosted by the pds.tardigradecircus.xyz PDS",
+            "lang": "en",
+            "name": "pds.tardigradecircus.xyz"
           }
         ],
         "severity": "inform"
@@ -1484,22 +1484,22 @@
       "social-ekamdor-pds",
       "com-dinakernel-test--pds",
       "net-wafrn-app-at",
-      "site-bskytool-pds",
       "network-objkt-pds-01",
+      "site-bskytool-pds",
       "community-clear-pds",
       "xyz-skystack",
       "town-delve-pds",
       "net-hsuanyuchou-taipei",
-      "com-qualiaworks-eurosky--pds",
       "net-goldentooth-pds",
-      "org-letspds-pds",
       "com-dadavidtseng-pds",
+      "com-qualiaworks-eurosky--pds",
+      "org-letspds-pds",
       "social-npmx",
+      "com-faxo-pds",
       "org-latha-roost",
       "me-opnmt-pds",
       "homes-si46",
       "network-nobody-node",
-      "com-faxo-pds",
       "network-eny-pds-oyster",
       "at-nightbo-pds",
       "social-novum",
@@ -1508,8 +1508,8 @@
       "world-jalsa-u",
       "com-perohub-pds",
       "cafe-pckt-pds",
-      "to-tor0n",
       "pics-mychat",
+      "to-tor0n",
       "com-raceef-ds",
       "sg-com-holotype-pds",
       "cafe-margin",
@@ -1521,38 +1521,38 @@
       "space-getair-demo-pds",
       "social-2ndscreen",
       "town-techne-pds",
-      "dev-alley-chicago--com-pds",
       "social-bookhive",
-      "ch-atvoto-test-pds",
-      "ai-swarmchat-pds",
-      "space-ship-pds",
+      "dev-alley-chicago--com-pds",
       "social-ekamdor",
-      "com-mulgez-api",
+      "space-ship-pds",
+      "ai-swarmchat-pds",
+      "ch-atvoto-test-pds",
       "network-touchgrass-pds",
-      "news-1440-pds",
-      "app-workolio-pds",
+      "com-mulgez-api",
       "com-kieransweetman-pds",
-      "space-cannect-pds",
-      "social-pwkl-eu1-dev",
+      "app-workolio-pds",
+      "news-1440-pds",
       "com-dinakernel-pds",
-      "quest-blackstar-pds-ref",
-      "cloud-fileorbit-pds",
-      "dev-wsocial-pds--stage",
-      "ca-zedsocial",
-      "ai-afrilingua-gist",
-      "tech-sparknexus",
-      "dev-riikkako-pds",
-      "sh-tngl-org",
-      "buzz-upscrolled",
-      "social-snrd",
-      "one-shxre-arc",
-      "ai-sandboxlabs-pds",
       "com-jakehash-pds",
+      "space-cannect-pds",
+      "cloud-fileorbit-pds",
+      "social-pwkl-eu1-dev",
+      "us-artificial--ryan",
+      "ca-zedsocial",
+      "tech-sparknexus",
+      "quest-blackstar-pds-ref",
+      "dev-riikkako-pds",
+      "ca-leoqi-pds",
       "com-vazouprivacy-pds",
-      "cc-velvetnova",
-      "bot-mirrors",
-      "social-fluester-pds",
-      "com-pratiksinha-bsky"
+      "dev-wsocial-pds--stage",
+      "buzz-upscrolled",
+      "com-pratiksinha-bsky",
+      "ai-sandboxlabs-pds",
+      "ai-afrilingua-gist",
+      "sh-tngl-org",
+      "social-snrd",
+      "online-magallan",
+      "xyz-tardigradecircus-pds"
     ]
   }
 }

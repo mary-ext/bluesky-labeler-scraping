@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:diitczh77g62vvea5fjbbz6b/app.bsky.labeler.service/self",
-  "cid": "bafyreihu2tapxev3g5uydb57uzqsv37mp3auim6mgyfqyosec4qq5pd37m",
+  "cid": "bafyreifzagterd4jgisle35clftpactbzy4nhlf4gzfk57i3gjcix3hx7e",
   "creator": {
     "did": "did:plc:diitczh77g62vvea5fjbbz6b",
     "handle": "nyt-labeler-dev.bsky.social",
@@ -25,7 +25,7 @@
     "description": "This labeler will add annotations to any skeet that contains a link to a NY Times article. It will add what section of the paper it is from and sometimes also the author, so you can tell if you are about to click into a hellscape before you do it.",
     "indexedAt": "2026-10-27T02:58:13.775Z"
   },
-  "indexedAt": "2026-11-28T07:01:14.255Z",
+  "indexedAt": "2026-11-29T07:01:12.153Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -1449,6 +1449,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "mack-liederman",
+        "locales": [
+          {
+            "description": "Articles authored by Mack Liederman for The New York Times",
+            "lang": "en",
+            "name": "Mack Liederman"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "john-yoon",
         "locales": [
           {
@@ -1481,19 +1494,6 @@
             "description": "Articles authored by Michael Gold for The New York Times",
             "lang": "en",
             "name": "Michael Gold"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "mack-liederman",
-        "locales": [
-          {
-            "description": "Articles authored by Mack Liederman for The New York Times",
-            "lang": "en",
-            "name": "Mack Liederman"
           }
         ],
         "severity": "inform"
@@ -1605,12 +1605,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "robert-jimison",
+        "identifier": "anna-griffin",
         "locales": [
           {
-            "description": "Articles authored by Robert Jimison for The New York Times",
+            "description": "Articles authored by Anna Griffin for The New York Times",
             "lang": "en",
-            "name": "Robert Jimison"
+            "name": "Anna Griffin"
           }
         ],
         "severity": "inform"
@@ -1618,12 +1618,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "anna-griffin",
+        "identifier": "robert-jimison",
         "locales": [
           {
-            "description": "Articles authored by Anna Griffin for The New York Times",
+            "description": "Articles authored by Robert Jimison for The New York Times",
             "lang": "en",
-            "name": "Anna Griffin"
+            "name": "Robert Jimison"
           }
         ],
         "severity": "inform"
@@ -1930,12 +1930,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "j-david-goodman",
+        "identifier": "mark-walker",
         "locales": [
           {
-            "description": "Articles authored by J. David Goodman for The New York Times",
+            "description": "Articles authored by Mark Walker for The New York Times",
             "lang": "en",
-            "name": "J. David Goodman"
+            "name": "Mark Walker"
           }
         ],
         "severity": "inform"
@@ -1943,12 +1943,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "mark-walker",
+        "identifier": "j-david-goodman",
         "locales": [
           {
-            "description": "Articles authored by Mark Walker for The New York Times",
+            "description": "Articles authored by J. David Goodman for The New York Times",
             "lang": "en",
-            "name": "Mark Walker"
+            "name": "J. David Goodman"
           }
         ],
         "severity": "inform"
@@ -2398,6 +2398,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "nicholas-kristof",
+        "locales": [
+          {
+            "description": "Articles authored by Nicholas Kristof for The New York Times",
+            "lang": "en",
+            "name": "Nicholas Kristof"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "adam-sella",
         "locales": [
           {
@@ -2430,19 +2443,6 @@
             "description": "Articles authored by Michelle Cottle for The New York Times",
             "lang": "en",
             "name": "Michelle Cottle"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "nicholas-kristof",
-        "locales": [
-          {
-            "description": "Articles authored by Nicholas Kristof for The New York Times",
-            "lang": "en",
-            "name": "Nicholas Kristof"
           }
         ],
         "severity": "inform"
@@ -3340,6 +3340,19 @@
             "description": "Articles authored by Emily Holzknecht for The New York Times",
             "lang": "en",
             "name": "Emily Holzknecht"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "jason-deparle",
+        "locales": [
+          {
+            "description": "Articles authored by Jason DeParle for The New York Times",
+            "lang": "en",
+            "name": "Jason DeParle"
           }
         ],
         "severity": "inform"
@@ -4523,19 +4536,6 @@
             "description": "Articles authored by Jared Bernstein for The New York Times",
             "lang": "en",
             "name": "Jared Bernstein"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "jason-deparle",
-        "locales": [
-          {
-            "description": "Articles authored by Jason DeParle for The New York Times",
-            "lang": "en",
-            "name": "Jason DeParle"
           }
         ],
         "severity": "inform"
@@ -6198,10 +6198,10 @@
       "dustin-volz",
       "zolan-kanno-youngs",
       "emily-cochrane",
+      "mack-liederman",
       "john-yoon",
       "jess-bidgood",
       "michael-gold",
-      "mack-liederman",
       "ann-e-marimow",
       "emily-davies",
       "luke-broadwater",
@@ -6210,8 +6210,8 @@
       "farnaz-fassihi",
       "kellen-browning",
       "neil-vigdor",
-      "robert-jimison",
       "anna-griffin",
+      "robert-jimison",
       "lisa-lerer",
       "zach-montague",
       "annie-karni",
@@ -6235,8 +6235,8 @@
       "glenn-thrush",
       "ruth-igielnik",
       "alan-rappeport",
-      "j-david-goodman",
       "mark-walker",
+      "j-david-goodman",
       "jamelle-bouie",
       "bret-stephens",
       "ernesto-londono",
@@ -6271,10 +6271,10 @@
       "caroline-soler",
       "jazmine-ulloa",
       "katie-glueck",
+      "nicholas-kristof",
       "adam-sella",
       "jennifer-medina",
       "michelle-cottle",
-      "nicholas-kristof",
       "anatoly-kurmanaev",
       "ross-douthat",
       "sarah-kliff",
@@ -6344,6 +6344,7 @@
       "kristen-soltis-anderson",
       "m-gessen",
       "emily-holzknecht",
+      "jason-deparle",
       "robin-givhan",
       "sharon-waxman",
       "alex-kent",
@@ -6435,7 +6436,6 @@
       "jan-hoffman",
       "jan-ransom",
       "jared-bernstein",
-      "jason-deparle",
       "jeanna-smialek",
       "jeff-coller",
       "jeffrey-gettleman",

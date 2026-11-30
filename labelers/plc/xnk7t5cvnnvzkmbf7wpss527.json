@@ -1,11 +1,11 @@
 {
   "uri": "at://did:plc:xnk7t5cvnnvzkmbf7wpss527/app.bsky.labeler.service/self",
-  "cid": "bafyreifmzthuqt7fusky3c3lmt5vsu225mb4ut7khqwhafl7wo3zz2ffje",
+  "cid": "bafyreic3vs72ddic3t4rjb6t7uzasspxt4pce2mlm6jl5apd64b4bnszda",
   "creator": {
     "did": "did:plc:xnk7t5cvnnvzkmbf7wpss527",
     "handle": "moderation.plyr.fm",
     "displayName": "plyr.fm moderation",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xnk7t5cvnnvzkmbf7wpss527/bafkreiho4droacufh52ooa3ofdp4btcy5iqapjjlmufcykcs7zwone2gvm",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xnk7t5cvnnvzkmbf7wpss527/bafkreiea5elcsgmohjzb2bkznw52vzhivjodfujlt4aamvtokv33f2tvyi",
     "associated": {
       "labeler": true,
       "activitySubscription": {
@@ -14,35 +14,40 @@
     },
     "labels": [],
     "createdAt": "2025-11-30T16:41:06.324Z",
-    "description": "moderation for @plyr.fm\n\nmoderation.plyr.fm",
-    "indexedAt": "2025-11-30T21:06:11.825Z"
+    "description": "plyr.fm's moderation account. we post here when we label a track or account, take a label off, or keep a track off feeds. new uploads go up every evening.\n\ndocs.plyr.fm/moderation",
+    "indexedAt": "2026-11-29T07:47:20.848Z"
   },
-  "indexedAt": "2026-10-23T05:53:33.042Z",
+  "indexedAt": "2026-11-30T01:35:50.845Z",
   "labels": [],
   "policies": {
+    "$type": "app.bsky.labeler.defs#labelerPolicies",
     "labelValueDefinitions": [
       {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "ignore",
         "identifier": "copyright-violation",
         "locales": [
           {
-            "description": "contains copyrighted material uploaded without authorization",
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "uploaded without the rights holder's permission. plyr.fm keeps it out of discovery and radio.",
             "lang": "en",
-            "name": "copyright-violation"
+            "name": "copyright violation"
           }
         ],
         "severity": "inform"
       },
       {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "warn",
         "identifier": "ai",
         "locales": [
           {
-            "description": "this account publishes AI-generated audio",
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "this account publishes ai-generated audio without tagging it ai.",
             "lang": "en",
             "name": "ai-generated audio"
           }
@@ -56,5 +61,12 @@
       "porn",
       "ai"
     ]
-  }
+  },
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "fm.plyr.track"
+  ]
 }
