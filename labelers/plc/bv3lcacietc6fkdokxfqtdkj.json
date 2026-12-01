@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:bv3lcacietc6fkdokxfqtdkj/app.bsky.labeler.service/self",
-  "cid": "bafyreif4es3ncpmq4annspoys34b6nze37xxgshgir4q5crq2qguzjcvoi",
+  "cid": "bafyreibouaxuzgjo2d5hdbnn4nyohheeh3y4wkwjiraqezgscy2qxzdpdq",
   "creator": {
     "did": "did:plc:bv3lcacietc6fkdokxfqtdkj",
     "handle": "labeler.nunnybabbit.com",
@@ -20,24 +20,10 @@
     "description": "Labeler & Label driven feeds. Moderation/curation for fetish related content.\nhe/they, it (situational)\nto opt-out from user lists and feeds, block this account or DM me a request.\noperated by @nunnybabbit.com (Profile is 18+)\nlabeler.nunnybabbit.com",
     "indexedAt": "2025-03-28T22:51:51.493Z"
   },
-  "indexedAt": "2025-08-16T04:51:54.606Z",
+  "indexedAt": "2026-12-01T11:50:15.948Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
-      {
-        "adultOnly": false,
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "engagement-hacking",
-        "locales": [
-          {
-            "description": "(Deprecated label)\nAccounts that are liking posts from new accounts in a seemingly automated manner.",
-            "lang": "en",
-            "name": "Engagement Hacking"
-          }
-        ],
-        "severity": "inform"
-      },
       {
         "adultOnly": false,
         "blurs": "media",
@@ -45,7 +31,7 @@
         "identifier": "diaper",
         "locales": [
           {
-            "description": "Media contains or depicts diapers or similar undergarments. Unless excluded from the feed, posts with the label will be shown in the Diaper (Label) feed.\nNot applicable to accounts.",
+            "description": "Contains or depicts diapers or similar undergarments. Unless excluded from the feed, posts with the label will be shown in the Diaper/ABDL 🏷️ feed.\nNot applicable to accounts and profile pictures/banners.",
             "lang": "en",
             "name": "Diaper"
           }
@@ -59,7 +45,7 @@
         "identifier": "feces",
         "locales": [
           {
-            "description": "Media contains or depicts feces or defecating characters. Unless excluded from the feed, posts with the label will be shown in the Scat (Label) feed.\nNot applicable to accounts.",
+            "description": "Contains or depicts feces or defecating characters. Unless excluded from the feed, posts with the label will be shown in the Scat 🏷️ feed.\nNot applicable to accounts and profile pictures/banners.",
             "lang": "en",
             "name": "Feces"
           }
@@ -73,9 +59,23 @@
         "identifier": "urine",
         "locales": [
           {
-            "description": "Media contains or depicts urine, urinating characters or urine stains. Unless excluded from the feed, posts with the label will be shown in the Watersports (Label) feed.\nNot applicable to accounts.",
+            "description": "Contains or depicts urine, urinating characters or urine stains. Unless excluded from the feed, posts with the label will be shown in the Watersports 🏷️ feed.\nNot applicable to accounts and profile pictures/banners.",
             "lang": "en",
             "name": "Urine"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "media",
+        "defaultSetting": "ignore",
+        "identifier": "visible-flatulence",
+        "locales": [
+          {
+            "description": "Depicts visible fart clouds. Unless excluded from the feed, posts with the label will be shown in the Fart Art 🏷️ feed.\nNot applicable to accounts and profile pictures/banners.",
+            "lang": "en",
+            "name": "Flatulence"
           }
         ],
         "severity": "inform"
@@ -99,8 +99,8 @@
       "urine",
       "feces",
       "diaper",
+      "visible-flatulence",
       "animalistic-mask",
-      "engagement-hacking",
       "exclude-feed",
       "!classification-forced",
       "captured"

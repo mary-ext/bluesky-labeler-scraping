@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:dmzgwtzvtmhsfpermfdxrbhl/app.bsky.labeler.service/self",
-  "cid": "bafyreiakaslm55pdcmlyleab6wiwfhpkcdsjywigjdfzyhgymq2ad7pir4",
+  "cid": "bafyreibymxfehhubkimcjvj26e6wgt6hu352i52w3louh3wkdsnqcmetgi",
   "creator": {
     "did": "did:plc:dmzgwtzvtmhsfpermfdxrbhl",
     "handle": "shut.croft.click",
@@ -26,7 +26,7 @@
     "description": "A labeller that marks posts and profiles using incel language. Subscribe to hide them, or choose to warn or show.\n\nAutomated word matching, English only, so quotes and criticism get labelled too.\n\nWrong label? github.com/ewanc26/shut/issues",
     "indexedAt": "2026-11-25T18:03:30.347Z"
   },
-  "indexedAt": "2026-11-26T18:29:55.349Z",
+  "indexedAt": "2026-11-30T21:23:26.040Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -37,7 +37,7 @@
         "identifier": "incel-language",
         "locales": [
           {
-            "description": "Uses vocabulary from incel and related communities. Applied automatically by word matching, so it also covers quotes and criticism that repeat those terms. It describes the words, not the author.",
+            "description": "This post uses vocabulary from incel and related communities. Applied automatically by word matching, so it also covers quotes and criticism that repeat those terms. It describes the words, not the author.",
             "lang": "en",
             "name": "Incel language"
           }
@@ -51,9 +51,37 @@
         "identifier": "incel-language-strict",
         "locales": [
           {
-            "description": "A stricter version of \"Incel language\", off by default. It also covers a single ambiguous term, such as \"cope\" or \"red pill\", and broad words and names, such as \"toilet\" or \"Chad\". Most of what it adds is unrelated to incels. Applied automatically by word matching. It describes the words, not the author.",
+            "description": "This post uses language from or influenced by incel communities, off by default. It also covers a single ambiguous term, such as \"cope\" or \"red pill\", coinages such as \"-pilled\" and \"-maxxing\", and broad words and names, such as \"toilet\" or \"Chad\". Most of what it adds is unrelated to incels. Applied automatically by word matching. It describes the words, not the author.",
             "lang": "en",
-            "name": "Incel language (strict)"
+            "name": "Incel influenced language"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "incel-language-profile",
+        "locales": [
+          {
+            "description": "The display name or bio uses vocabulary from incel and related communities. Applied automatically by word matching. It covers the profile, not the posts, and describes the words, not the person.",
+            "lang": "en",
+            "name": "Incel language in profile"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "incel-language-profile-strict",
+        "locales": [
+          {
+            "description": "The display name or bio uses language from or influenced by incel communities, off by default. It also covers a single ambiguous term, such as \"cope\" or \"red pill\", coinages such as \"-pilled\" and \"-maxxing\", and broad words and names, such as \"toilet\" or \"Chad\". Most of what it adds is unrelated to incels. Applied automatically by word matching. It covers the profile, not the posts, and describes the words, not the person.",
+            "lang": "en",
+            "name": "Incel influenced language in profile"
           }
         ],
         "severity": "inform"
@@ -61,7 +89,9 @@
     ],
     "labelValues": [
       "incel-language",
-      "incel-language-strict"
+      "incel-language-strict",
+      "incel-language-profile",
+      "incel-language-profile-strict"
     ]
   }
 }
