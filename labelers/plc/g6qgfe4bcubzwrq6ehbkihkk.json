@@ -1,0 +1,65 @@
+{
+  "uri": "at://did:plc:g6qgfe4bcubzwrq6ehbkihkk/app.bsky.labeler.service/self",
+  "cid": "bafyreieajm2th4xyy6ssqkkonsm5xmnaxdd3zun55tl6bk7jpbsytgtvde",
+  "creator": {
+    "did": "did:plc:g6qgfe4bcubzwrq6ehbkihkk",
+    "handle": "shinigami-labeler.bsky.social",
+    "displayName": "Shinigami Eyes",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6qgfe4bcubzwrq6ehbkihkk/bafkreihah64jqwixpssuraevtxcrr4th5rggmllmfuzvrwrkfhs4drdmci",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [
+      {
+        "src": "did:plc:g6qgfe4bcubzwrq6ehbkihkk",
+        "uri": "at://did:plc:g6qgfe4bcubzwrq6ehbkihkk/app.bsky.actor.profile/self",
+        "cid": "bafyreifilstnw7pbr5fkjemdrf3smqiocpwuklhzov7dh2uavhsahpj6e4",
+        "val": "bot",
+        "cts": "2026-12-02T16:50:10.319Z"
+      }
+    ],
+    "createdAt": "2026-12-02T16:50:10.941Z",
+    "indexedAt": "2026-12-02T18:35:30.350Z"
+  },
+  "indexedAt": "2026-12-02T18:42:55.245Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "trans-friendly",
+        "locales": [
+          {
+            "description": "Identified as trans-friendly by Shinigami Eyes",
+            "lang": "en",
+            "name": "Trans-friendly"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "transphobic",
+        "locales": [
+          {
+            "description": "Identified as transphobic by Shinigami Eyes",
+            "lang": "en",
+            "name": "Transphobic"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "trans-friendly",
+      "transphobic"
+    ]
+  }
+}

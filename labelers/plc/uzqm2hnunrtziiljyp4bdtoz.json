@@ -1,0 +1,63 @@
+{
+  "uri": "at://did:plc:uzqm2hnunrtziiljyp4bdtoz/app.bsky.labeler.service/self",
+  "cid": "bafyreihbn4lektcnd67ipxt6yrxoo3vwdjfnxris2vzpvfkvp5dmjaftrm",
+  "creator": {
+    "did": "did:plc:uzqm2hnunrtziiljyp4bdtoz",
+    "handle": "bsky-cs5342.bsky.social",
+    "displayName": "",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uzqm2hnunrtziiljyp4bdtoz/bafkreihvyzjavxoac4kqygqz4ybcrw7kalm6lbpsopf7zwzgjsfskakqtq",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-10-28T23:08:47.981Z",
+    "indexedAt": "2026-10-28T23:09:30.678Z"
+  },
+  "indexedAt": "2026-12-01T23:17:43.942Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "money-offer-private-contact",
+        "locales": [
+          {
+            "description": "Offers money and asks readers to continue privately",
+            "lang": "en",
+            "name": "Money offer with private contact"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "upfront-fee-for-funds",
+        "locales": [
+          {
+            "description": "Asks for payment before releasing promised funds",
+            "lang": "en",
+            "name": "Upfront fee for promised funds"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "money-offer-private-contact",
+      "upfront-fee-for-funds"
+    ]
+  },
+  "subjectTypes": [
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post"
+  ]
+}

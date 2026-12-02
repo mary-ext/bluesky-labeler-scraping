@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:6xk4myu5mf2pvy7jvz3y24sm/app.bsky.labeler.service/self",
-  "cid": "bafyreidhnzjvnavh4nrx55lv7vj4xx2vsw6ozg6zyyrsp37hrny7k22xzu",
+  "cid": "bafyreicwatkeuhqqxx54i6gygchkb3pfir5fvnb7xcwae45k52uf2bj5bu",
   "creator": {
     "did": "did:plc:6xk4myu5mf2pvy7jvz3y24sm",
     "handle": "spoilers.professorbutts.com",
@@ -16,7 +16,7 @@
     "description": "Unofficial labeler by @professorbutts.com, not tied to any team or league.\nSubscribe to hide or blur posts that give away a game result until you’ve watched.",
     "indexedAt": "2026-11-30T20:54:15.646Z"
   },
-  "indexedAt": "2026-11-30T20:54:15.551Z",
+  "indexedAt": "2026-12-01T15:00:16.743Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -27,16 +27,571 @@
         "identifier": "score-spoiler",
         "locales": [
           {
-            "description": "Gives away a game result: a final score or who won.",
+            "description": "Gives away a game result in any league. To cover only some leagues, turn this off and turn on the leagues you want.",
             "lang": "en",
-            "name": "Score spoiler"
+            "name": "Score spoiler (any league)"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-bund",
+        "locales": [
+          {
+            "description": "Gives away a Bundesliga result.",
+            "lang": "en",
+            "name": "Bundesliga spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ccc",
+        "locales": [
+          {
+            "description": "Gives away a CONCACAF result.",
+            "lang": "en",
+            "name": "CONCACAF spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-cfb",
+        "locales": [
+          {
+            "description": "Gives away a CFB result.",
+            "lang": "en",
+            "name": "CFB spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-champ",
+        "locales": [
+          {
+            "description": "Gives away a Championship result.",
+            "lang": "en",
+            "name": "Championship spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-epl",
+        "locales": [
+          {
+            "description": "Gives away a EPL result.",
+            "lang": "en",
+            "name": "EPL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ered",
+        "locales": [
+          {
+            "description": "Gives away a Eredivisie result.",
+            "lang": "en",
+            "name": "Eredivisie spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-f1",
+        "locales": [
+          {
+            "description": "Gives away a F1 result.",
+            "lang": "en",
+            "name": "F1 spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-indycar",
+        "locales": [
+          {
+            "description": "Gives away a IndyCar result.",
+            "lang": "en",
+            "name": "IndyCar spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-laliga",
+        "locales": [
+          {
+            "description": "Gives away a La Liga result.",
+            "lang": "en",
+            "name": "La Liga spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ligamx",
+        "locales": [
+          {
+            "description": "Gives away a Liga MX result.",
+            "lang": "en",
+            "name": "Liga MX spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ligap",
+        "locales": [
+          {
+            "description": "Gives away a Primeira Liga result.",
+            "lang": "en",
+            "name": "Primeira Liga spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ligue",
+        "locales": [
+          {
+            "description": "Gives away a Ligue 1 result.",
+            "lang": "en",
+            "name": "Ligue 1 spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-lpga",
+        "locales": [
+          {
+            "description": "Gives away a LPGA result.",
+            "lang": "en",
+            "name": "LPGA spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-mlb",
+        "locales": [
+          {
+            "description": "Gives away a MLB result.",
+            "lang": "en",
+            "name": "MLB spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-mls",
+        "locales": [
+          {
+            "description": "Gives away a MLS result.",
+            "lang": "en",
+            "name": "MLS spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-nascar",
+        "locales": [
+          {
+            "description": "Gives away a NASCAR Cup result.",
+            "lang": "en",
+            "name": "NASCAR Cup spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-nba",
+        "locales": [
+          {
+            "description": "Gives away a NBA result.",
+            "lang": "en",
+            "name": "NBA spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ncaam",
+        "locales": [
+          {
+            "description": "Gives away a NCAAM result.",
+            "lang": "en",
+            "name": "NCAAM spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ncaaw",
+        "locales": [
+          {
+            "description": "Gives away a NCAAW result.",
+            "lang": "en",
+            "name": "NCAAW spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-nfl",
+        "locales": [
+          {
+            "description": "Gives away a NFL result.",
+            "lang": "en",
+            "name": "NFL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-nhl",
+        "locales": [
+          {
+            "description": "Gives away a NHL result.",
+            "lang": "en",
+            "name": "NHL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-nwsl",
+        "locales": [
+          {
+            "description": "Gives away a NWSL result.",
+            "lang": "en",
+            "name": "NWSL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-oreilly",
+        "locales": [
+          {
+            "description": "Gives away a NASCAR O'Reilly result.",
+            "lang": "en",
+            "name": "NASCAR O'Reilly spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-pga",
+        "locales": [
+          {
+            "description": "Gives away a PGA result.",
+            "lang": "en",
+            "name": "PGA spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-rnc",
+        "locales": [
+          {
+            "description": "Gives away a Nations Champ result.",
+            "lang": "en",
+            "name": "Nations Champ spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-rtest",
+        "locales": [
+          {
+            "description": "Gives away a Rugby Test result.",
+            "lang": "en",
+            "name": "Rugby Test spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-rwc",
+        "locales": [
+          {
+            "description": "Gives away a RWC result.",
+            "lang": "en",
+            "name": "RWC spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-seriea",
+        "locales": [
+          {
+            "description": "Gives away a Serie A result.",
+            "lang": "en",
+            "name": "Serie A spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-six",
+        "locales": [
+          {
+            "description": "Gives away a Six Nations result.",
+            "lang": "en",
+            "name": "Six Nations spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-spfl",
+        "locales": [
+          {
+            "description": "Gives away a Scottish Prem result.",
+            "lang": "en",
+            "name": "Scottish Prem spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-trc",
+        "locales": [
+          {
+            "description": "Gives away a Rugby Champ result.",
+            "lang": "en",
+            "name": "Rugby Champ spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-truck",
+        "locales": [
+          {
+            "description": "Gives away a NASCAR Truck result.",
+            "lang": "en",
+            "name": "NASCAR Truck spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-ucl",
+        "locales": [
+          {
+            "description": "Gives away a UCL result.",
+            "lang": "en",
+            "name": "UCL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-uecl",
+        "locales": [
+          {
+            "description": "Gives away a UECL result.",
+            "lang": "en",
+            "name": "UECL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-uel",
+        "locales": [
+          {
+            "description": "Gives away a UEL result.",
+            "lang": "en",
+            "name": "UEL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-usl",
+        "locales": [
+          {
+            "description": "Gives away a USL result.",
+            "lang": "en",
+            "name": "USL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-wnba",
+        "locales": [
+          {
+            "description": "Gives away a WNBA result.",
+            "lang": "en",
+            "name": "WNBA spoiler"
           }
         ],
         "severity": "inform"
       }
     ],
     "labelValues": [
-      "score-spoiler"
+      "score-spoiler",
+      "spoiler-bund",
+      "spoiler-ccc",
+      "spoiler-cfb",
+      "spoiler-champ",
+      "spoiler-epl",
+      "spoiler-ered",
+      "spoiler-f1",
+      "spoiler-indycar",
+      "spoiler-laliga",
+      "spoiler-ligamx",
+      "spoiler-ligap",
+      "spoiler-ligue",
+      "spoiler-lpga",
+      "spoiler-mlb",
+      "spoiler-mls",
+      "spoiler-nascar",
+      "spoiler-nba",
+      "spoiler-ncaam",
+      "spoiler-ncaaw",
+      "spoiler-nfl",
+      "spoiler-nhl",
+      "spoiler-nwsl",
+      "spoiler-oreilly",
+      "spoiler-pga",
+      "spoiler-rnc",
+      "spoiler-rtest",
+      "spoiler-rwc",
+      "spoiler-seriea",
+      "spoiler-six",
+      "spoiler-spfl",
+      "spoiler-trc",
+      "spoiler-truck",
+      "spoiler-ucl",
+      "spoiler-uecl",
+      "spoiler-uel",
+      "spoiler-usl",
+      "spoiler-wnba"
     ]
   }
 }
