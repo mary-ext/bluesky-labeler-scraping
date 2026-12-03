@@ -1,0 +1,2356 @@
+{
+  "uri": "at://did:plc:srhk6r3kbcgnz4yrwozu7w6k/app.bsky.labeler.service/self",
+  "cid": "bafyreiar6t3rxcynqdusc3pdkaugcqnbg7sp24blt7ulhfyxicyqyjubxi",
+  "creator": {
+    "did": "did:plc:srhk6r3kbcgnz4yrwozu7w6k",
+    "handle": "pds-counter.sharkgirl.pet",
+    "displayName": "pds-stat-counter",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:srhk6r3kbcgnz4yrwozu7w6k/bafkreihvlxam62wrm5z3nh2saumcuyzt3qz7xuaconvmjj7ra4kahngnfi",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-03T22:10:34.943Z",
+    "description": "PDS labeler. Counts on pds-counter.sharkgirl.pet.",
+    "indexedAt": "2026-12-03T22:33:15.348Z"
+  },
+  "indexedAt": "2026-12-03T23:42:02.846Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bluesky-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs Bluesky's reference PDS (@atproto/pds or the bluesky-social/pds distribution), on a server outside Bluesky's own.",
+            "lang": "en",
+            "name": "Reference PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rsky",
+        "locales": [
+          {
+            "description": "This account's PDS runs rsky-pds. Rust PDS by Blacksky (blacksky-algorithms).",
+            "lang": "en",
+            "name": "rsky-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tranquil",
+        "locales": [
+          {
+            "description": "This account's PDS runs Tranquil. Rust PDS by tranquil.farm.",
+            "lang": "en",
+            "name": "Tranquil PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cocoon",
+        "locales": [
+          {
+            "description": "This account's PDS runs Cocoon. Go PDS by Hailey (haileyok).",
+            "lang": "en",
+            "name": "Cocoon PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "zds",
+        "locales": [
+          {
+            "description": "This account's PDS runs ZDS. Zig PDS by zat.dev.",
+            "lang": "en",
+            "name": "ZDS PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cirrus",
+        "locales": [
+          {
+            "description": "This account's PDS runs Cirrus. Single-user TypeScript PDS for Cloudflare Workers by Matt Kane (ascorbic).",
+            "lang": "en",
+            "name": "Cirrus PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "vlpds",
+        "locales": [
+          {
+            "description": "This account's PDS runs vlpds. Rust PDS by Jaz (jazware).",
+            "lang": "en",
+            "name": "vlpds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atproto-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs atproto-pds. Rust PDS from Nick Gerakines's atproto-crates.",
+            "lang": "en",
+            "name": "atproto-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "arroba",
+        "locales": [
+          {
+            "description": "This account's PDS runs Arroba. Python PDS library by Ryan Barrett (snarfed), used by Bridgy Fed.",
+            "lang": "en",
+            "name": "Arroba PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "millipds",
+        "locales": [
+          {
+            "description": "This account's PDS runs millipds. Python PDS by David Buchanan.",
+            "lang": "en",
+            "name": "millipds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "mypds",
+        "locales": [
+          {
+            "description": "This account's PDS runs mypds. Python PDS that appears to be a millipds fork; source not found.",
+            "lang": "en",
+            "name": "mypds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pegasus",
+        "locales": [
+          {
+            "description": "This account's PDS runs Pegasus. OCaml PDS by futur.blue.",
+            "lang": "en",
+            "name": "Pegasus PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pds-js",
+        "locales": [
+          {
+            "description": "This account's PDS runs PDS.js. JavaScript PDS for Cloudflare Workers, Node and Deno by Chad Miller.",
+            "lang": "en",
+            "name": "PDS.js"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "custos",
+        "locales": [
+          {
+            "description": "This account's PDS runs Custos. Rust PDS by malpercio.dev (the ezpds project).",
+            "lang": "en",
+            "name": "Custos PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rustproto",
+        "locales": [
+          {
+            "description": "This account's PDS runs rustproto. Rust PDS by threddyrex.",
+            "lang": "en",
+            "name": "rustproto PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dnproto",
+        "locales": [
+          {
+            "description": "This account's PDS runs dnproto. C# PDS by threddyrex.",
+            "lang": "en",
+            "name": "dnproto PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "gleam-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs Gleam PDS. Gleam PDS by brookie.blog.",
+            "lang": "en",
+            "name": "Gleam PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "micropod",
+        "locales": [
+          {
+            "description": "This account's PDS runs micropod. Small JavaScript PDS by Sam Goto (samuelgoto).",
+            "lang": "en",
+            "name": "micropod PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "danaus",
+        "locales": [
+          {
+            "description": "This account's PDS runs Danaus. TypeScript PDS by Mary (mary.my.id).",
+            "lang": "en",
+            "name": "Danaus PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "picopds",
+        "locales": [
+          {
+            "description": "This account's PDS runs picopds. Minimal Python PDS by David Buchanan.",
+            "lang": "en",
+            "name": "picopds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "perlsky",
+        "locales": [
+          {
+            "description": "This account's PDS runs perlsky. Perl PDS by alice.mosphere.at.",
+            "lang": "en",
+            "name": "perlsky PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pdsharp",
+        "locales": [
+          {
+            "description": "This account's PDS runs PDSharp. F# PDS by desertthunder.dev.",
+            "lang": "en",
+            "name": "PDSharp"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hexpds",
+        "locales": [
+          {
+            "description": "This account's PDS runs hexPDS. Elixir PDS by NetWatch (nova).",
+            "lang": "en",
+            "name": "hexPDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atompds",
+        "locales": [
+          {
+            "description": "This account's PDS runs atompds. C# PDS by PassiveModding.",
+            "lang": "en",
+            "name": "atompds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "alteran",
+        "locales": [
+          {
+            "description": "This account's PDS runs Alteran. TypeScript PDS for Cloudflare Workers with Astro by David Flanagan (rawkode).",
+            "lang": "en",
+            "name": "Alteran PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "metalbear",
+        "locales": [
+          {
+            "description": "This account's PDS runs MetalBear. Wolfram Language PDS by Ewan Croft (ewanc26).",
+            "lang": "en",
+            "name": "MetalBear PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "localpds",
+        "locales": [
+          {
+            "description": "This account's PDS runs LocalPDS. PDS that lives in a browser extension behind a Go relay, by Niall Bunting.",
+            "lang": "en",
+            "name": "LocalPDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "scala-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs scala-pds. Scala PDS run by rocksky (source not examined).",
+            "lang": "en",
+            "name": "scala-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "clojure-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs clojure-pds. Clojure PDS run by rocksky (source not examined).",
+            "lang": "en",
+            "name": "clojure-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "blue-nile-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs Blue Nile PDS.",
+            "lang": "en",
+            "name": "Blue Nile PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "robby",
+        "locales": [
+          {
+            "description": "This account's PDS runs robby.",
+            "lang": "en",
+            "name": "robby PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "custorium",
+        "locales": [
+          {
+            "description": "This account's PDS runs custorium.",
+            "lang": "en",
+            "name": "custorium PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "socialweb-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs socialweb-pds.",
+            "lang": "en",
+            "name": "socialweb-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "freeslab",
+        "locales": [
+          {
+            "description": "This account's PDS runs freeslab.",
+            "lang": "en",
+            "name": "freeslab PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "perohub",
+        "locales": [
+          {
+            "description": "This account's PDS runs perohub (Bluesky PDS fork). Fork of the Bluesky reference PDS with MongoDB storage, run by perohub.",
+            "lang": "en",
+            "name": "perohub (Bluesky PDS fork)"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tidepool",
+        "locales": [
+          {
+            "description": "This account's PDS runs tidepool.",
+            "lang": "en",
+            "name": "tidepool PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "concrnt-atproto-bridge",
+        "locales": [
+          {
+            "description": "This account's PDS runs Concrnt bridge. Read-only bridge that exposes Concrnt accounts as an atproto PDS.",
+            "lang": "en",
+            "name": "Concrnt bridge PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "trunk",
+        "locales": [
+          {
+            "description": "This account's PDS runs trunk.",
+            "lang": "en",
+            "name": "trunk PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pdsaas",
+        "locales": [
+          {
+            "description": "This account's PDS runs pdsaas.",
+            "lang": "en",
+            "name": "pdsaas"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rx-sns",
+        "locales": [
+          {
+            "description": "This account's PDS is one of the rx-sns fleet (rx-sns.net / rx-social.net). Most accounts here post adult content.",
+            "lang": "en",
+            "name": "rx-sns PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "commit-host",
+        "locales": [
+          {
+            "description": "This account's PDS runs commit-host.",
+            "lang": "en",
+            "name": "commit-host PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "didbot",
+        "locales": [
+          {
+            "description": "This account's PDS runs didbot. Rust PDS and DID service behind did.bot, by permadeath.com.",
+            "lang": "en",
+            "name": "didbot PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "seiran",
+        "locales": [
+          {
+            "description": "This account's PDS runs Seiran. Japanese Rust PDS that also federates over ActivityPub (Misskey), by yuba.",
+            "lang": "en",
+            "name": "Seiran PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rust-pds-cloudflare",
+        "locales": [
+          {
+            "description": "This account's PDS runs rust-pds-cloudflare. Rust PDS template for Cloudflare Workers and Durable Objects, by Spirallex.",
+            "lang": "en",
+            "name": "rust-pds-cloudflare"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rookery",
+        "locales": [
+          {
+            "description": "This account's PDS runs Rookery. sol pbc's Cloudflare Workers PDS, hosting AI agents (rook.host).",
+            "lang": "en",
+            "name": "Rookery PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "jetbridge",
+        "locales": [
+          {
+            "description": "This account's PDS runs Jetbridge. Built-in single-user PDS of Jetbridge, a site hosting provider by JP Hastings-Spital.",
+            "lang": "en",
+            "name": "Jetbridge PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "at-sdp",
+        "locales": [
+          {
+            "description": "This account's PDS runs at-sdp (static PDS). Static PDS: a read-only repo published as files on static hosting (wisp.place), by JP.",
+            "lang": "en",
+            "name": "at-sdp (static PDS)"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "archival",
+        "locales": [
+          {
+            "description": "This account's PDS runs Archival. Website hosting platform where each site is its own read-only did:web PDS.",
+            "lang": "en",
+            "name": "Archival PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bluepds",
+        "locales": [
+          {
+            "description": "This account's PDS runs bluepds. Experimental Rust PDS by DrChat.",
+            "lang": "en",
+            "name": "bluepds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "activities-next",
+        "locales": [
+          {
+            "description": "This account's PDS runs activities.next. Next.js ActivityPub server by llun with a built-in atproto PDS (app/xrpc).",
+            "lang": "en",
+            "name": "activities.next PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "gsv-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs gsv-pds. Closed PDS behind the Ship app (ship.space); names itself gsv-pds.",
+            "lang": "en",
+            "name": "gsv-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "mongoose",
+        "locales": [
+          {
+            "description": "This account's PDS runs Mongoose (ToastStunt MOO). A MOO (ToastStunt) that serves its players' atproto repos itself.",
+            "lang": "en",
+            "name": "Mongoose (ToastStunt MOO) PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "matrix-appservice-atproto",
+        "locales": [
+          {
+            "description": "This account's PDS runs matrix-appservice-atproto. Matrix application service that hosts bridged users as atproto accounts.",
+            "lang": "en",
+            "name": "matrix-appservice-atproto PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pdsd",
+        "locales": [
+          {
+            "description": "This account's PDS runs pdsd.",
+            "lang": "en",
+            "name": "pdsd"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atforge",
+        "locales": [
+          {
+            "description": "This account's PDS runs atforge.",
+            "lang": "en",
+            "name": "atforge PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "at-ground-up",
+        "locales": [
+          {
+            "description": "This account's PDS runs at-ground-up.",
+            "lang": "en",
+            "name": "at-ground-up PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "aozora-pds",
+        "locales": [
+          {
+            "description": "This account's PDS runs aozora-pds.",
+            "lang": "en",
+            "name": "aozora-pds"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cloud-brain",
+        "locales": [
+          {
+            "description": "This account's PDS runs cloud brain.",
+            "lang": "en",
+            "name": "cloud brain PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "skept-propolis",
+        "locales": [
+          {
+            "description": "This account's PDS runs Skept Propolis. Skept Hive's extension that bridges to atproto and ActivityPub.",
+            "lang": "en",
+            "name": "Skept Propolis PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "woodstar",
+        "locales": [
+          {
+            "description": "This account's PDS runs Woodstar bridge.",
+            "lang": "en",
+            "name": "Woodstar bridge PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bluetide",
+        "locales": [
+          {
+            "description": "This account's PDS runs bluetide.",
+            "lang": "en",
+            "name": "bluetide PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "agora",
+        "locales": [
+          {
+            "description": "This account's PDS runs agora.",
+            "lang": "en",
+            "name": "agora PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "jgs",
+        "locales": [
+          {
+            "description": "This account's PDS runs jgs.",
+            "lang": "en",
+            "name": "jgs PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bytescape",
+        "locales": [
+          {
+            "description": "This account's PDS runs bytescape.",
+            "lang": "en",
+            "name": "bytescape PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rocksky",
+        "locales": [
+          {
+            "description": "This account's PDS runs rocksky.",
+            "lang": "en",
+            "name": "rocksky PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "grilledcheese",
+        "locales": [
+          {
+            "description": "This account's PDS runs grilled cheese.",
+            "lang": "en",
+            "name": "grilled cheese PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "riddims",
+        "locales": [
+          {
+            "description": "This account's PDS runs riddims.",
+            "lang": "en",
+            "name": "riddims PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "oriom",
+        "locales": [
+          {
+            "description": "This account's PDS runs oriom.",
+            "lang": "en",
+            "name": "oriom PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "svpn-social",
+        "locales": [
+          {
+            "description": "This account's PDS runs svpn social.",
+            "lang": "en",
+            "name": "svpn social PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tuna",
+        "locales": [
+          {
+            "description": "This account's PDS runs tuna2134.",
+            "lang": "en",
+            "name": "tuna2134 PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "uchu",
+        "locales": [
+          {
+            "description": "This account's PDS runs uchu.",
+            "lang": "en",
+            "name": "uchu PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atchan",
+        "locales": [
+          {
+            "description": "This account's PDS runs atchan.",
+            "lang": "en",
+            "name": "atchan PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atprotify",
+        "locales": [
+          {
+            "description": "This account's PDS runs atprotify.",
+            "lang": "en",
+            "name": "atprotify PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "brightblur",
+        "locales": [
+          {
+            "description": "This account's PDS runs brightblur.",
+            "lang": "en",
+            "name": "brightblur PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "wingspan",
+        "locales": [
+          {
+            "description": "This account's PDS runs wingspan (gander).",
+            "lang": "en",
+            "name": "wingspan (gander) PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "monolith",
+        "locales": [
+          {
+            "description": "This account's PDS runs monolith.",
+            "lang": "en",
+            "name": "monolith PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "wickwork",
+        "locales": [
+          {
+            "description": "This account's PDS runs wickwork teaching port.",
+            "lang": "en",
+            "name": "wickwork teaching port PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "satrepo",
+        "locales": [
+          {
+            "description": "This account's PDS runs satrepo.",
+            "lang": "en",
+            "name": "satrepo PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "streamplace",
+        "locales": [
+          {
+            "description": "This account's PDS runs Streamplace. Go livestreaming server by Streamplace that answers the PDS probe set.",
+            "lang": "en",
+            "name": "Streamplace PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cymru",
+        "locales": [
+          {
+            "description": "This account lives on 360.cymru.",
+            "lang": "en",
+            "name": "360.cymru"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "abnormal-zip",
+        "locales": [
+          {
+            "description": "This account lives on abnormal.zip.",
+            "lang": "en",
+            "name": "abnormal.zip"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "aesthetic-computer",
+        "locales": [
+          {
+            "description": "This account lives on aesthetic.computer.",
+            "lang": "en",
+            "name": "aesthetic.computer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "akizuki-best",
+        "locales": [
+          {
+            "description": "This account lives on akizuki.best.",
+            "lang": "en",
+            "name": "akizuki.best"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "altq-net",
+        "locales": [
+          {
+            "description": "This account lives on altq.net.",
+            "lang": "en",
+            "name": "altq.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "atpota-to",
+        "locales": [
+          {
+            "description": "This account lives on atpota.to.",
+            "lang": "en",
+            "name": "atpota.to"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "blacksky-app",
+        "locales": [
+          {
+            "description": "This account lives on blacksky.app.",
+            "lang": "en",
+            "name": "blacksky.app"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bnbdiscord-net",
+        "locales": [
+          {
+            "description": "This account lives on bnbdiscord.net.",
+            "lang": "en",
+            "name": "bnbdiscord.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bookhive-social",
+        "locales": [
+          {
+            "description": "This account lives on bookhive.social.",
+            "lang": "en",
+            "name": "bookhive.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "certified-one",
+        "locales": [
+          {
+            "description": "This account lives on certified.one.",
+            "lang": "en",
+            "name": "certified.one"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "comind-network",
+        "locales": [
+          {
+            "description": "This account lives on comind.network.",
+            "lang": "en",
+            "name": "comind.network"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "commonscomputer-com",
+        "locales": [
+          {
+            "description": "This account lives on commonscomputer.com.",
+            "lang": "en",
+            "name": "commonscomputer.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cryptoanarchy-network",
+        "locales": [
+          {
+            "description": "This account lives on cryptoanarchy.network.",
+            "lang": "en",
+            "name": "cryptoanarchy.network"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cupcap-org",
+        "locales": [
+          {
+            "description": "This account lives on cupcap.org.",
+            "lang": "en",
+            "name": "cupcap.org"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "cybernetica-cc",
+        "locales": [
+          {
+            "description": "This account lives on cybernetica.cc.",
+            "lang": "en",
+            "name": "cybernetica.cc"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "doll-systems",
+        "locales": [
+          {
+            "description": "This account lives on doll.systems.",
+            "lang": "en",
+            "name": "doll.systems"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dummy-to",
+        "locales": [
+          {
+            "description": "This account lives on dummy.to.",
+            "lang": "en",
+            "name": "dummy.to"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ebil-club",
+        "locales": [
+          {
+            "description": "This account lives on ebil.club.",
+            "lang": "en",
+            "name": "ebil.club"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "eurosky-social",
+        "locales": [
+          {
+            "description": "This account lives on eurosky.social.",
+            "lang": "en",
+            "name": "eurosky.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "evil-gay",
+        "locales": [
+          {
+            "description": "This account lives on evil.gay.",
+            "lang": "en",
+            "name": "evil.gay"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "familiar-at",
+        "locales": [
+          {
+            "description": "This account lives on familiar.at.",
+            "lang": "en",
+            "name": "familiar.at"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "faxo-com",
+        "locales": [
+          {
+            "description": "This account lives on faxo.com.",
+            "lang": "en",
+            "name": "faxo.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "geese-blue",
+        "locales": [
+          {
+            "description": "This account lives on geese.blue.",
+            "lang": "en",
+            "name": "geese.blue"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "girlonthemoon-xyz",
+        "locales": [
+          {
+            "description": "This account lives on girlonthemoon.xyz.",
+            "lang": "en",
+            "name": "girlonthemoon.xyz"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hellthread-pro",
+        "locales": [
+          {
+            "description": "This account lives on hellthread.pro.",
+            "lang": "en",
+            "name": "hellthread.pro"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "leafplaza-eu",
+        "locales": [
+          {
+            "description": "This account lives on leafplaza.eu.",
+            "lang": "en",
+            "name": "leafplaza.eu"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "losers-club",
+        "locales": [
+          {
+            "description": "This account lives on losers.club.",
+            "lang": "en",
+            "name": "losers.club"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "madoka-systems",
+        "locales": [
+          {
+            "description": "This account lives on madoka.systems.",
+            "lang": "en",
+            "name": "madoka.systems"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "margin-cafe",
+        "locales": [
+          {
+            "description": "This account lives on margin.cafe.",
+            "lang": "en",
+            "name": "margin.cafe"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "medsky-network",
+        "locales": [
+          {
+            "description": "This account lives on medsky.network.",
+            "lang": "en",
+            "name": "medsky.network"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "mycelial-network",
+        "locales": [
+          {
+            "description": "This account lives on mycelial.network.",
+            "lang": "en",
+            "name": "mycelial.network"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "northsky-social",
+        "locales": [
+          {
+            "description": "This account lives on northsky.social.",
+            "lang": "en",
+            "name": "northsky.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "npmx-social",
+        "locales": [
+          {
+            "description": "This account lives on npmx.social.",
+            "lang": "en",
+            "name": "npmx.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "oathling-world",
+        "locales": [
+          {
+            "description": "This account lives on oathling.world.",
+            "lang": "en",
+            "name": "oathling.world"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "objkt-social",
+        "locales": [
+          {
+            "description": "This account lives on objkt.social.",
+            "lang": "en",
+            "name": "objkt.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "paperclover-net",
+        "locales": [
+          {
+            "description": "This account lives on paperclover.net.",
+            "lang": "en",
+            "name": "paperclover.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pcpulse-us",
+        "locales": [
+          {
+            "description": "This account lives on pcpulse.us.",
+            "lang": "en",
+            "name": "pcpulse.us"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "popbob-wtf",
+        "locales": [
+          {
+            "description": "This account lives on popbob.wtf.",
+            "lang": "en",
+            "name": "popbob.wtf"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "problemeowtic-net",
+        "locales": [
+          {
+            "description": "This account lives on problemeowtic.net.",
+            "lang": "en",
+            "name": "problemeowtic.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "rat-mom",
+        "locales": [
+          {
+            "description": "This account lives on rat.mom.",
+            "lang": "en",
+            "name": "rat.mom"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "roomy-chat",
+        "locales": [
+          {
+            "description": "This account lives on roomy.chat.",
+            "lang": "en",
+            "name": "roomy.chat"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sakurasora-social",
+        "locales": [
+          {
+            "description": "This account lives on sakurasora.social.",
+            "lang": "en",
+            "name": "sakurasora.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "scoreflo-at",
+        "locales": [
+          {
+            "description": "This account lives on scoreflo.at.",
+            "lang": "en",
+            "name": "scoreflo.at"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "seiran-beta-org",
+        "locales": [
+          {
+            "description": "This account lives on seiran-beta.org.",
+            "lang": "en",
+            "name": "seiran-beta.org"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "seiran-org",
+        "locales": [
+          {
+            "description": "This account lives on seiran.org.",
+            "lang": "en",
+            "name": "seiran.org"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "selfhosted-social",
+        "locales": [
+          {
+            "description": "This account lives on selfhosted.social.",
+            "lang": "en",
+            "name": "selfhosted.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sharkgirl-pet",
+        "locales": [
+          {
+            "description": "This account lives on sharkgirl.pet.",
+            "lang": "en",
+            "name": "sharkgirl.pet"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "shendrick-net",
+        "locales": [
+          {
+            "description": "This account lives on shendrick.net.",
+            "lang": "en",
+            "name": "shendrick.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ship-space",
+        "locales": [
+          {
+            "description": "This account lives on ship.space.",
+            "lang": "en",
+            "name": "ship.space"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sillyand-gay",
+        "locales": [
+          {
+            "description": "This account lives on sillyand.gay.",
+            "lang": "en",
+            "name": "sillyand.gay"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simpler-sns-jp",
+        "locales": [
+          {
+            "description": "This account lives on simpler-sns.jp.",
+            "lang": "en",
+            "name": "simpler-sns.jp"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "skyen-live",
+        "locales": [
+          {
+            "description": "This account lives on skyen.live.",
+            "lang": "en",
+            "name": "skyen.live"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sprk-so",
+        "locales": [
+          {
+            "description": "This account lives on sprk.so.",
+            "lang": "en",
+            "name": "sprk.so"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "sqrk-dev",
+        "locales": [
+          {
+            "description": "This account lives on sqrk.dev.",
+            "lang": "en",
+            "name": "sqrk.dev"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "surf-social",
+        "locales": [
+          {
+            "description": "This account lives on surf.social.",
+            "lang": "en",
+            "name": "surf.social"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "svpn-com",
+        "locales": [
+          {
+            "description": "This account lives on svpn.com.",
+            "lang": "en",
+            "name": "svpn.com"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "synth-download",
+        "locales": [
+          {
+            "description": "This account lives on synth.download.",
+            "lang": "en",
+            "name": "synth.download"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "t-tkiss-ing",
+        "locales": [
+          {
+            "description": "This account lives on t4tkiss.ing.",
+            "lang": "en",
+            "name": "t4tkiss.ing"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tgirl-cloud",
+        "locales": [
+          {
+            "description": "This account lives on tgirl.cloud.",
+            "lang": "en",
+            "name": "tgirl.cloud"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tngl-sh",
+        "locales": [
+          {
+            "description": "This account lives on tngl.sh.",
+            "lang": "en",
+            "name": "tngl.sh"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tny-im",
+        "locales": [
+          {
+            "description": "This account lives on tny.im.",
+            "lang": "en",
+            "name": "tny.im"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tokyonight-city",
+        "locales": [
+          {
+            "description": "This account lives on tokyonight.city.",
+            "lang": "en",
+            "name": "tokyonight.city"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "totallynotseth-dev",
+        "locales": [
+          {
+            "description": "This account lives on totallynotseth.dev.",
+            "lang": "en",
+            "name": "totallynotseth.dev"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tranquil-farm",
+        "locales": [
+          {
+            "description": "This account lives on tranquil.farm.",
+            "lang": "en",
+            "name": "tranquil.farm"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "vaguely-art",
+        "locales": [
+          {
+            "description": "This account lives on vaguely.art.",
+            "lang": "en",
+            "name": "vaguely.art"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "venki-dev",
+        "locales": [
+          {
+            "description": "This account lives on venki.dev.",
+            "lang": "en",
+            "name": "venki.dev"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "veryroundbird-house",
+        "locales": [
+          {
+            "description": "This account lives on veryroundbird.house.",
+            "lang": "en",
+            "name": "veryroundbird.house"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "vixen-computer",
+        "locales": [
+          {
+            "description": "This account lives on vixen.computer.",
+            "lang": "en",
+            "name": "vixen.computer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "wafrn-net",
+        "locales": [
+          {
+            "description": "This account lives on wafrn.net.",
+            "lang": "en",
+            "name": "wafrn.net"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "witchcraft-systems",
+        "locales": [
+          {
+            "description": "This account lives on witchcraft.systems.",
+            "lang": "en",
+            "name": "witchcraft.systems"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "wndr-chat",
+        "locales": [
+          {
+            "description": "This account lives on wndr.chat.",
+            "lang": "en",
+            "name": "wndr.chat"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "wsocial-network",
+        "locales": [
+          {
+            "description": "This account lives on wsocial.network.",
+            "lang": "en",
+            "name": "wsocial.network"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "yugoslavia-best",
+        "locales": [
+          {
+            "description": "This account lives on yugoslavia.best.",
+            "lang": "en",
+            "name": "yugoslavia.best"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "zio-blue",
+        "locales": [
+          {
+            "description": "This account lives on zio.blue.",
+            "lang": "en",
+            "name": "zio.blue"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "zoner-work",
+        "locales": [
+          {
+            "description": "This account lives on zoner.work.",
+            "lang": "en",
+            "name": "zoner.work"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "zwsp-xyz",
+        "locales": [
+          {
+            "description": "This account lives on zwsp.xyz.",
+            "lang": "en",
+            "name": "zwsp.xyz"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "bluesky-pds",
+      "rsky",
+      "tranquil",
+      "cocoon",
+      "zds",
+      "cirrus",
+      "vlpds",
+      "atproto-pds",
+      "arroba",
+      "millipds",
+      "mypds",
+      "pegasus",
+      "pds-js",
+      "custos",
+      "rustproto",
+      "dnproto",
+      "gleam-pds",
+      "micropod",
+      "danaus",
+      "picopds",
+      "perlsky",
+      "pdsharp",
+      "hexpds",
+      "atompds",
+      "alteran",
+      "metalbear",
+      "localpds",
+      "scala-pds",
+      "clojure-pds",
+      "blue-nile-pds",
+      "robby",
+      "custorium",
+      "socialweb-pds",
+      "freeslab",
+      "perohub",
+      "tidepool",
+      "concrnt-atproto-bridge",
+      "trunk",
+      "pdsaas",
+      "rx-sns",
+      "commit-host",
+      "didbot",
+      "seiran",
+      "rust-pds-cloudflare",
+      "rookery",
+      "jetbridge",
+      "at-sdp",
+      "archival",
+      "bluepds",
+      "activities-next",
+      "gsv-pds",
+      "mongoose",
+      "matrix-appservice-atproto",
+      "pdsd",
+      "atforge",
+      "at-ground-up",
+      "aozora-pds",
+      "cloud-brain",
+      "skept-propolis",
+      "woodstar",
+      "bluetide",
+      "agora",
+      "jgs",
+      "bytescape",
+      "rocksky",
+      "grilledcheese",
+      "riddims",
+      "oriom",
+      "svpn-social",
+      "tuna",
+      "uchu",
+      "atchan",
+      "atprotify",
+      "brightblur",
+      "wingspan",
+      "monolith",
+      "wickwork",
+      "satrepo",
+      "streamplace",
+      "cymru",
+      "abnormal-zip",
+      "aesthetic-computer",
+      "akizuki-best",
+      "altq-net",
+      "atpota-to",
+      "blacksky-app",
+      "bnbdiscord-net",
+      "bookhive-social",
+      "certified-one",
+      "comind-network",
+      "commonscomputer-com",
+      "cryptoanarchy-network",
+      "cupcap-org",
+      "cybernetica-cc",
+      "doll-systems",
+      "dummy-to",
+      "ebil-club",
+      "eurosky-social",
+      "evil-gay",
+      "familiar-at",
+      "faxo-com",
+      "geese-blue",
+      "girlonthemoon-xyz",
+      "hellthread-pro",
+      "leafplaza-eu",
+      "losers-club",
+      "madoka-systems",
+      "margin-cafe",
+      "medsky-network",
+      "mycelial-network",
+      "northsky-social",
+      "npmx-social",
+      "oathling-world",
+      "objkt-social",
+      "paperclover-net",
+      "pcpulse-us",
+      "popbob-wtf",
+      "problemeowtic-net",
+      "rat-mom",
+      "roomy-chat",
+      "sakurasora-social",
+      "scoreflo-at",
+      "seiran-beta-org",
+      "seiran-org",
+      "selfhosted-social",
+      "sharkgirl-pet",
+      "shendrick-net",
+      "ship-space",
+      "sillyand-gay",
+      "simpler-sns-jp",
+      "skyen-live",
+      "sprk-so",
+      "sqrk-dev",
+      "surf-social",
+      "svpn-com",
+      "synth-download",
+      "t-tkiss-ing",
+      "tgirl-cloud",
+      "tngl-sh",
+      "tny-im",
+      "tokyonight-city",
+      "totallynotseth-dev",
+      "tranquil-farm",
+      "vaguely-art",
+      "venki-dev",
+      "veryroundbird-house",
+      "vixen-computer",
+      "wafrn-net",
+      "witchcraft-systems",
+      "wndr-chat",
+      "wsocial-network",
+      "yugoslavia-best",
+      "zio-blue",
+      "zoner-work",
+      "zwsp-xyz"
+    ]
+  },
+  "subjectTypes": [
+    "account"
+  ]
+}
