@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:hqyudxj3prlec2prd6vtpwjv/app.bsky.labeler.service/self",
-  "cid": "bafyreihzyfsw4wrukplo7s3tocueguqosickytl36aqzzrppkyemsknvgu",
+  "cid": "bafyreibdqymaqzwypluk4xcenk72mkijjipn2m5h4rg2x45o6lzc7o2hti",
   "creator": {
     "did": "did:plc:hqyudxj3prlec2prd6vtpwjv",
     "handle": "labeler.xlz.ca",
@@ -25,7 +25,7 @@
     "description": "a labeler. run by @nsnw.ca.",
     "indexedAt": "2026-10-26T10:04:20.736Z"
   },
-  "indexedAt": "2026-10-27T21:10:07.685Z",
+  "indexedAt": "2026-12-04T15:04:10.455Z",
   "labels": [],
   "policies": {
     "$type": "app.bsky.labeler.defs#labelerPolicies",
@@ -61,11 +61,232 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "hide",
+        "identifier": "gaza-scam-bots",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Gaza scam bots",
+            "lang": "en",
+            "name": "Gaza scam bots"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hammer-and-sickle",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Hammer and sickle in name/bio",
+            "lang": "en",
+            "name": "Hammer and Sickle"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "political-meme-reposter",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Mainly reposts political memes",
+            "lang": "en",
+            "name": "Political meme re-poster"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "suspected-follow-farmer",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "High follow and following count",
+            "lang": "en",
+            "name": "Suspected follow farmer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "weird-account-smell",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Non-specific, something-feels-off-about-this-account label",
+            "lang": "en",
+            "name": "Weird account smell"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "antisemitism",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Anti-semitism posters/reposters/likers",
+            "lang": "en",
+            "name": "Anti-semitism"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "islamophobia",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Islamophobia posters/reposters/likers",
+            "lang": "en",
+            "name": "Islamophobia"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "transphobia",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Transphobia posters/reposters/likers",
+            "lang": "en",
+            "name": "Transphobia"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dogpile",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Dogpile activity",
+            "lang": "en",
+            "name": "Dogpile activity"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "anti-social",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "General anti-social activity",
+            "lang": "en",
+            "name": "Anti-social activity"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "american-exceptionalism",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "American exceptionalism",
+            "lang": "en",
+            "name": "American exceptionalism"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "gaza-scam-enablers",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Gaza scam-bot enablers/reposters/likers",
+            "lang": "en",
+            "name": "Gaza scam enablers"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "weird",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Just plain weird",
+            "lang": "en",
+            "name": "Weird"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
       "calgary",
-      "dem-tea-party"
+      "dem-tea-party",
+      "gaza-scam-bots",
+      "hammer-and-sickle",
+      "political-meme-reposter",
+      "suspected-follow-farmer",
+      "weird-account-smell",
+      "antisemitism",
+      "islamophobia",
+      "transphobia",
+      "dogpile",
+      "anti-social",
+      "american-exceptionalism",
+      "gaza-scam-enablers",
+      "weird"
     ]
   },
   "subjectTypes": [
