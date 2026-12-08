@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:4ffrdzuhiq4coouadh5btkbf/app.bsky.labeler.service/self",
-  "cid": "bafyreihm2o23rqcomsglewsqw7djk2jnjr4ugfcirsrp4l73nhbf65eclm",
+  "cid": "bafyreiedn57lnti5u3q7eaehzc6me2smeinfboo4v77sz53cdtgmsx5j3i",
   "creator": {
     "did": "did:plc:4ffrdzuhiq4coouadh5btkbf",
     "handle": "papercut.rodeo",
@@ -17,38 +17,10 @@
     "description": "Experimental labeler for posts which aren’t malicious, but some people may wish to avoid.\n\nDisclaimer: This labeler is fully automated, there’s no human passing judgement on you, and only subscribers will see them.",
     "indexedAt": "2026-10-26T00:11:32.246Z"
   },
-  "indexedAt": "2026-12-02T14:46:29.643Z",
+  "indexedAt": "2026-12-07T20:43:10.451Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
-      {
-        "adultOnly": false,
-        "blurs": "media",
-        "defaultSetting": "warn",
-        "identifier": "gif",
-        "locales": [
-          {
-            "description": "Posts containing a GIF.",
-            "lang": "en",
-            "name": "GIFs"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "adultOnly": false,
-        "blurs": "content",
-        "defaultSetting": "warn",
-        "identifier": "gif-only",
-        "locales": [
-          {
-            "description": "Posts containing _only_ a GIF.",
-            "lang": "en",
-            "name": "GIFs Only"
-          }
-        ],
-        "severity": "inform"
-      },
       {
         "adultOnly": false,
         "blurs": "content",
@@ -107,8 +79,6 @@
       }
     ],
     "labelValues": [
-      "gif",
-      "gif-only",
       "quote-chain",
       "quote-bait",
       "gif-reply-stranger",
