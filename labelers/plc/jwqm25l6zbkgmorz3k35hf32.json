@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:jwqm25l6zbkgmorz3k35hf32/app.bsky.labeler.service/self",
-  "cid": "bafyreiaycj3wwy75jnirzlmebceepu4izixc4jij2eathsfe63vmwmneim",
+  "cid": "bafyreihq2e3uo73hwk4p5fb3e3mtx2pk5ds2ox3rywepj7g3yyjq4xvcri",
   "creator": {
     "did": "did:plc:jwqm25l6zbkgmorz3k35hf32",
     "handle": "curationkeeper.bsky.social",
@@ -37,10 +37,53 @@
     "description": "Just experimenting with labellers 🙃\n\n.\n\n. Hey this is a temp long description to test out spacing for something",
     "indexedAt": "2026-12-05T22:27:15.754Z"
   },
-  "indexedAt": "2026-12-04T20:06:48.152Z",
+  "indexedAt": "2026-12-12T11:14:52.242Z",
   "labels": [],
   "policies": {
-    "labelValueDefinitions": [],
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "contains-skeet",
+        "locales": [
+          {
+            "description": "",
+            "lang": "en",
+            "name": "Contains the word: Skeet"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "contains-xitter",
+        "locales": [
+          {
+            "description": "",
+            "lang": "en",
+            "name": "Contains the word: Xitter"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "contains-xwitter",
+        "locales": [
+          {
+            "description": "",
+            "lang": "en",
+            "name": "Contains the word: Xwitter"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
     "labelValues": [
       "missing-alt-text",
       "contains-skeet",
