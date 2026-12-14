@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:jwqm25l6zbkgmorz3k35hf32/app.bsky.labeler.service/self",
-  "cid": "bafyreihq2e3uo73hwk4p5fb3e3mtx2pk5ds2ox3rywepj7g3yyjq4xvcri",
+  "cid": "bafyreiasz7f2vw4mv7t4frex27qh3uda56anqg36ipy4jyhqn3bcejz7h4",
   "creator": {
     "did": "did:plc:jwqm25l6zbkgmorz3k35hf32",
     "handle": "curationkeeper.bsky.social",
@@ -37,7 +37,7 @@
     "description": "Just experimenting with labellers 🙃\n\n.\n\n. Hey this is a temp long description to test out spacing for something",
     "indexedAt": "2026-12-05T22:27:15.754Z"
   },
-  "indexedAt": "2026-12-13T08:38:13.345Z",
+  "indexedAt": "2026-12-13T21:58:13.344Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -82,13 +82,29 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "has-link-chaturbate",
+        "locales": [
+          {
+            "description": "",
+            "lang": "en",
+            "name": "Chaturbate link"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
       "missing-alt-text",
       "contains-skeet",
       "contains-xitter",
-      "contains-xwitter"
+      "contains-xwitter",
+      "has-link-chaturbate",
+      "has-link-twitch"
     ]
   },
   "reasonTypes": [
