@@ -1,0 +1,59 @@
+{
+  "uri": "at://did:plc:xrak56yfhyozgwp5yxyf3j7g/app.bsky.labeler.service/self",
+  "cid": "bafyreiajzlxbr64g6oh4tcqfyrgfuvjga5ioddsgy4bunbpncluqkejwem",
+  "creator": {
+    "did": "did:plc:xrak56yfhyozgwp5yxyf3j7g",
+    "handle": "antiantimultipail.bsky.social",
+    "displayName": "Anti \"Anti-MultiPail\" Labeler",
+    "pronouns": "paint/pour/cleanup",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xrak56yfhyozgwp5yxyf3j7g/bafkreidsmdxap5xlub3cqloama2o66pci2s44z5xjeqvhihgqmclsqvkba",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-15T04:40:45.946Z",
+    "description": "Trying to make Bluesky usable for painting, pouring & cleanup.\n\nAppeals go in the bucket.",
+    "indexedAt": "2026-12-15T05:30:01.749Z"
+  },
+  "indexedAt": "2026-12-15T04:48:44.344Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bucket-hater",
+        "locales": [
+          {
+            "description": "Subscribes to anti-pail blocklists or otherwise seems poorly disposed for productive pouring.",
+            "lang": "en",
+            "name": "Bucket Hater"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "bucket-slurrer",
+        "locales": [
+          {
+            "description": "Uses slurs for pails in earnest (i.e., not mention or mockery of the concept) or defends doing so.",
+            "lang": "en",
+            "name": "Bucket Slur User"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "bucket-hater",
+      "bucket-slurrer"
+    ]
+  }
+}
