@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:e4elbtctnfqocyfcml6h2lf7/app.bsky.labeler.service/self",
-  "cid": "bafyreig6uqpn2k2x5wegyk4t3yw3fd2nfbjpucgplivbcy55kbtopdbrau",
+  "cid": "bafyreiaievdvzkn4urz7546ym4zke3u7sofyylk3s5xe7jxkjee535ir3i",
   "creator": {
     "did": "did:plc:e4elbtctnfqocyfcml6h2lf7",
     "handle": "skywatch.blue",
@@ -21,7 +21,7 @@
     "description": "Independent Labeling Service | Not able to perform takedowns.\n\nNot associated with SkySentry.",
     "indexedAt": "2026-09-12T15:49:49.958Z"
   },
-  "indexedAt": "2026-11-30T17:41:07.943Z",
+  "indexedAt": "2026-12-15T20:35:01.853Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -29,12 +29,12 @@
         "adultOnly": false,
         "blurs": "none",
         "defaultSetting": "ignore",
-        "identifier": "listifications-user",
+        "identifier": "is-edited",
         "locales": [
           {
-            "description": "Applied to accounts which follow listifications.app",
+            "description": "Applied to posts which have been edited. This is not a judgement on the content or quality of the post, but designed to make fact it has been edited more visible.",
             "lang": "en",
-            "name": "Listifications User"
+            "name": "Post Edited"
           }
         ],
         "severity": "inform"
@@ -549,6 +549,7 @@
       "inauthentic-fundraising",
       "intolerance",
       "inverted-red-triangle",
+      "is-edited",
       "low-quality-replies",
       "maga-trump",
       "nazi-symbolism",
@@ -586,7 +587,8 @@
     "tools.ozone.report.defs#reasonSelfHarmContent",
     "tools.ozone.report.defs#reasonSelfHarmED",
     "tools.ozone.report.defs#reasonSelfHarmStunts",
-    "tools.ozone.report.defs#reasonOther"
+    "tools.ozone.report.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonAppeal"
   ],
   "subjectTypes": [
     "account",

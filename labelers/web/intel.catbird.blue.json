@@ -1,0 +1,121 @@
+{
+  "uri": "at://did:web:intel.catbird.blue/app.bsky.labeler.service/self",
+  "cid": "bafyreiehuli6bsmpu5akq6ep7ilft3el62pisqmyadofaddwoqyhscjqfe",
+  "creator": {
+    "did": "did:web:intel.catbird.blue",
+    "handle": "intel.catbird.blue",
+    "displayName": "Catbird Anti-Spam Labeler",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-16T09:45:28.416Z",
+    "description": "Automated ATProto anti-spam & bot labeler for Catbird (catbird.blue). Emits signed labels for follow-spam (advisory warning only; never hides posts), reply/solicitation funnels, cloaked replies, mention spam, and temporary account takeovers.",
+    "indexedAt": "2026-12-16T09:45:28.416Z"
+  },
+  "indexedAt": "2026-12-16T09:45:28.416Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "follow-spam",
+        "locales": [
+          {
+            "description": "Account exhibits automated mass-follow or follow/unfollow churn behavior. Informational warning only; posts from this account are never hidden.",
+            "lang": "en",
+            "name": "Follow Spam"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "automated-funnel",
+        "locales": [
+          {
+            "description": "Account exhibits coordinated or synthetic automated reply funnel patterns. Shown as a soft informational warning.",
+            "lang": "en",
+            "name": "Automated Reply Funnel"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "compromised-account",
+        "locales": [
+          {
+            "description": "Temporary 72-hour advisory label applied when an established account shows sudden spam or account takeover activity. Automatically cleared upon recovery.",
+            "lang": "en",
+            "name": "Possibly Compromised Account"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "solicitation-funnel",
+        "locales": [
+          {
+            "description": "Account runs unsolicited mass solicitation, scam, or off-platform lure reply funnels.",
+            "lang": "en",
+            "name": "Solicitation Funnel Spam"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "cloaked-reply",
+        "locales": [
+          {
+            "description": "Account uses self-URI or own-repo mention cloaking techniques to inject unsolicited spam replies.",
+            "lang": "en",
+            "name": "Cloaked Reply Spam"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "mention-spam",
+        "locales": [
+          {
+            "description": "Account sends high-volume unsolicited cold mentions to unrelated users.",
+            "lang": "en",
+            "name": "Mention Spam"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "follow-spam",
+      "automated-funnel",
+      "compromised-account",
+      "solicitation-funnel",
+      "cloaked-reply",
+      "mention-spam"
+    ]
+  },
+  "subjectTypes": [
+    "account",
+    "record"
+  ]
+}

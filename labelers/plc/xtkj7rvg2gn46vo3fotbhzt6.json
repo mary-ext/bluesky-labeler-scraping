@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:xtkj7rvg2gn46vo3fotbhzt6/app.bsky.labeler.service/self",
-  "cid": "bafyreiaq2kxw7u4dnoeugawpqwqhnsrusuzlgv4nbbndbdz6dui3memc7q",
+  "cid": "bafyreiglrlvz6fd3zxwn2yit5lyslsz4ubmjvfkxlegorcyj5oshymaire",
   "creator": {
     "did": "did:plc:xtkj7rvg2gn46vo3fotbhzt6",
     "handle": "nzfeed.bsky.social",
@@ -16,7 +16,7 @@
     "createdAt": "2026-11-16T01:00:09.650Z",
     "indexedAt": "2026-11-16T01:00:21.150Z"
   },
-  "indexedAt": "2026-12-14T04:33:32.555Z",
+  "indexedAt": "2026-12-16T10:00:09.248Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -33,10 +33,159 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-political",
+        "locales": [
+          {
+            "description": "The model thinks this post is political: government, politicians, policy, elections or political news. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Political"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-link",
+        "locales": [
+          {
+            "description": "The model thinks this post shares an article, with little or nothing of the poster's own. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-low-effort",
+        "locales": [
+          {
+            "description": "The model thinks this post is a reaction that adds nothing. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Low effort"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-commentary",
+        "locales": [
+          {
+            "description": "The model thinks this post says something of the poster's own. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Commentary"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-nz-local",
+        "locales": [
+          {
+            "description": "The model thinks this post is from someone in Aotearoa / New Zealand. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML NZ local"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-nz-global",
+        "locales": [
+          {
+            "description": "The model thinks this post is about New Zealand from overseas. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML NZ global"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-not-nz",
+        "locales": [
+          {
+            "description": "The model thinks this post isn't about New Zealand at all. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Not NZ"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-spam",
+        "locales": [
+          {
+            "description": "The model thinks this post is spam: automated or bulk posting, scams or engagement bait. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Spam"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-marketing",
+        "locales": [
+          {
+            "description": "The model thinks this post sells or advertises something. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML Marketing"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
-      "nz-political"
+      "nz-political",
+      "ml-political",
+      "ml-link",
+      "ml-low-effort",
+      "ml-commentary",
+      "ml-nz-local",
+      "ml-nz-global",
+      "ml-not-nz",
+      "ml-spam",
+      "ml-marketing"
     ]
-  }
+  },
+  "reasonTypes": [
+    "com.atproto.moderation.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonAppeal",
+    "tools.ozone.report.defs#reasonOther",
+    "tools.ozone.report.defs#reasonMisleadingOther",
+    "tools.ozone.report.defs#reasonAppeal"
+  ],
+  "subjectTypes": [
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post"
+  ]
 }

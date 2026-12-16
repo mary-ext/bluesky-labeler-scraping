@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:diitczh77g62vvea5fjbbz6b/app.bsky.labeler.service/self",
-  "cid": "bafyreic6o4lzv6pzh6p3jdzhjfih6syculk27txomudfzlktongozo3pym",
+  "cid": "bafyreib6527hcvzsaqzwaufydhexbhtxcpavwdsytpuxibrzurv2n4paoa",
   "creator": {
     "did": "did:plc:diitczh77g62vvea5fjbbz6b",
     "handle": "nyt-labeler-dev.bsky.social",
@@ -25,7 +25,7 @@
     "description": "This labeler will add annotations to any skeet that contains a link to a NY Times article. It will add what section of the paper it is from and sometimes also the author, so you can tell if you are about to click into a hellscape before you do it.",
     "indexedAt": "2026-10-27T02:58:13.775Z"
   },
-  "indexedAt": "2026-12-15T07:01:23.648Z",
+  "indexedAt": "2026-12-16T07:00:58.647Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -1319,12 +1319,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "ana-swanson",
+        "identifier": "reid-j-epstein",
         "locales": [
           {
-            "description": "Articles authored by Ana Swanson for The New York Times",
+            "description": "Articles authored by Reid J. Epstein for The New York Times",
             "lang": "en",
-            "name": "Ana Swanson"
+            "name": "Reid J. Epstein"
           }
         ],
         "severity": "inform"
@@ -1332,12 +1332,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "reid-j-epstein",
+        "identifier": "ana-swanson",
         "locales": [
           {
-            "description": "Articles authored by Reid J. Epstein for The New York Times",
+            "description": "Articles authored by Ana Swanson for The New York Times",
             "lang": "en",
-            "name": "Reid J. Epstein"
+            "name": "Ana Swanson"
           }
         ],
         "severity": "inform"
@@ -1553,6 +1553,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "hamed-aleaziz",
+        "locales": [
+          {
+            "description": "Articles authored by Hamed Aleaziz for The New York Times",
+            "lang": "en",
+            "name": "Hamed Aleaziz"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "jonathan-swan",
         "locales": [
           {
@@ -1579,12 +1592,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "hamed-aleaziz",
+        "identifier": "luke-broadwater",
         "locales": [
           {
-            "description": "Articles authored by Hamed Aleaziz for The New York Times",
+            "description": "Articles authored by Luke Broadwater for The New York Times",
             "lang": "en",
-            "name": "Hamed Aleaziz"
+            "name": "Luke Broadwater"
           }
         ],
         "severity": "inform"
@@ -1592,12 +1605,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "luke-broadwater",
+        "identifier": "mitch-smith",
         "locales": [
           {
-            "description": "Articles authored by Luke Broadwater for The New York Times",
+            "description": "Articles authored by Mitch Smith for The New York Times",
             "lang": "en",
-            "name": "Luke Broadwater"
+            "name": "Mitch Smith"
           }
         ],
         "severity": "inform"
@@ -1631,38 +1644,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "neil-vigdor",
-        "locales": [
-          {
-            "description": "Articles authored by Neil Vigdor for The New York Times",
-            "lang": "en",
-            "name": "Neil Vigdor"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "zach-montague",
         "locales": [
           {
             "description": "Articles authored by Zach Montague for The New York Times",
             "lang": "en",
             "name": "Zach Montague"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "abbie-vansickle",
-        "locales": [
-          {
-            "description": "Articles authored by Abbie VanSickle for The New York Times",
-            "lang": "en",
-            "name": "Abbie VanSickle"
           }
         ],
         "severity": "inform"
@@ -1683,12 +1670,51 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "neil-vigdor",
+        "locales": [
+          {
+            "description": "Articles authored by Neil Vigdor for The New York Times",
+            "lang": "en",
+            "name": "Neil Vigdor"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "abbie-vansickle",
+        "locales": [
+          {
+            "description": "Articles authored by Abbie VanSickle for The New York Times",
+            "lang": "en",
+            "name": "Abbie VanSickle"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "anna-griffin",
         "locales": [
           {
             "description": "Articles authored by Anna Griffin for The New York Times",
             "lang": "en",
             "name": "Anna Griffin"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "david-e-sanger",
+        "locales": [
+          {
+            "description": "Articles authored by David E. Sanger for The New York Times",
+            "lang": "en",
+            "name": "David E. Sanger"
           }
         ],
         "severity": "inform"
@@ -1709,32 +1735,6 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "mitch-smith",
-        "locales": [
-          {
-            "description": "Articles authored by Mitch Smith for The New York Times",
-            "lang": "en",
-            "name": "Mitch Smith"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "lisa-lerer",
-        "locales": [
-          {
-            "description": "Articles authored by Lisa Lerer for The New York Times",
-            "lang": "en",
-            "name": "Lisa Lerer"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "benjamin-oreskes",
         "locales": [
           {
@@ -1748,12 +1748,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "david-e-sanger",
+        "identifier": "lisa-lerer",
         "locales": [
           {
-            "description": "Articles authored by David E. Sanger for The New York Times",
+            "description": "Articles authored by Lisa Lerer for The New York Times",
             "lang": "en",
-            "name": "David E. Sanger"
+            "name": "Lisa Lerer"
           }
         ],
         "severity": "inform"
@@ -1800,6 +1800,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "edward-wong",
+        "locales": [
+          {
+            "description": "Articles authored by Edward Wong for The New York Times",
+            "lang": "en",
+            "name": "Edward Wong"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "tony-romm",
         "locales": [
           {
@@ -1819,19 +1832,6 @@
             "description": "Articles authored by Dana Rubinstein for The New York Times",
             "lang": "en",
             "name": "Dana Rubinstein"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "edward-wong",
-        "locales": [
-          {
-            "description": "Articles authored by Edward Wong for The New York Times",
-            "lang": "en",
-            "name": "Edward Wong"
           }
         ],
         "severity": "inform"
@@ -1878,6 +1878,32 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "alan-rappeport",
+        "locales": [
+          {
+            "description": "Articles authored by Alan Rappeport for The New York Times",
+            "lang": "en",
+            "name": "Alan Rappeport"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "jenna-russell",
+        "locales": [
+          {
+            "description": "Articles authored by Jenna Russell for The New York Times",
+            "lang": "en",
+            "name": "Jenna Russell"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "john-ismay",
         "locales": [
           {
@@ -1904,38 +1930,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "jenna-russell",
-        "locales": [
-          {
-            "description": "Articles authored by Jenna Russell for The New York Times",
-            "lang": "en",
-            "name": "Jenna Russell"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "nick-corasaniti",
         "locales": [
           {
             "description": "Articles authored by Nick Corasaniti for The New York Times",
             "lang": "en",
             "name": "Nick Corasaniti"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "alan-rappeport",
-        "locales": [
-          {
-            "description": "Articles authored by Alan Rappeport for The New York Times",
-            "lang": "en",
-            "name": "Alan Rappeport"
           }
         ],
         "severity": "inform"
@@ -1995,6 +1995,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "ernesto-londono",
+        "locales": [
+          {
+            "description": "Articles authored by Ernesto Londoño for The New York Times",
+            "lang": "en",
+            "name": "Ernesto Londoño"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "j-david-goodman",
         "locales": [
           {
@@ -2034,12 +2047,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "mark-walker",
+        "identifier": "bret-stephens",
         "locales": [
           {
-            "description": "Articles authored by Mark Walker for The New York Times",
+            "description": "Articles authored by Bret Stephens for The New York Times",
             "lang": "en",
-            "name": "Mark Walker"
+            "name": "Bret Stephens"
           }
         ],
         "severity": "inform"
@@ -2047,12 +2060,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "bret-stephens",
+        "identifier": "mark-walker",
         "locales": [
           {
-            "description": "Articles authored by Bret Stephens for The New York Times",
+            "description": "Articles authored by Mark Walker for The New York Times",
             "lang": "en",
-            "name": "Bret Stephens"
+            "name": "Mark Walker"
           }
         ],
         "severity": "inform"
@@ -2073,12 +2086,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "ernesto-londono",
+        "identifier": "frank-bruni",
         "locales": [
           {
-            "description": "Articles authored by Ernesto Londoño for The New York Times",
+            "description": "Articles authored by Frank Bruni for The New York Times",
             "lang": "en",
-            "name": "Ernesto Londoño"
+            "name": "Frank Bruni"
           }
         ],
         "severity": "inform"
@@ -2086,12 +2099,25 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "frank-bruni",
+        "identifier": "katie-rogers",
         "locales": [
           {
-            "description": "Articles authored by Frank Bruni for The New York Times",
+            "description": "Articles authored by Katie Rogers for The New York Times",
             "lang": "en",
-            "name": "Frank Bruni"
+            "name": "Katie Rogers"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "matina-stevis-gridneff",
+        "locales": [
+          {
+            "description": "Articles authored by Matina Stevis-Gridneff for The New York Times",
+            "lang": "en",
+            "name": "Matina Stevis-Gridneff"
           }
         ],
         "severity": "inform"
@@ -2138,32 +2164,6 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "katie-rogers",
-        "locales": [
-          {
-            "description": "Articles authored by Katie Rogers for The New York Times",
-            "lang": "en",
-            "name": "Katie Rogers"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "maxine-joselow",
-        "locales": [
-          {
-            "description": "Articles authored by Maxine Joselow for The New York Times",
-            "lang": "en",
-            "name": "Maxine Joselow"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "evan-gorelick",
         "locales": [
           {
@@ -2190,12 +2190,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "matina-stevis-gridneff",
+        "identifier": "maxine-joselow",
         "locales": [
           {
-            "description": "Articles authored by Matina Stevis-Gridneff for The New York Times",
+            "description": "Articles authored by Maxine Joselow for The New York Times",
             "lang": "en",
-            "name": "Matina Stevis-Gridneff"
+            "name": "Maxine Joselow"
           }
         ],
         "severity": "inform"
@@ -2346,6 +2346,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "michael-crowley",
+        "locales": [
+          {
+            "description": "Articles authored by Michael Crowley for The New York Times",
+            "lang": "en",
+            "name": "Michael Crowley"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "christina-jewett",
         "locales": [
           {
@@ -2365,19 +2378,6 @@
             "description": "Articles authored by Greg Jaffe for The New York Times",
             "lang": "en",
             "name": "Greg Jaffe"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "michael-crowley",
-        "locales": [
-          {
-            "description": "Articles authored by Michael Crowley for The New York Times",
-            "lang": "en",
-            "name": "Michael Crowley"
           }
         ],
         "severity": "inform"
@@ -2463,6 +2463,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "adam-sella",
+        "locales": [
+          {
+            "description": "Articles authored by Adam Sella for The New York Times",
+            "lang": "en",
+            "name": "Adam Sella"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "anatoly-kurmanaev",
         "locales": [
           {
@@ -2495,19 +2508,6 @@
             "description": "Articles authored by Nicholas Kristof for The New York Times",
             "lang": "en",
             "name": "Nicholas Kristof"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "adam-sella",
-        "locales": [
-          {
-            "description": "Articles authored by Adam Sella for The New York Times",
-            "lang": "en",
-            "name": "Adam Sella"
           }
         ],
         "severity": "inform"
@@ -2593,6 +2593,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "eric-lipton",
+        "locales": [
+          {
+            "description": "Articles authored by Eric Lipton for The New York Times",
+            "lang": "en",
+            "name": "Eric Lipton"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "jennifer-medina",
         "locales": [
           {
@@ -2619,12 +2632,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "charlie-savage",
+        "identifier": "andrew-duehren",
         "locales": [
           {
-            "description": "Articles authored by Charlie Savage for The New York Times",
+            "description": "Articles authored by Andrew Duehren for The New York Times",
             "lang": "en",
-            "name": "Charlie Savage"
+            "name": "Andrew Duehren"
           }
         ],
         "severity": "inform"
@@ -2632,12 +2645,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "eric-lipton",
+        "identifier": "charlie-savage",
         "locales": [
           {
-            "description": "Articles authored by Eric Lipton for The New York Times",
+            "description": "Articles authored by Charlie Savage for The New York Times",
             "lang": "en",
-            "name": "Eric Lipton"
+            "name": "Charlie Savage"
           }
         ],
         "severity": "inform"
@@ -2664,19 +2677,6 @@
             "description": "Articles authored by Sarah Kliff for The New York Times",
             "lang": "en",
             "name": "Sarah Kliff"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "andrew-duehren",
-        "locales": [
-          {
-            "description": "Articles authored by Andrew Duehren for The New York Times",
-            "lang": "en",
-            "name": "Andrew Duehren"
           }
         ],
         "severity": "inform"
@@ -2762,6 +2762,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "thomas-b-edsall",
+        "locales": [
+          {
+            "description": "Articles authored by Thomas B. Edsall for The New York Times",
+            "lang": "en",
+            "name": "Thomas B. Edsall"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "aishvarya-kavi",
         "locales": [
           {
@@ -2794,19 +2807,6 @@
             "description": "Articles authored by Evan Reynolds for The New York Times",
             "lang": "en",
             "name": "Evan Reynolds"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "thomas-b-edsall",
-        "locales": [
-          {
-            "description": "Articles authored by Thomas B. Edsall for The New York Times",
-            "lang": "en",
-            "name": "Thomas B. Edsall"
           }
         ],
         "severity": "inform"
@@ -6201,8 +6201,8 @@
       "eric-schmitt",
       "maggie-haberman",
       "leo-sands",
-      "ana-swanson",
       "reid-j-epstein",
+      "ana-swanson",
       "julian-e-barnes",
       "ishani-desai",
       "alan-feuer",
@@ -6219,56 +6219,56 @@
       "mack-liederman",
       "john-yoon",
       "emily-davies",
+      "hamed-aleaziz",
       "jonathan-swan",
       "devlin-barrett",
-      "hamed-aleaziz",
       "luke-broadwater",
+      "mitch-smith",
       "robert-jimison",
       "kellen-browning",
-      "neil-vigdor",
       "zach-montague",
-      "abbie-vansickle",
       "annie-karni",
+      "neil-vigdor",
+      "abbie-vansickle",
       "anna-griffin",
-      "farnaz-fassihi",
-      "mitch-smith",
-      "lisa-lerer",
-      "benjamin-oreskes",
       "david-e-sanger",
+      "farnaz-fassihi",
+      "benjamin-oreskes",
+      "lisa-lerer",
       "karoun-demirjian",
       "carl-hulse",
       "david-ovalle",
+      "edward-wong",
       "tony-romm",
       "dana-rubinstein",
-      "edward-wong",
       "erica-l-green",
       "tripp-mickle",
       "david-french",
+      "alan-rappeport",
+      "jenna-russell",
       "john-ismay",
       "glenn-thrush",
-      "jenna-russell",
       "nick-corasaniti",
-      "alan-rappeport",
       "catie-edmondson",
       "ezra-klein",
       "chris-cameron",
       "shawn-hubler",
+      "ernesto-londono",
       "j-david-goodman",
       "ruth-igielnik",
       "jamelle-bouie",
-      "mark-walker",
       "bret-stephens",
+      "mark-walker",
       "laurel-rosenhall",
-      "ernesto-londono",
       "frank-bruni",
+      "katie-rogers",
+      "matina-stevis-gridneff",
       "peter-baker",
       "apoorva-mandavilli",
       "david-mccabe",
-      "katie-rogers",
-      "maxine-joselow",
       "evan-gorelick",
       "jack-healy",
-      "matina-stevis-gridneff",
+      "maxine-joselow",
       "the-editorial-board",
       "lauren-mcgaughy",
       "shawn-mccreesh",
@@ -6280,42 +6280,42 @@
       "adam-liptak",
       "helene-cooper",
       "julie-bosman",
+      "michael-crowley",
       "christina-jewett",
       "greg-jaffe",
-      "michael-crowley",
       "michelle-goldberg",
       "olivia-diaz",
       "reis-thebault",
       "campbell-robertson",
       "jessica-grose",
       "sheryl-gay-stolberg",
+      "adam-sella",
       "anatoly-kurmanaev",
       "caroline-soler",
       "nicholas-kristof",
-      "adam-sella",
       "jazmine-ulloa",
       "michelle-cottle",
       "katie-glueck",
       "michael-c-bender",
       "paul-mozur",
       "david-w-chen",
+      "eric-lipton",
       "jennifer-medina",
       "richard-fausset",
+      "andrew-duehren",
       "charlie-savage",
-      "eric-lipton",
       "ross-douthat",
       "sarah-kliff",
-      "andrew-duehren",
       "rebecca-davis-o-brien",
       "david-a-fahrenthold",
       "david-yaffe-bellany",
       "mattathias-schwartz",
       "michael-s-schmidt",
       "stuart-a-thompson",
+      "thomas-b-edsall",
       "aishvarya-kavi",
       "benjamin-weiser",
       "evan-reynolds",
-      "thomas-b-edsall",
       "thomas-l-friedman",
       "rollin-hu",
       "ronen-bergman",
