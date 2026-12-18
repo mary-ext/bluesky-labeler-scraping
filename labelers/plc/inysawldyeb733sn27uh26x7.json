@@ -1,0 +1,57 @@
+{
+  "uri": "at://did:plc:inysawldyeb733sn27uh26x7/app.bsky.labeler.service/self",
+  "cid": "bafyreigoujdesoqtx45awqg7lgi6bolvy6h3pymvslx3qwaawmp2743lc4",
+  "creator": {
+    "did": "did:plc:inysawldyeb733sn27uh26x7",
+    "handle": "editlabeler.bsky.social",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:inysawldyeb733sn27uh26x7/bafkreic7sgny7yozb3smnzkxumzm4ste74enylld3vxi4h6zxiwiycf3dq",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-17T18:24:47.046Z",
+    "description": "I provide labels to show whether (and when) an account has used Bluesky's \"edit post\" feature (new in beta as of Dec. 15, 2026). @dgottlieb.com made me.",
+    "indexedAt": "2026-12-17T18:49:25.550Z"
+  },
+  "indexedAt": "2026-12-17T18:35:02.645Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "edited-recently",
+        "locales": [
+          {
+            "description": "This account edited a post in the last 7 days.",
+            "lang": "en",
+            "name": "Edited recently"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "edited-posts",
+        "locales": [
+          {
+            "description": "This account has edited a post since Bluesky added post editing (Dec 15, 2026).",
+            "lang": "en",
+            "name": "Edited posts"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "edited-recently",
+      "edited-posts"
+    ]
+  }
+}

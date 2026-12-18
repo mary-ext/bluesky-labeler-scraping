@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:hqyudxj3prlec2prd6vtpwjv/app.bsky.labeler.service/self",
-  "cid": "bafyreibdqymaqzwypluk4xcenk72mkijjipn2m5h4rg2x45o6lzc7o2hti",
+  "cid": "bafyreifffkai7gvnfkjtsmm3eswdxnpv2kxekcwaw3uopfqy2zn5degmv4",
   "creator": {
     "did": "did:plc:hqyudxj3prlec2prd6vtpwjv",
     "handle": "labeler.xlz.ca",
@@ -25,7 +25,7 @@
     "description": "a labeler. run by @nsnw.ca.",
     "indexedAt": "2026-10-26T10:04:20.736Z"
   },
-  "indexedAt": "2026-12-04T15:04:10.455Z",
+  "indexedAt": "2026-12-17T06:10:11.647Z",
   "labels": [],
   "policies": {
     "$type": "app.bsky.labeler.defs#labelerPolicies",
@@ -269,6 +269,22 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ai-bores",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Boring people who blame AI for everything",
+            "lang": "en",
+            "name": "AI bores"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -286,15 +302,58 @@
       "anti-social",
       "american-exceptionalism",
       "gaza-scam-enablers",
-      "weird"
+      "weird",
+      "ai-bores"
     ]
   },
+  "reasonTypes": [
+    "tools.ozone.report.defs#reasonAppeal",
+    "tools.ozone.report.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonSpam",
+    "com.atproto.moderation.defs#reasonViolation",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonRude",
+    "com.atproto.moderation.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonAppeal",
+    "com.atproto.moderation.defs#reasonSexual",
+    "tools.ozone.report.defs#reasonHarassmentTroll",
+    "tools.ozone.report.defs#reasonHarassmentTargeted",
+    "tools.ozone.report.defs#reasonHarassmentHateSpeech",
+    "tools.ozone.report.defs#reasonHarassmentDoxxing",
+    "tools.ozone.report.defs#reasonHarassmentOther",
+    "tools.ozone.report.defs#reasonMisleadingBot",
+    "tools.ozone.report.defs#reasonMisleadingImpersonation",
+    "tools.ozone.report.defs#reasonMisleadingSpam",
+    "tools.ozone.report.defs#reasonMisleadingScam",
+    "tools.ozone.report.defs#reasonMisleadingOther",
+    "tools.ozone.report.defs#reasonMisleadingElections"
+  ],
   "subjectTypes": [
     "account",
-    "record"
+    "record",
+    "chat"
   ],
   "subjectCollections": [
     "app.bsky.actor.profile",
-    "app.bsky.feed.post"
+    "app.bsky.feed.post",
+    "app.bsky.feed.generator",
+    "app.bsky.graph.list",
+    "app.bsky.graph.starterpack",
+    "app.bsky.labeler.service",
+    "app.bsky.feed.like",
+    "app.bsky.feed.repost",
+    "app.bsky.graph.follow",
+    "app.bsky.graph.block",
+    "app.bsky.graph.listitem",
+    "app.bsky.graph.listblock",
+    "app.bsky.graph.verification",
+    "app.bsky.feed.threadgate",
+    "app.bsky.feed.postgate",
+    "app.bsky.actor.status",
+    "app.bsky.actor.link",
+    "app.bsky.actor.contentVisibilityDeclaration",
+    "app.bsky.graph.referencelistoptout",
+    "app.bsky.notification.declaration",
+    "chat.bsky.actor.declaration"
   ]
 }
