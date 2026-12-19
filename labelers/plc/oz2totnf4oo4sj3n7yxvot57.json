@@ -1,11 +1,12 @@
 {
   "uri": "at://did:plc:oz2totnf4oo4sj3n7yxvot57/app.bsky.labeler.service/self",
-  "cid": "bafyreigwveuwtfwupxcetxhshbfq4urv3pfaue3lzls2gcsv7xsjhu57aq",
+  "cid": "bafyreiet6l2jy2w27k3meidjttq2nprcotlmywopxvodqb4pjuqpdbc24i",
   "creator": {
     "did": "did:plc:oz2totnf4oo4sj3n7yxvot57",
     "handle": "mods.ver.ooo",
     "displayName": "Mods!",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oz2totnf4oo4sj3n7yxvot57/bafkreihqcsgfh5w4ewzyekuqibfphb7b2pem2a6tv5po7v5r4ui5gbxp4a",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:oz2totnf4oo4sj3n7yxvot57/bafkreidtmf3azmdj5y37ayc5kpletmy6k37vmtiyqsa7gipfwvfzauuicy",
     "associated": {
       "labeler": true,
       "activitySubscription": {
@@ -14,9 +15,9 @@
     },
     "labels": [],
     "createdAt": "2026-10-16T18:13:27.057Z",
-    "indexedAt": "2026-10-16T18:47:37.363Z"
+    "indexedAt": "2026-12-19T03:46:17.051Z"
   },
-  "indexedAt": "2026-11-02T15:44:14.180Z",
+  "indexedAt": "2026-12-18T16:40:11.752Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -29,14 +30,44 @@
           {
             "description": "The account display name claims a PhD.",
             "lang": "en",
-            "name": "PhD"
+            "name": "PhD in Display Name"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simcluster",
+        "locales": [
+          {
+            "description": "account identified as a member of SIMCLUSTER",
+            "lang": "en",
+            "name": "simcluster"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simcluster-friends",
+        "locales": [
+          {
+            "description": "account identified as a friend of SIMCLUSTER",
+            "lang": "en",
+            "name": "simfriends"
           }
         ],
         "severity": "inform"
       }
     ],
     "labelValues": [
-      "phd"
+      "phd",
+      "simcluster",
+      "simcluster-friends"
     ]
   }
 }

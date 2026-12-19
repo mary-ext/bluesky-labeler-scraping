@@ -1,0 +1,269 @@
+{
+  "uri": "at://did:plc:n3rtidyyvj47hu4o6cnmmfpj/app.bsky.labeler.service/self",
+  "cid": "bafyreidbmdsdfip2gnh3xwwkrger67pyndvkp2q7tftjh2nxfdpig5njiq",
+  "creator": {
+    "did": "did:plc:n3rtidyyvj47hu4o6cnmmfpj",
+    "handle": "mod.nortek.wtf",
+    "displayName": "Nortek Modération",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:n3rtidyyvj47hu4o6cnmmfpj/bafkreifpnwkqk54plje4jejfu4r2uyypi5w6z23flyty7jrggg5bmngqq4",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:n3rtidyyvj47hu4o6cnmmfpj/bafkreieml3painhs2urz2fp3fqzjjxympktmyynv57ekm7ei4vk6xkz3bu",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-18T12:54:52.452Z",
+    "description": "Service de modération et labeler officiel de nortek.wtf (Ozone).\nLabels, badges et filtrage pour la communauté Nortek.\nGéré par @nortek.wtf",
+    "indexedAt": "2026-12-18T12:57:47.749Z"
+  },
+  "indexedAt": "2026-12-18T15:58:36.255Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "equipe-nortek",
+        "locales": [
+          {
+            "description": "Compte officiel ou rédacteur de nortek.wtf.",
+            "lang": "fr",
+            "name": "Équipe Nortek"
+          },
+          {
+            "description": "Official account or writer for nortek.wtf.",
+            "lang": "en",
+            "name": "Nortek Team"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "communaute-nortek",
+        "locales": [
+          {
+            "description": "Membre actif du forum et de la communauté nortek.wtf.",
+            "lang": "fr",
+            "name": "Communauté Nortek"
+          },
+          {
+            "description": "Active member of the nortek.wtf forum and community.",
+            "lang": "en",
+            "name": "Nortek Community"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "pds-nortek",
+        "locales": [
+          {
+            "description": "Compte auto-hébergé sur le serveur Bluesky indépendant pds.nortek.wtf.",
+            "lang": "fr",
+            "name": "PDS Nortek"
+          },
+          {
+            "description": "Account self-hosted on the independent pds.nortek.wtf Bluesky PDS.",
+            "lang": "en",
+            "name": "Nortek PDS"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "homelab",
+        "locales": [
+          {
+            "description": "Serveurs maison, Proxmox, Docker, réseau et auto-hébergement.",
+            "lang": "fr",
+            "name": "Homelab & Self-hosting"
+          },
+          {
+            "description": "Home servers, Proxmox, Docker, networking and self-hosting.",
+            "lang": "en",
+            "name": "Homelab & Self-hosting"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dev-infra",
+        "locales": [
+          {
+            "description": "Développement, Linux, sysadmin et bidouille technique.",
+            "lang": "fr",
+            "name": "Dev & Infra"
+          },
+          {
+            "description": "Software development, Linux, sysadmin and technical tinkering.",
+            "lang": "en",
+            "name": "Dev & Infra"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "gamer",
+        "locales": [
+          {
+            "description": "Actualités, tests, coups de cœur et discussions gaming.",
+            "lang": "fr",
+            "name": "Jeux vidéo"
+          },
+          {
+            "description": "Video games news, reviews, favorites and gaming discussions.",
+            "lang": "en",
+            "name": "Gaming"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "retro-gaming",
+        "locales": [
+          {
+            "description": "Consoles rétro, classiques du jeu vidéo et émulation.",
+            "lang": "fr",
+            "name": "Rétrogaming"
+          },
+          {
+            "description": "Retro consoles, classic video games and emulation.",
+            "lang": "en",
+            "name": "Retrogaming"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "indie-game",
+        "locales": [
+          {
+            "description": "Création, découverte et actus autour des jeux indés.",
+            "lang": "fr",
+            "name": "Jeu indépendant"
+          },
+          {
+            "description": "Indie game development, discoveries and news.",
+            "lang": "en",
+            "name": "Indie Games"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "spoiler-jv",
+        "locales": [
+          {
+            "description": "Contient des spoilers sur l'histoire ou un élément clé d'un jeu vidéo.",
+            "lang": "fr",
+            "name": "Spoiler jeu vidéo"
+          },
+          {
+            "description": "Contains story or major spoilers for a video game.",
+            "lang": "en",
+            "name": "Video Game Spoiler"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ia-generee",
+        "locales": [
+          {
+            "description": "Image, texte ou compte généré par IA sans mention explicite.",
+            "lang": "fr",
+            "name": "Contenu IA"
+          },
+          {
+            "description": "Undisclosed AI-generated image, text or account.",
+            "lang": "en",
+            "name": "AI-Generated"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "spam-promo",
+        "locales": [
+          {
+            "description": "Bot, publicité déguisée ou auto-promotion agressive.",
+            "lang": "fr",
+            "name": "Spam / Auto-promo"
+          },
+          {
+            "description": "Bot, undisclosed ads or aggressive self-promotion.",
+            "lang": "en",
+            "name": "Spam / Promo"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "ragebait",
+        "locales": [
+          {
+            "description": "Provocation gratuite, drama ou désinformation manifeste.",
+            "lang": "fr",
+            "name": "Troll / Ragebait"
+          },
+          {
+            "description": "Engagement bait, trolling or obvious misinformation.",
+            "lang": "en",
+            "name": "Troll / Ragebait"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "equipe-nortek",
+      "communaute-nortek",
+      "pds-nortek",
+      "homelab",
+      "dev-infra",
+      "gamer",
+      "retro-gaming",
+      "indie-game",
+      "spoiler-jv",
+      "ia-generee",
+      "spam-promo",
+      "ragebait"
+    ]
+  }
+}

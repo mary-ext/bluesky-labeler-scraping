@@ -1,0 +1,44 @@
+{
+  "uri": "at://did:plc:ou2fmvetjycvro535hc6ppk7/app.bsky.labeler.service/self",
+  "cid": "bafyreib6vsiv56s3yf6q6dxkldhkc6zijh2waclywngt2n4zxv6xthxvgi",
+  "creator": {
+    "did": "did:plc:ou2fmvetjycvro535hc6ppk7",
+    "handle": "empathy-labeler.bsky.social",
+    "displayName": "",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ou2fmvetjycvro535hc6ppk7/bafkreibsjngvmr4qlcrskcsuk3vnntr3gewrcptoh7qhjkn3wkwbygaksu",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-19T02:19:08.840Z",
+    "indexedAt": "2026-12-19T02:19:36.554Z"
+  },
+  "indexedAt": "2026-12-19T02:57:27.146Z",
+  "labels": [],
+  "policies": {
+    "$type": "app.bsky.labeler.defs#labelerPolicies",
+    "labelValueDefinitions": [
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "blurs": "media",
+        "defaultSetting": "warn",
+        "identifier": "witness",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "First-hand documentation of violence, disaster or suffering, shared so that it is seen. Applied when the author asks for it on the Empathy pilot site, or when a reviewer agrees with a report. Labeled posts are kept out of Empathy's engagement ranking.",
+            "lang": "en",
+            "name": "Witness"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "witness"
+    ]
+  }
+}

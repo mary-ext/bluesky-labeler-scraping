@@ -1,0 +1,87 @@
+{
+  "uri": "at://did:plc:uitrqniisqtj72pcagxv6qs5/app.bsky.labeler.service/self",
+  "cid": "bafyreigsq64hasunagaxq3asurmopsf2ujigsxpbgl7v2yqg7izxq2eis4",
+  "creator": {
+    "did": "did:plc:uitrqniisqtj72pcagxv6qs5",
+    "handle": "atmodesic-labeler.bsky.social",
+    "displayName": "",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uitrqniisqtj72pcagxv6qs5/bafkreifkyu5ewkdzl46jm4muxxgr7jbes4r2czkf24bbtfnuo2smjrvelm",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-19T02:27:48.047Z",
+    "indexedAt": "2026-12-19T02:28:35.739Z"
+  },
+  "indexedAt": "2026-12-19T02:51:17.046Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hop1",
+        "locales": [
+          {
+            "description": "Within one follow of the labeler root account, in any direction.",
+            "lang": "en",
+            "name": "1 hop from root"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hop2",
+        "locales": [
+          {
+            "description": "Two follows away from the labeler root account.",
+            "lang": "en",
+            "name": "2 hops from root"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hop3",
+        "locales": [
+          {
+            "description": "Three follows away from the labeler root account.",
+            "lang": "en",
+            "name": "3 hops from root"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "hop3plus",
+        "locales": [
+          {
+            "description": "Beyond three follows from the labeler root account.",
+            "lang": "en",
+            "name": "3+ hops from root"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "hop1",
+      "hop2",
+      "hop3",
+      "hop3plus"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:qyw3svoo2hgvg4tju5qlnvya/app.bsky.labeler.service/self",
-  "cid": "bafyreic2wcl3o6oqmaj7xsc3oxanupfrp6ndmqpn2eaekwo6zllb7s5m5q",
+  "cid": "bafyreig6e6sh5razjufpvacbjfs23fbyated4eajd2hs7iot3vdaa4kbti",
   "creator": {
     "did": "did:plc:qyw3svoo2hgvg4tju5qlnvya",
     "handle": "mod.coffee.team",
@@ -17,7 +17,7 @@
     "description": "Labels and moderation services for users of the outof.coffee PDS",
     "indexedAt": "2026-10-25T11:31:18.545Z"
   },
-  "indexedAt": "2026-12-07T23:54:51.047Z",
+  "indexedAt": "2026-12-18T16:29:46.850Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -328,6 +328,20 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "stale-poast",
+        "locales": [
+          {
+            "description": "This post is cold and not in a cold brew way, probably best to pour it out.",
+            "lang": "en",
+            "name": "stale poast"
+          }
+        ],
+        "severity": "alert"
       }
     ],
     "labelValues": [
@@ -352,7 +366,8 @@
       "filter-coffee",
       "hot-sauce",
       "rotten-bean",
-      "coffee-team"
+      "coffee-team",
+      "stale-poast"
     ]
   },
   "reasonTypes": [
@@ -370,6 +385,7 @@
     "chat"
   ],
   "subjectCollections": [
-    "app.bsky.feed.post"
+    "app.bsky.feed.post",
+    "app.bsky.actor.profile"
   ]
 }
