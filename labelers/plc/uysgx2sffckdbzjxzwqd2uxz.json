@@ -1,0 +1,3695 @@
+{
+  "uri": "at://did:plc:uysgx2sffckdbzjxzwqd2uxz/app.bsky.labeler.service/self",
+  "cid": "bafyreiemoml2cyhscbu2m4gekld4blbr2my6cshxhhi4zfnujlc757fdri",
+  "creator": {
+    "did": "did:plc:uysgx2sffckdbzjxzwqd2uxz",
+    "handle": "e2labeller.languageofmachines.ca",
+    "displayName": "E2 Labeller",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-19T15:55:23.478Z",
+    "description": "Estimated estradiol level and next-dose timing labels for Bluesky, computed from dose logs and lab results stored in your own PDS. Estimates only, not medical advice. App: https://e2labeller.languageofmachines.ca",
+    "indexedAt": "2026-12-19T16:27:52.568Z"
+  },
+  "indexedAt": "2026-12-19T16:27:52.555Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-zero-to-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 0 and 5 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 0–5 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-to-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 5 and 10 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 5–10 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-ten-to-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 10 and 15 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 10–15 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-fifteen-to-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 15 and 20 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 15–20 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-twenty-to-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 20 and 25 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 20–25 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-twenty-five-to-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 25 and 30 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 25–30 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-thirty-to-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 30 and 35 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 30–35 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-thirty-five-to-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 35 and 40 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 35–40 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-forty-to-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 40 and 45 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 40–45 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-forty-five-to-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 45 and 50 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 45–50 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-fifty-to-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 50 and 55 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 50–55 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-fifty-five-to-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 55 and 60 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 55–60 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-sixty-to-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 60 and 65 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 60–65 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-sixty-five-to-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 65 and 70 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 65–70 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seventy-to-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 70 and 75 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 70–75 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seventy-five-to-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 75 and 80 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 75–80 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eighty-to-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 80 and 85 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 80–85 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eighty-five-to-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 85 and 90 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 85–90 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-ninety-to-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 90 and 95 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 90–95 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-ninety-five-to-one-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 95 and 100 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 95–100 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-to-one-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 100 and 105 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 100–105 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-five-to-one-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 105 and 110 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 105–110 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-ten-to-one-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 110 and 115 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 110–115 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-fifteen-to-one-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 115 and 120 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 115–120 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-twenty-to-one-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 120 and 125 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 120–125 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-twenty-five-to-one-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 125 and 130 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 125–130 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-thirty-to-one-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 130 and 135 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 130–135 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-thirty-five-to-one-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 135 and 140 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 135–140 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-forty-to-one-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 140 and 145 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 140–145 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-forty-five-to-one-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 145 and 150 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 145–150 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-fifty-to-one-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 150 and 155 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 150–155 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-fifty-five-to-one-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 155 and 160 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 155–160 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-sixty-to-one-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 160 and 165 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 160–165 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-sixty-five-to-one-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 165 and 170 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 165–170 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-seventy-to-one-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 170 and 175 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 170–175 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-seventy-five-to-one-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 175 and 180 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 175–180 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-eighty-to-one-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 180 and 185 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 180–185 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-eighty-five-to-one-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 185 and 190 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 185–190 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-ninety-to-one-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 190 and 195 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 190–195 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-hundred-ninety-five-to-two-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 195 and 200 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 195–200 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-to-two-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 200 and 205 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 200–205 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-five-to-two-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 205 and 210 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 205–210 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-ten-to-two-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 210 and 215 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 210–215 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-fifteen-to-two-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 215 and 220 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 215–220 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-twenty-to-two-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 220 and 225 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 220–225 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-twenty-five-to-two-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 225 and 230 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 225–230 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-thirty-to-two-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 230 and 235 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 230–235 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-thirty-five-to-two-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 235 and 240 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 235–240 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-forty-to-two-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 240 and 245 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 240–245 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-forty-five-to-two-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 245 and 250 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 245–250 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-fifty-to-two-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 250 and 255 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 250–255 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-fifty-five-to-two-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 255 and 260 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 255–260 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-sixty-to-two-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 260 and 265 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 260–265 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-sixty-five-to-two-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 265 and 270 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 265–270 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-seventy-to-two-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 270 and 275 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 270–275 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-seventy-five-to-two-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 275 and 280 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 275–280 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-eighty-to-two-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 280 and 285 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 280–285 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-eighty-five-to-two-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 285 and 290 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 285–290 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-ninety-to-two-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 290 and 295 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 290–295 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-two-hundred-ninety-five-to-three-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 295 and 300 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 295–300 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-to-three-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 300 and 305 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 300–305 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-five-to-three-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 305 and 310 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 305–310 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-ten-to-three-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 310 and 315 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 310–315 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-fifteen-to-three-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 315 and 320 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 315–320 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-twenty-to-three-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 320 and 325 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 320–325 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-twenty-five-to-three-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 325 and 330 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 325–330 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-thirty-to-three-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 330 and 335 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 330–335 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-thirty-five-to-three-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 335 and 340 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 335–340 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-forty-to-three-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 340 and 345 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 340–345 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-forty-five-to-three-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 345 and 350 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 345–350 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-fifty-to-three-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 350 and 355 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 350–355 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-fifty-five-to-three-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 355 and 360 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 355–360 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-sixty-to-three-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 360 and 365 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 360–365 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-sixty-five-to-three-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 365 and 370 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 365–370 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-seventy-to-three-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 370 and 375 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 370–375 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-seventy-five-to-three-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 375 and 380 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 375–380 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-eighty-to-three-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 380 and 385 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 380–385 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-eighty-five-to-three-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 385 and 390 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 385–390 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-ninety-to-three-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 390 and 395 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 390–395 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-three-hundred-ninety-five-to-four-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 395 and 400 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 395–400 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-to-four-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 400 and 405 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 400–405 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-five-to-four-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 405 and 410 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 405–410 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-ten-to-four-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 410 and 415 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 410–415 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-fifteen-to-four-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 415 and 420 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 415–420 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-twenty-to-four-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 420 and 425 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 420–425 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-twenty-five-to-four-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 425 and 430 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 425–430 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-thirty-to-four-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 430 and 435 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 430–435 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-thirty-five-to-four-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 435 and 440 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 435–440 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-forty-to-four-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 440 and 445 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 440–445 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-forty-five-to-four-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 445 and 450 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 445–450 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-fifty-to-four-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 450 and 455 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 450–455 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-fifty-five-to-four-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 455 and 460 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 455–460 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-sixty-to-four-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 460 and 465 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 460–465 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-sixty-five-to-four-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 465 and 470 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 465–470 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-seventy-to-four-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 470 and 475 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 470–475 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-seventy-five-to-four-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 475 and 480 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 475–480 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-eighty-to-four-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 480 and 485 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 480–485 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-eighty-five-to-four-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 485 and 490 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 485–490 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-ninety-to-four-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 490 and 495 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 490–495 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-four-hundred-ninety-five-to-five-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 495 and 500 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 495–500 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-to-five-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 500 and 505 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 500–505 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-five-to-five-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 505 and 510 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 505–510 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-ten-to-five-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 510 and 515 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 510–515 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-fifteen-to-five-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 515 and 520 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 515–520 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-twenty-to-five-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 520 and 525 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 520–525 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-twenty-five-to-five-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 525 and 530 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 525–530 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-thirty-to-five-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 530 and 535 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 530–535 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-thirty-five-to-five-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 535 and 540 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 535–540 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-forty-to-five-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 540 and 545 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 540–545 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-forty-five-to-five-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 545 and 550 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 545–550 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-fifty-to-five-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 550 and 555 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 550–555 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-fifty-five-to-five-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 555 and 560 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 555–560 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-sixty-to-five-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 560 and 565 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 560–565 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-sixty-five-to-five-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 565 and 570 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 565–570 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-seventy-to-five-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 570 and 575 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 570–575 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-seventy-five-to-five-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 575 and 580 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 575–580 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-eighty-to-five-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 580 and 585 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 580–585 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-eighty-five-to-five-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 585 and 590 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 585–590 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-ninety-to-five-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 590 and 595 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 590–595 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-five-hundred-ninety-five-to-six-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 595 and 600 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 595–600 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-to-six-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 600 and 605 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 600–605 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-five-to-six-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 605 and 610 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 605–610 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-ten-to-six-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 610 and 615 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 610–615 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-fifteen-to-six-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 615 and 620 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 615–620 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-twenty-to-six-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 620 and 625 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 620–625 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-twenty-five-to-six-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 625 and 630 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 625–630 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-thirty-to-six-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 630 and 635 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 630–635 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-thirty-five-to-six-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 635 and 640 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 635–640 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-forty-to-six-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 640 and 645 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 640–645 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-forty-five-to-six-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 645 and 650 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 645–650 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-fifty-to-six-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 650 and 655 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 650–655 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-fifty-five-to-six-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 655 and 660 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 655–660 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-sixty-to-six-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 660 and 665 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 660–665 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-sixty-five-to-six-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 665 and 670 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 665–670 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-seventy-to-six-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 670 and 675 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 670–675 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-seventy-five-to-six-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 675 and 680 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 675–680 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-eighty-to-six-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 680 and 685 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 680–685 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-eighty-five-to-six-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 685 and 690 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 685–690 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-ninety-to-six-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 690 and 695 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 690–695 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-six-hundred-ninety-five-to-seven-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 695 and 700 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 695–700 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-to-seven-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 700 and 705 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 700–705 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-five-to-seven-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 705 and 710 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 705–710 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-ten-to-seven-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 710 and 715 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 710–715 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-fifteen-to-seven-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 715 and 720 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 715–720 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-twenty-to-seven-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 720 and 725 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 720–725 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-twenty-five-to-seven-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 725 and 730 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 725–730 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-thirty-to-seven-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 730 and 735 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 730–735 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-thirty-five-to-seven-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 735 and 740 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 735–740 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-forty-to-seven-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 740 and 745 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 740–745 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-forty-five-to-seven-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 745 and 750 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 745–750 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-fifty-to-seven-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 750 and 755 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 750–755 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-fifty-five-to-seven-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 755 and 760 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 755–760 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-sixty-to-seven-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 760 and 765 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 760–765 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-sixty-five-to-seven-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 765 and 770 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 765–770 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-seventy-to-seven-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 770 and 775 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 770–775 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-seventy-five-to-seven-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 775 and 780 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 775–780 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-eighty-to-seven-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 780 and 785 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 780–785 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-eighty-five-to-seven-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 785 and 790 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 785–790 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-ninety-to-seven-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 790 and 795 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 790–795 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-seven-hundred-ninety-five-to-eight-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 795 and 800 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 795–800 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-to-eight-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 800 and 805 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 800–805 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-five-to-eight-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 805 and 810 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 805–810 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-ten-to-eight-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 810 and 815 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 810–815 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-fifteen-to-eight-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 815 and 820 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 815–820 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-twenty-to-eight-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 820 and 825 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 820–825 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-twenty-five-to-eight-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 825 and 830 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 825–830 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-thirty-to-eight-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 830 and 835 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 830–835 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-thirty-five-to-eight-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 835 and 840 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 835–840 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-forty-to-eight-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 840 and 845 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 840–845 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-forty-five-to-eight-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 845 and 850 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 845–850 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-fifty-to-eight-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 850 and 855 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 850–855 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-fifty-five-to-eight-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 855 and 860 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 855–860 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-sixty-to-eight-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 860 and 865 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 860–865 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-sixty-five-to-eight-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 865 and 870 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 865–870 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-seventy-to-eight-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 870 and 875 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 870–875 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-seventy-five-to-eight-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 875 and 880 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 875–880 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-eighty-to-eight-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 880 and 885 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 880–885 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-eighty-five-to-eight-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 885 and 890 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 885–890 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-ninety-to-eight-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 890 and 895 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 890–895 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-eight-hundred-ninety-five-to-nine-hundred",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 895 and 900 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 895–900 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-to-nine-hundred-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 900 and 905 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 900–905 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-five-to-nine-hundred-ten",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 905 and 910 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 905–910 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-ten-to-nine-hundred-fifteen",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 910 and 915 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 910–915 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-fifteen-to-nine-hundred-twenty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 915 and 920 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 915–920 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-twenty-to-nine-hundred-twenty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 920 and 925 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 920–925 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-twenty-five-to-nine-hundred-thirty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 925 and 930 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 925–930 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-thirty-to-nine-hundred-thirty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 930 and 935 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 930–935 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-thirty-five-to-nine-hundred-forty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 935 and 940 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 935–940 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-forty-to-nine-hundred-forty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 940 and 945 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 940–945 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-forty-five-to-nine-hundred-fifty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 945 and 950 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 945–950 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-fifty-to-nine-hundred-fifty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 950 and 955 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 950–955 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-fifty-five-to-nine-hundred-sixty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 955 and 960 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 955–960 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-sixty-to-nine-hundred-sixty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 960 and 965 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 960–965 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-sixty-five-to-nine-hundred-seventy",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 965 and 970 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 965–970 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-seventy-to-nine-hundred-seventy-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 970 and 975 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 970–975 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-seventy-five-to-nine-hundred-eighty",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 975 and 980 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 975–980 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-eighty-to-nine-hundred-eighty-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 980 and 985 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 980–985 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-eighty-five-to-nine-hundred-ninety",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 985 and 990 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 985–990 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-ninety-to-nine-hundred-ninety-five",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 990 and 995 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 990–995 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-nine-hundred-ninety-five-to-one-thousand",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is between 995 and 1000 pg/mL, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 995–1000 pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "estradiol-one-thousand-plus",
+        "locales": [
+          {
+            "description": "Estimated current estradiol level is 1000 pg/mL or higher, using logged doses and any lab calibration.",
+            "lang": "en",
+            "name": "E2 1000+ pg/mL"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-due-today",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due within the next day, or was due less than a day ago.",
+            "lang": "en",
+            "name": "Dose due today"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-one-day",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 1 day.",
+            "lang": "en",
+            "name": "Next dose in 1 day"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-two-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 2 days.",
+            "lang": "en",
+            "name": "Next dose in 2 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-three-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 3 days.",
+            "lang": "en",
+            "name": "Next dose in 3 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-four-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 4 days.",
+            "lang": "en",
+            "name": "Next dose in 4 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-five-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 5 days.",
+            "lang": "en",
+            "name": "Next dose in 5 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-six-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 6 days.",
+            "lang": "en",
+            "name": "Next dose in 6 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-seven-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 7 days.",
+            "lang": "en",
+            "name": "Next dose in 7 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-eight-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 8 days.",
+            "lang": "en",
+            "name": "Next dose in 8 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-nine-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 9 days.",
+            "lang": "en",
+            "name": "Next dose in 9 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-ten-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 10 days.",
+            "lang": "en",
+            "name": "Next dose in 10 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-eleven-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 11 days.",
+            "lang": "en",
+            "name": "Next dose in 11 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twelve-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 12 days.",
+            "lang": "en",
+            "name": "Next dose in 12 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-thirteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 13 days.",
+            "lang": "en",
+            "name": "Next dose in 13 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-fourteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 14 days.",
+            "lang": "en",
+            "name": "Next dose in 14 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-fifteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 15 days.",
+            "lang": "en",
+            "name": "Next dose in 15 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-sixteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 16 days.",
+            "lang": "en",
+            "name": "Next dose in 16 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-seventeen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 17 days.",
+            "lang": "en",
+            "name": "Next dose in 17 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-eighteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 18 days.",
+            "lang": "en",
+            "name": "Next dose in 18 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-nineteen-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 19 days.",
+            "lang": "en",
+            "name": "Next dose in 19 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 20 days.",
+            "lang": "en",
+            "name": "Next dose in 20 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-one-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 21 days.",
+            "lang": "en",
+            "name": "Next dose in 21 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-two-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 22 days.",
+            "lang": "en",
+            "name": "Next dose in 22 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-three-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 23 days.",
+            "lang": "en",
+            "name": "Next dose in 23 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-four-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 24 days.",
+            "lang": "en",
+            "name": "Next dose in 24 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-five-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 25 days.",
+            "lang": "en",
+            "name": "Next dose in 25 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-six-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 26 days.",
+            "lang": "en",
+            "name": "Next dose in 26 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-seven-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 27 days.",
+            "lang": "en",
+            "name": "Next dose in 27 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-eight-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 28 days.",
+            "lang": "en",
+            "name": "Next dose in 28 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-twenty-nine-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 29 days.",
+            "lang": "en",
+            "name": "Next dose in 29 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-in-thirty-days",
+        "locales": [
+          {
+            "description": "The next scheduled estradiol dose is due in 30 days.",
+            "lang": "en",
+            "name": "Next dose in 30 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-one-day",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 1 day.",
+            "lang": "en",
+            "name": "Dose overdue 1 day"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-two-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 2 days.",
+            "lang": "en",
+            "name": "Dose overdue 2 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-three-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 3 days.",
+            "lang": "en",
+            "name": "Dose overdue 3 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-four-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 4 days.",
+            "lang": "en",
+            "name": "Dose overdue 4 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-five-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 5 days.",
+            "lang": "en",
+            "name": "Dose overdue 5 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-six-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 6 days.",
+            "lang": "en",
+            "name": "Dose overdue 6 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-seven-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 7 days.",
+            "lang": "en",
+            "name": "Dose overdue 7 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-eight-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 8 days.",
+            "lang": "en",
+            "name": "Dose overdue 8 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-nine-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 9 days.",
+            "lang": "en",
+            "name": "Dose overdue 9 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-ten-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 10 days.",
+            "lang": "en",
+            "name": "Dose overdue 10 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-eleven-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 11 days.",
+            "lang": "en",
+            "name": "Dose overdue 11 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twelve-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 12 days.",
+            "lang": "en",
+            "name": "Dose overdue 12 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-thirteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 13 days.",
+            "lang": "en",
+            "name": "Dose overdue 13 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-fourteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 14 days.",
+            "lang": "en",
+            "name": "Dose overdue 14 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-fifteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 15 days.",
+            "lang": "en",
+            "name": "Dose overdue 15 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-sixteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 16 days.",
+            "lang": "en",
+            "name": "Dose overdue 16 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-seventeen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 17 days.",
+            "lang": "en",
+            "name": "Dose overdue 17 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-eighteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 18 days.",
+            "lang": "en",
+            "name": "Dose overdue 18 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-nineteen-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 19 days.",
+            "lang": "en",
+            "name": "Dose overdue 19 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 20 days.",
+            "lang": "en",
+            "name": "Dose overdue 20 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-one-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 21 days.",
+            "lang": "en",
+            "name": "Dose overdue 21 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-two-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 22 days.",
+            "lang": "en",
+            "name": "Dose overdue 22 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-three-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 23 days.",
+            "lang": "en",
+            "name": "Dose overdue 23 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-four-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 24 days.",
+            "lang": "en",
+            "name": "Dose overdue 24 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-five-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 25 days.",
+            "lang": "en",
+            "name": "Dose overdue 25 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-six-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 26 days.",
+            "lang": "en",
+            "name": "Dose overdue 26 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-seven-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 27 days.",
+            "lang": "en",
+            "name": "Dose overdue 27 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-eight-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 28 days.",
+            "lang": "en",
+            "name": "Dose overdue 28 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-twenty-nine-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 29 days.",
+            "lang": "en",
+            "name": "Dose overdue 29 days"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dose-overdue-thirty-days",
+        "locales": [
+          {
+            "description": "The scheduled estradiol dose is overdue by 30 days.",
+            "lang": "en",
+            "name": "Dose overdue 30 days"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "estradiol-zero-to-five",
+      "estradiol-five-to-ten",
+      "estradiol-ten-to-fifteen",
+      "estradiol-fifteen-to-twenty",
+      "estradiol-twenty-to-twenty-five",
+      "estradiol-twenty-five-to-thirty",
+      "estradiol-thirty-to-thirty-five",
+      "estradiol-thirty-five-to-forty",
+      "estradiol-forty-to-forty-five",
+      "estradiol-forty-five-to-fifty",
+      "estradiol-fifty-to-fifty-five",
+      "estradiol-fifty-five-to-sixty",
+      "estradiol-sixty-to-sixty-five",
+      "estradiol-sixty-five-to-seventy",
+      "estradiol-seventy-to-seventy-five",
+      "estradiol-seventy-five-to-eighty",
+      "estradiol-eighty-to-eighty-five",
+      "estradiol-eighty-five-to-ninety",
+      "estradiol-ninety-to-ninety-five",
+      "estradiol-ninety-five-to-one-hundred",
+      "estradiol-one-hundred-to-one-hundred-five",
+      "estradiol-one-hundred-five-to-one-hundred-ten",
+      "estradiol-one-hundred-ten-to-one-hundred-fifteen",
+      "estradiol-one-hundred-fifteen-to-one-hundred-twenty",
+      "estradiol-one-hundred-twenty-to-one-hundred-twenty-five",
+      "estradiol-one-hundred-twenty-five-to-one-hundred-thirty",
+      "estradiol-one-hundred-thirty-to-one-hundred-thirty-five",
+      "estradiol-one-hundred-thirty-five-to-one-hundred-forty",
+      "estradiol-one-hundred-forty-to-one-hundred-forty-five",
+      "estradiol-one-hundred-forty-five-to-one-hundred-fifty",
+      "estradiol-one-hundred-fifty-to-one-hundred-fifty-five",
+      "estradiol-one-hundred-fifty-five-to-one-hundred-sixty",
+      "estradiol-one-hundred-sixty-to-one-hundred-sixty-five",
+      "estradiol-one-hundred-sixty-five-to-one-hundred-seventy",
+      "estradiol-one-hundred-seventy-to-one-hundred-seventy-five",
+      "estradiol-one-hundred-seventy-five-to-one-hundred-eighty",
+      "estradiol-one-hundred-eighty-to-one-hundred-eighty-five",
+      "estradiol-one-hundred-eighty-five-to-one-hundred-ninety",
+      "estradiol-one-hundred-ninety-to-one-hundred-ninety-five",
+      "estradiol-one-hundred-ninety-five-to-two-hundred",
+      "estradiol-two-hundred-to-two-hundred-five",
+      "estradiol-two-hundred-five-to-two-hundred-ten",
+      "estradiol-two-hundred-ten-to-two-hundred-fifteen",
+      "estradiol-two-hundred-fifteen-to-two-hundred-twenty",
+      "estradiol-two-hundred-twenty-to-two-hundred-twenty-five",
+      "estradiol-two-hundred-twenty-five-to-two-hundred-thirty",
+      "estradiol-two-hundred-thirty-to-two-hundred-thirty-five",
+      "estradiol-two-hundred-thirty-five-to-two-hundred-forty",
+      "estradiol-two-hundred-forty-to-two-hundred-forty-five",
+      "estradiol-two-hundred-forty-five-to-two-hundred-fifty",
+      "estradiol-two-hundred-fifty-to-two-hundred-fifty-five",
+      "estradiol-two-hundred-fifty-five-to-two-hundred-sixty",
+      "estradiol-two-hundred-sixty-to-two-hundred-sixty-five",
+      "estradiol-two-hundred-sixty-five-to-two-hundred-seventy",
+      "estradiol-two-hundred-seventy-to-two-hundred-seventy-five",
+      "estradiol-two-hundred-seventy-five-to-two-hundred-eighty",
+      "estradiol-two-hundred-eighty-to-two-hundred-eighty-five",
+      "estradiol-two-hundred-eighty-five-to-two-hundred-ninety",
+      "estradiol-two-hundred-ninety-to-two-hundred-ninety-five",
+      "estradiol-two-hundred-ninety-five-to-three-hundred",
+      "estradiol-three-hundred-to-three-hundred-five",
+      "estradiol-three-hundred-five-to-three-hundred-ten",
+      "estradiol-three-hundred-ten-to-three-hundred-fifteen",
+      "estradiol-three-hundred-fifteen-to-three-hundred-twenty",
+      "estradiol-three-hundred-twenty-to-three-hundred-twenty-five",
+      "estradiol-three-hundred-twenty-five-to-three-hundred-thirty",
+      "estradiol-three-hundred-thirty-to-three-hundred-thirty-five",
+      "estradiol-three-hundred-thirty-five-to-three-hundred-forty",
+      "estradiol-three-hundred-forty-to-three-hundred-forty-five",
+      "estradiol-three-hundred-forty-five-to-three-hundred-fifty",
+      "estradiol-three-hundred-fifty-to-three-hundred-fifty-five",
+      "estradiol-three-hundred-fifty-five-to-three-hundred-sixty",
+      "estradiol-three-hundred-sixty-to-three-hundred-sixty-five",
+      "estradiol-three-hundred-sixty-five-to-three-hundred-seventy",
+      "estradiol-three-hundred-seventy-to-three-hundred-seventy-five",
+      "estradiol-three-hundred-seventy-five-to-three-hundred-eighty",
+      "estradiol-three-hundred-eighty-to-three-hundred-eighty-five",
+      "estradiol-three-hundred-eighty-five-to-three-hundred-ninety",
+      "estradiol-three-hundred-ninety-to-three-hundred-ninety-five",
+      "estradiol-three-hundred-ninety-five-to-four-hundred",
+      "estradiol-four-hundred-to-four-hundred-five",
+      "estradiol-four-hundred-five-to-four-hundred-ten",
+      "estradiol-four-hundred-ten-to-four-hundred-fifteen",
+      "estradiol-four-hundred-fifteen-to-four-hundred-twenty",
+      "estradiol-four-hundred-twenty-to-four-hundred-twenty-five",
+      "estradiol-four-hundred-twenty-five-to-four-hundred-thirty",
+      "estradiol-four-hundred-thirty-to-four-hundred-thirty-five",
+      "estradiol-four-hundred-thirty-five-to-four-hundred-forty",
+      "estradiol-four-hundred-forty-to-four-hundred-forty-five",
+      "estradiol-four-hundred-forty-five-to-four-hundred-fifty",
+      "estradiol-four-hundred-fifty-to-four-hundred-fifty-five",
+      "estradiol-four-hundred-fifty-five-to-four-hundred-sixty",
+      "estradiol-four-hundred-sixty-to-four-hundred-sixty-five",
+      "estradiol-four-hundred-sixty-five-to-four-hundred-seventy",
+      "estradiol-four-hundred-seventy-to-four-hundred-seventy-five",
+      "estradiol-four-hundred-seventy-five-to-four-hundred-eighty",
+      "estradiol-four-hundred-eighty-to-four-hundred-eighty-five",
+      "estradiol-four-hundred-eighty-five-to-four-hundred-ninety",
+      "estradiol-four-hundred-ninety-to-four-hundred-ninety-five",
+      "estradiol-four-hundred-ninety-five-to-five-hundred",
+      "estradiol-five-hundred-to-five-hundred-five",
+      "estradiol-five-hundred-five-to-five-hundred-ten",
+      "estradiol-five-hundred-ten-to-five-hundred-fifteen",
+      "estradiol-five-hundred-fifteen-to-five-hundred-twenty",
+      "estradiol-five-hundred-twenty-to-five-hundred-twenty-five",
+      "estradiol-five-hundred-twenty-five-to-five-hundred-thirty",
+      "estradiol-five-hundred-thirty-to-five-hundred-thirty-five",
+      "estradiol-five-hundred-thirty-five-to-five-hundred-forty",
+      "estradiol-five-hundred-forty-to-five-hundred-forty-five",
+      "estradiol-five-hundred-forty-five-to-five-hundred-fifty",
+      "estradiol-five-hundred-fifty-to-five-hundred-fifty-five",
+      "estradiol-five-hundred-fifty-five-to-five-hundred-sixty",
+      "estradiol-five-hundred-sixty-to-five-hundred-sixty-five",
+      "estradiol-five-hundred-sixty-five-to-five-hundred-seventy",
+      "estradiol-five-hundred-seventy-to-five-hundred-seventy-five",
+      "estradiol-five-hundred-seventy-five-to-five-hundred-eighty",
+      "estradiol-five-hundred-eighty-to-five-hundred-eighty-five",
+      "estradiol-five-hundred-eighty-five-to-five-hundred-ninety",
+      "estradiol-five-hundred-ninety-to-five-hundred-ninety-five",
+      "estradiol-five-hundred-ninety-five-to-six-hundred",
+      "estradiol-six-hundred-to-six-hundred-five",
+      "estradiol-six-hundred-five-to-six-hundred-ten",
+      "estradiol-six-hundred-ten-to-six-hundred-fifteen",
+      "estradiol-six-hundred-fifteen-to-six-hundred-twenty",
+      "estradiol-six-hundred-twenty-to-six-hundred-twenty-five",
+      "estradiol-six-hundred-twenty-five-to-six-hundred-thirty",
+      "estradiol-six-hundred-thirty-to-six-hundred-thirty-five",
+      "estradiol-six-hundred-thirty-five-to-six-hundred-forty",
+      "estradiol-six-hundred-forty-to-six-hundred-forty-five",
+      "estradiol-six-hundred-forty-five-to-six-hundred-fifty",
+      "estradiol-six-hundred-fifty-to-six-hundred-fifty-five",
+      "estradiol-six-hundred-fifty-five-to-six-hundred-sixty",
+      "estradiol-six-hundred-sixty-to-six-hundred-sixty-five",
+      "estradiol-six-hundred-sixty-five-to-six-hundred-seventy",
+      "estradiol-six-hundred-seventy-to-six-hundred-seventy-five",
+      "estradiol-six-hundred-seventy-five-to-six-hundred-eighty",
+      "estradiol-six-hundred-eighty-to-six-hundred-eighty-five",
+      "estradiol-six-hundred-eighty-five-to-six-hundred-ninety",
+      "estradiol-six-hundred-ninety-to-six-hundred-ninety-five",
+      "estradiol-six-hundred-ninety-five-to-seven-hundred",
+      "estradiol-seven-hundred-to-seven-hundred-five",
+      "estradiol-seven-hundred-five-to-seven-hundred-ten",
+      "estradiol-seven-hundred-ten-to-seven-hundred-fifteen",
+      "estradiol-seven-hundred-fifteen-to-seven-hundred-twenty",
+      "estradiol-seven-hundred-twenty-to-seven-hundred-twenty-five",
+      "estradiol-seven-hundred-twenty-five-to-seven-hundred-thirty",
+      "estradiol-seven-hundred-thirty-to-seven-hundred-thirty-five",
+      "estradiol-seven-hundred-thirty-five-to-seven-hundred-forty",
+      "estradiol-seven-hundred-forty-to-seven-hundred-forty-five",
+      "estradiol-seven-hundred-forty-five-to-seven-hundred-fifty",
+      "estradiol-seven-hundred-fifty-to-seven-hundred-fifty-five",
+      "estradiol-seven-hundred-fifty-five-to-seven-hundred-sixty",
+      "estradiol-seven-hundred-sixty-to-seven-hundred-sixty-five",
+      "estradiol-seven-hundred-sixty-five-to-seven-hundred-seventy",
+      "estradiol-seven-hundred-seventy-to-seven-hundred-seventy-five",
+      "estradiol-seven-hundred-seventy-five-to-seven-hundred-eighty",
+      "estradiol-seven-hundred-eighty-to-seven-hundred-eighty-five",
+      "estradiol-seven-hundred-eighty-five-to-seven-hundred-ninety",
+      "estradiol-seven-hundred-ninety-to-seven-hundred-ninety-five",
+      "estradiol-seven-hundred-ninety-five-to-eight-hundred",
+      "estradiol-eight-hundred-to-eight-hundred-five",
+      "estradiol-eight-hundred-five-to-eight-hundred-ten",
+      "estradiol-eight-hundred-ten-to-eight-hundred-fifteen",
+      "estradiol-eight-hundred-fifteen-to-eight-hundred-twenty",
+      "estradiol-eight-hundred-twenty-to-eight-hundred-twenty-five",
+      "estradiol-eight-hundred-twenty-five-to-eight-hundred-thirty",
+      "estradiol-eight-hundred-thirty-to-eight-hundred-thirty-five",
+      "estradiol-eight-hundred-thirty-five-to-eight-hundred-forty",
+      "estradiol-eight-hundred-forty-to-eight-hundred-forty-five",
+      "estradiol-eight-hundred-forty-five-to-eight-hundred-fifty",
+      "estradiol-eight-hundred-fifty-to-eight-hundred-fifty-five",
+      "estradiol-eight-hundred-fifty-five-to-eight-hundred-sixty",
+      "estradiol-eight-hundred-sixty-to-eight-hundred-sixty-five",
+      "estradiol-eight-hundred-sixty-five-to-eight-hundred-seventy",
+      "estradiol-eight-hundred-seventy-to-eight-hundred-seventy-five",
+      "estradiol-eight-hundred-seventy-five-to-eight-hundred-eighty",
+      "estradiol-eight-hundred-eighty-to-eight-hundred-eighty-five",
+      "estradiol-eight-hundred-eighty-five-to-eight-hundred-ninety",
+      "estradiol-eight-hundred-ninety-to-eight-hundred-ninety-five",
+      "estradiol-eight-hundred-ninety-five-to-nine-hundred",
+      "estradiol-nine-hundred-to-nine-hundred-five",
+      "estradiol-nine-hundred-five-to-nine-hundred-ten",
+      "estradiol-nine-hundred-ten-to-nine-hundred-fifteen",
+      "estradiol-nine-hundred-fifteen-to-nine-hundred-twenty",
+      "estradiol-nine-hundred-twenty-to-nine-hundred-twenty-five",
+      "estradiol-nine-hundred-twenty-five-to-nine-hundred-thirty",
+      "estradiol-nine-hundred-thirty-to-nine-hundred-thirty-five",
+      "estradiol-nine-hundred-thirty-five-to-nine-hundred-forty",
+      "estradiol-nine-hundred-forty-to-nine-hundred-forty-five",
+      "estradiol-nine-hundred-forty-five-to-nine-hundred-fifty",
+      "estradiol-nine-hundred-fifty-to-nine-hundred-fifty-five",
+      "estradiol-nine-hundred-fifty-five-to-nine-hundred-sixty",
+      "estradiol-nine-hundred-sixty-to-nine-hundred-sixty-five",
+      "estradiol-nine-hundred-sixty-five-to-nine-hundred-seventy",
+      "estradiol-nine-hundred-seventy-to-nine-hundred-seventy-five",
+      "estradiol-nine-hundred-seventy-five-to-nine-hundred-eighty",
+      "estradiol-nine-hundred-eighty-to-nine-hundred-eighty-five",
+      "estradiol-nine-hundred-eighty-five-to-nine-hundred-ninety",
+      "estradiol-nine-hundred-ninety-to-nine-hundred-ninety-five",
+      "estradiol-nine-hundred-ninety-five-to-one-thousand",
+      "estradiol-one-thousand-plus",
+      "dose-due-today",
+      "dose-in-one-day",
+      "dose-in-two-days",
+      "dose-in-three-days",
+      "dose-in-four-days",
+      "dose-in-five-days",
+      "dose-in-six-days",
+      "dose-in-seven-days",
+      "dose-in-eight-days",
+      "dose-in-nine-days",
+      "dose-in-ten-days",
+      "dose-in-eleven-days",
+      "dose-in-twelve-days",
+      "dose-in-thirteen-days",
+      "dose-in-fourteen-days",
+      "dose-in-fifteen-days",
+      "dose-in-sixteen-days",
+      "dose-in-seventeen-days",
+      "dose-in-eighteen-days",
+      "dose-in-nineteen-days",
+      "dose-in-twenty-days",
+      "dose-in-twenty-one-days",
+      "dose-in-twenty-two-days",
+      "dose-in-twenty-three-days",
+      "dose-in-twenty-four-days",
+      "dose-in-twenty-five-days",
+      "dose-in-twenty-six-days",
+      "dose-in-twenty-seven-days",
+      "dose-in-twenty-eight-days",
+      "dose-in-twenty-nine-days",
+      "dose-in-thirty-days",
+      "dose-overdue-one-day",
+      "dose-overdue-two-days",
+      "dose-overdue-three-days",
+      "dose-overdue-four-days",
+      "dose-overdue-five-days",
+      "dose-overdue-six-days",
+      "dose-overdue-seven-days",
+      "dose-overdue-eight-days",
+      "dose-overdue-nine-days",
+      "dose-overdue-ten-days",
+      "dose-overdue-eleven-days",
+      "dose-overdue-twelve-days",
+      "dose-overdue-thirteen-days",
+      "dose-overdue-fourteen-days",
+      "dose-overdue-fifteen-days",
+      "dose-overdue-sixteen-days",
+      "dose-overdue-seventeen-days",
+      "dose-overdue-eighteen-days",
+      "dose-overdue-nineteen-days",
+      "dose-overdue-twenty-days",
+      "dose-overdue-twenty-one-days",
+      "dose-overdue-twenty-two-days",
+      "dose-overdue-twenty-three-days",
+      "dose-overdue-twenty-four-days",
+      "dose-overdue-twenty-five-days",
+      "dose-overdue-twenty-six-days",
+      "dose-overdue-twenty-seven-days",
+      "dose-overdue-twenty-eight-days",
+      "dose-overdue-twenty-nine-days",
+      "dose-overdue-thirty-days"
+    ]
+  }
+}

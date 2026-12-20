@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:b6irkivf4f6kr5zetwycnzxd/app.bsky.labeler.service/self",
-  "cid": "bafyreibifwsg6cgswfpnv5hv52x4wk5cneo6qkcymetiisuvutofniezx4",
+  "cid": "bafyreicagwtbkzu44nimssyj65t2ip4sbasjg3r7dqgssnobfxvvm7fywe",
   "creator": {
     "did": "did:plc:b6irkivf4f6kr5zetwycnzxd",
     "handle": "milk.meowing.zip",
@@ -31,7 +31,7 @@
     "description": "Welcome to the Milk Labeling Service! 🥛\n\nTo add a label:\n1. Subscribe to the labeler\n2. Check the \"Posts\" tab, and hit like on your favorite milk to drink!\nTo remove the label, hit like on the pinned post!\n\n\nmanaged by @10kbcat.meowing.zip",
     "indexedAt": "2026-10-17T07:34:22.259Z"
   },
-  "indexedAt": "2026-07-10T01:06:55.770Z",
+  "indexedAt": "2026-12-19T07:42:38.043Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -258,6 +258,20 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "didy",
+        "locales": [
+          {
+            "description": "𝒹𝒾𝒹𝓎 𝓂𝒾𝓁𝓀 💀 [ joke label, poke @meowing.zip to be labeled ]",
+            "lang": "en",
+            "name": "didy"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -276,7 +290,8 @@
       "strawberry",
       "banana",
       "rice",
-      "tailscale"
+      "tailscale",
+      "didy"
     ]
   }
 }
