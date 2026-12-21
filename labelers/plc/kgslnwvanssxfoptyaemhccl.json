@@ -1,0 +1,145 @@
+{
+  "uri": "at://did:plc:kgslnwvanssxfoptyaemhccl/app.bsky.labeler.service/self",
+  "cid": "bafyreictpu4njvou2wedcbc7hx6j2vfyshlg7vqdf2zobjdhry6uujtro4",
+  "creator": {
+    "did": "did:plc:kgslnwvanssxfoptyaemhccl",
+    "handle": "labeller.lukeacl.com",
+    "displayName": "Labeller",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kgslnwvanssxfoptyaemhccl/bafkreigfbeozbf5uaanf5ksba43pcuadfxqltdfftd5o54g7mrlq534gcy",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:kgslnwvanssxfoptyaemhccl/bafkreib6rcymod6j3ijd5p5hw3izxywl6t6dswrfz357z63po2dxvxl2pm",
+    "associated": {
+      "labeler": true,
+      "chat": {
+        "allowIncoming": "none",
+        "allowGroupInvites": "none"
+      },
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [
+      {
+        "src": "did:plc:kgslnwvanssxfoptyaemhccl",
+        "uri": "at://did:plc:kgslnwvanssxfoptyaemhccl/app.bsky.actor.profile/self",
+        "cid": "bafyreien4yvzr2r5ldkjtcpaalxnjfuiemfnukskw75yqrrexbxwjqd4le",
+        "val": "bot",
+        "cts": "2026-12-20T04:42:40.471Z"
+      }
+    ],
+    "createdAt": "2026-12-20T04:42:42.343Z",
+    "indexedAt": "2026-12-20T06:02:07.340Z"
+  },
+  "indexedAt": "2026-12-20T05:27:34.640Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "adult-link",
+        "locales": [
+          {
+            "description": "Users observed with Adult links in their profile or content.",
+            "lang": "en",
+            "name": "Adult Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "facebook-link",
+        "locales": [
+          {
+            "description": "Users observed with Facebook links in their profile or content.",
+            "lang": "en",
+            "name": "Facebook Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "fundraising-link",
+        "locales": [
+          {
+            "description": "Users observed with fundraising links in their profile or content.",
+            "lang": "en",
+            "name": "Fundraising Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "instagram-link",
+        "locales": [
+          {
+            "description": "Users observed with Instagram links in their profile or content.",
+            "lang": "en",
+            "name": "Instagram Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "payment-link",
+        "locales": [
+          {
+            "description": "Users observed with payment links in their profile or content.",
+            "lang": "en",
+            "name": "Payment Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tiktok-link",
+        "locales": [
+          {
+            "description": "Users observed with TikTok links in their profile or content.",
+            "lang": "en",
+            "name": "TikTok Link"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "x-link",
+        "locales": [
+          {
+            "description": "Users observed with X/Twitter links in their profile or content.",
+            "lang": "en",
+            "name": "X Link"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "adult-link",
+      "facebook-link",
+      "fundraising-link",
+      "instagram-link",
+      "payment-link",
+      "tiktok-link",
+      "x-link"
+    ]
+  }
+}

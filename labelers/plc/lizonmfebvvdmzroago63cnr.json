@@ -1,0 +1,77 @@
+{
+  "uri": "at://did:plc:lizonmfebvvdmzroago63cnr/app.bsky.labeler.service/self",
+  "cid": "bafyreihk5cao2rb7zsbcsxlmf5dcl7j2z67p7pji4biiycpqurnxsid2nq",
+  "creator": {
+    "did": "did:plc:lizonmfebvvdmzroago63cnr",
+    "handle": "curate.atmosphere.games",
+    "displayName": "ATmosphere Games",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lizonmfebvvdmzroago63cnr/bafkreiebfuygq62x6m4suocpvmmrux7bvffwxvkruqafrwws72nvpghmvi",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:lizonmfebvvdmzroago63cnr/bafkreiftj3fccusylbrcdefmalry2zktayvzgehikz3rm2drhpoyd2oqhe",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-20T20:35:23.651Z",
+    "description": "Simple curation service from @atmosphere.games",
+    "indexedAt": "2026-12-20T21:02:13.953Z"
+  },
+  "indexedAt": "2026-12-20T21:02:13.940Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "at-native",
+        "locales": [
+          {
+            "description": "Game uses AT Protocol in a meaningful way.",
+            "lang": "en",
+            "name": "AT Native"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "community-pick",
+        "locales": [
+          {
+            "description": "Game has broad approval from unique community accounts.",
+            "lang": "en",
+            "name": "Community Fave"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "developer-pick",
+        "locales": [
+          {
+            "description": "Game has broad approval from unique developer accounts.",
+            "lang": "en",
+            "name": "Developer Fave"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "at-native",
+      "community-pick",
+      "developer-pick"
+    ]
+  },
+  "subjectTypes": [
+    "record"
+  ],
+  "subjectCollections": [
+    "games.atmosphere.define"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "uri": "at://did:plc:qsg7ruq353aw26k2ou625p4i/app.bsky.labeler.service/self",
+  "cid": "bafyreiaadlml6locrm4orzueociypbssrjoo5fnhu2dok4uhi7igrcnphq",
+  "creator": {
+    "did": "did:plc:qsg7ruq353aw26k2ou625p4i",
+    "handle": "seitan.mokkenstorm.dev",
+    "displayName": "seitan",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qsg7ruq353aw26k2ou625p4i/bafkreig57z73aymhaki3an5g2qzjut54xepymthfbzvtds6kqmubhlcxpm",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-20T15:36:43.041Z",
+    "description": "An atproto labeler for blurring meat, dead animals, and alcohol. Subscribe to pick Hide, Warn, or Off per category.\n\nby @mokkenstorm.dev\nweb: https://seitan.mokkenstorm.dev\nsrc: https://tangled.org/@mokkenstorm.dev/seitan",
+    "indexedAt": "2026-12-20T18:33:08.347Z"
+  },
+  "indexedAt": "2026-12-20T17:00:09.657Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "media",
+        "defaultSetting": "warn",
+        "identifier": "meat-food",
+        "locales": [
+          {
+            "description": "Images containing cooked or raw meat, poultry, fish, shellfish, or charcuterie.",
+            "lang": "en",
+            "name": "Meat & seafood"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "media",
+        "defaultSetting": "warn",
+        "identifier": "dead-animal",
+        "locales": [
+          {
+            "description": "Images containing carcasses, hunting or fishing trophies, or taxidermy.",
+            "lang": "en",
+            "name": "Dead animal"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "media",
+        "defaultSetting": "warn",
+        "identifier": "alcohol",
+        "locales": [
+          {
+            "description": "Images containing alcoholic drinks, bottles, cans, or cocktails.",
+            "lang": "en",
+            "name": "Alcohol"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "meat-food",
+      "dead-animal",
+      "alcohol"
+    ]
+  }
+}

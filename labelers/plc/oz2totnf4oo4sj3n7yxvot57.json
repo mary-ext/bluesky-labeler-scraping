@@ -1,10 +1,11 @@
 {
   "uri": "at://did:plc:oz2totnf4oo4sj3n7yxvot57/app.bsky.labeler.service/self",
-  "cid": "bafyreiet6l2jy2w27k3meidjttq2nprcotlmywopxvodqb4pjuqpdbc24i",
+  "cid": "bafyreiejhj5qz2mktargfos42qbxbfae7jdr3ffrgzuey5lumpzfrg3zxe",
   "creator": {
     "did": "did:plc:oz2totnf4oo4sj3n7yxvot57",
     "handle": "mods.ver.ooo",
     "displayName": "Mods!",
+    "pronouns": "bot/clanker",
     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oz2totnf4oo4sj3n7yxvot57/bafkreihqcsgfh5w4ewzyekuqibfphb7b2pem2a6tv5po7v5r4ui5gbxp4a",
     "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:oz2totnf4oo4sj3n7yxvot57/bafkreidtmf3azmdj5y37ayc5kpletmy6k37vmtiyqsa7gipfwvfzauuicy",
     "associated": {
@@ -15,9 +16,9 @@
     },
     "labels": [],
     "createdAt": "2026-10-16T18:13:27.057Z",
-    "indexedAt": "2026-12-19T17:07:53.646Z"
+    "indexedAt": "2026-12-20T05:11:45.744Z"
   },
-  "indexedAt": "2026-12-18T16:40:11.752Z",
+  "indexedAt": "2026-12-20T21:07:19.048Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -62,12 +63,57 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simcluster-proto",
+        "locales": [
+          {
+            "description": "Mutuals with the people who build on atproto in the simcluster. Based on follows, not on posts or opinions.",
+            "lang": "en",
+            "name": "sim/proto"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simcluster-biosis",
+        "locales": [
+          {
+            "description": "Mutuals with the people who talk about AI in the simcluster. Based on follows, not on posts or opinions.",
+            "lang": "en",
+            "name": "sim/biosis"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "simcluster-posium",
+        "locales": [
+          {
+            "description": "Mutuals with the politics and media people in the simcluster. Based on follows, not on posts or opinions.",
+            "lang": "en",
+            "name": "sim/posium"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
       "phd",
       "simcluster",
-      "simcluster-friends"
+      "simcluster-friends",
+      "simcluster-proto",
+      "simcluster-biosis",
+      "simcluster-posium"
     ]
   }
 }

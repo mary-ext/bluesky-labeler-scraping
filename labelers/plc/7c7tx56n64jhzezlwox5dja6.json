@@ -1,12 +1,12 @@
 {
   "uri": "at://did:plc:7c7tx56n64jhzezlwox5dja6/app.bsky.labeler.service/self",
-  "cid": "bafyreifb34jwpci5ezitud55wcpbevqpyrtsizir4feswubtz6wcc26wz4",
+  "cid": "bafyreidjiejbeohlsm7djfjenhebo4yk57sgpp2vwhdscisq5q6mncchvi",
   "creator": {
     "did": "did:plc:7c7tx56n64jhzezlwox5dja6",
     "handle": "lea.ac",
     "displayName": "Lea",
-    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7c7tx56n64jhzezlwox5dja6/bafkreidwhkyw4lcvpnqegliyiqh4b7vtulpznerfautko54gdv23i6ogym",
-    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:7c7tx56n64jhzezlwox5dja6/bafkreieg7347pvq6yluvjaa2dqsu5jb6uj7ndm53f7j7aocgx4yhcrtf6q",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7c7tx56n64jhzezlwox5dja6/bafkreicsh35o7jwhjzkasdgxfi7iurxgmdurqicbikrh5vpwsycybk7pde",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:7c7tx56n64jhzezlwox5dja6/bafkreiaysgmagozg7uqpexuytqsw2nvqcb3qnzfg66xid7qfgvwc5kuxke",
     "associated": {
       "labeler": true,
       "activitySubscription": {
@@ -15,10 +15,10 @@
     },
     "labels": [],
     "createdAt": "2025-12-22T07:51:40.724Z",
-    "description": "Built by researchers, for researchers 🌱 Stay connected with your academic community via paper discussions, custom feeds, conference support, and more  🌱 lea.ac",
-    "indexedAt": "2026-10-06T14:39:20.164Z"
+    "description": "A curated garden for researchers, built by researchers 🌱 Stay connected with your academic community via paper discussions, custom feeds, conference support, job and grant boards, and more  🌱 lea.ac",
+    "indexedAt": "2026-12-21T00:48:26.455Z"
   },
-  "indexedAt": "2025-12-26T04:25:43.833Z",
+  "indexedAt": "2026-12-20T17:59:11.453Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -91,6 +91,34 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "orcid",
+        "locales": [
+          {
+            "description": "This account's owner proved they hold an ORCID iD by signing in with ORCID on Lea.",
+            "lang": "en",
+            "name": "ORCID"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "openalex",
+        "locales": [
+          {
+            "description": "This account's owner has an OpenAlex author record with a publication history, matched through the ORCID iD they proved on Lea.",
+            "lang": "en",
+            "name": "OpenAlex"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -98,7 +126,9 @@
       "verified-venue",
       "verified-lab",
       "verified-academic-institution",
-      "verified-industry-institution"
+      "verified-industry-institution",
+      "orcid",
+      "openalex"
     ]
   }
 }
