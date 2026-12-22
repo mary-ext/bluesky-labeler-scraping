@@ -1,0 +1,70 @@
+{
+  "uri": "at://did:plc:4wxg4vpcqwk7p3f7cq4h4gla/app.bsky.labeler.service/self",
+  "cid": "bafyreieqgxn6f6hbpg6ivakne53z4oiackaffajeta77ybxo3z6mhjtybm",
+  "creator": {
+    "did": "did:plc:4wxg4vpcqwk7p3f7cq4h4gla",
+    "handle": "maddy.bot.idunno.blue",
+    "displayName": "Automated Maddy",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4wxg4vpcqwk7p3f7cq4h4gla/bafkreifmicwsqelwpt6c6lteopf4ywvzdxxvsgig6iehzlu4riz3c5tzem",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:4wxg4vpcqwk7p3f7cq4h4gla/bafkreies4ijnu3bppovezy3rvwewfoaymss7stqhfu5zeuth7vlfabf2uu",
+    "associated": {
+      "labeler": true,
+      "chat": {
+        "allowIncoming": "none",
+        "allowGroupInvites": "none"
+      },
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [
+      {
+        "src": "did:plc:4wxg4vpcqwk7p3f7cq4h4gla",
+        "uri": "at://did:plc:4wxg4vpcqwk7p3f7cq4h4gla/app.bsky.actor.profile/self",
+        "cid": "bafyreiaukymfhfq2ibxlfwapjz5ldrozatadu4ggskjzbbjxad7xjin6ty",
+        "val": "bot",
+        "cts": "2026-10-08T01:52:19.244Z"
+      }
+    ],
+    "createdAt": "2026-10-08T01:52:18.970Z",
+    "description": "Freeing up time for @maddy.fm\n\nNot using .net Aspire.\n\nRan by @blowdart.me",
+    "indexedAt": "2026-10-09T17:52:15.771Z"
+  },
+  "indexedAt": "2026-12-21T23:34:24.248Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "not-dotnet-aspire",
+        "locales": [
+          {
+            "description": "Said .net aspire, but it's just aspire",
+            "lang": "en",
+            "name": "not-dotnet-aspire"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "not-dotnet-aspire"
+    ]
+  },
+  "reasonTypes": [
+    "tools.ozone.report.defs#reasonOther",
+    "tools.ozone.report.defs#reasonAppeal",
+    "com.atproto.moderation.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonAppeal"
+  ],
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post",
+    "app.bsky.actor.profile"
+  ]
+}
