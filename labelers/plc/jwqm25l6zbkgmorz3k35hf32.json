@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:jwqm25l6zbkgmorz3k35hf32/app.bsky.labeler.service/self",
-  "cid": "bafyreiasz7f2vw4mv7t4frex27qh3uda56anqg36ipy4jyhqn3bcejz7h4",
+  "cid": "bafyreic3p4uuucy2xbqkj4xbd6cmbkl2johac3vporrb6wwryc4xcmnd4i",
   "creator": {
     "did": "did:plc:jwqm25l6zbkgmorz3k35hf32",
     "handle": "curationkeeper.bsky.social",
@@ -37,7 +37,7 @@
     "description": "Just experimenting with labellers 🙃\n\n.\n\n. Hey this is a temp long description to test out spacing for something",
     "indexedAt": "2026-12-05T22:27:15.754Z"
   },
-  "indexedAt": "2026-12-16T23:32:07.648Z",
+  "indexedAt": "2026-12-22T12:10:35.347Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -96,6 +96,20 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "has-link-x",
+        "locales": [
+          {
+            "description": "",
+            "lang": "en",
+            "name": "X link"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -104,7 +118,8 @@
       "contains-xitter",
       "contains-xwitter",
       "has-link-chaturbate",
-      "has-link-twitch"
+      "has-link-twitch",
+      "has-link-x"
     ]
   },
   "reasonTypes": [

@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:xtkj7rvg2gn46vo3fotbhzt6/app.bsky.labeler.service/self",
-  "cid": "bafyreidtaavy5bj6zppfp4cavbmjurknopzs4zo7ucxrsqm37ogweneosa",
+  "cid": "bafyreiga6ipjl5ev6xwqtpuud6z4qeshhfmtpc2cbb4ngfmfz4kjr7p3d4",
   "creator": {
     "did": "did:plc:xtkj7rvg2gn46vo3fotbhzt6",
     "handle": "nzfeed.bsky.social",
@@ -16,7 +16,7 @@
     "createdAt": "2026-11-16T01:00:09.650Z",
     "indexedAt": "2026-11-16T01:00:21.150Z"
   },
-  "indexedAt": "2026-12-17T05:01:04.541Z",
+  "indexedAt": "2026-12-22T23:36:11.145Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -159,6 +159,20 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ml-nsfw",
+        "locales": [
+          {
+            "description": "The model thinks this post is sexual or explicit. From a model trained on hand-labelled NZ feed posts, being tested beside the keyword rules (NZ politics); no feed uses it.",
+            "lang": "en",
+            "name": "ML NSFW"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -171,7 +185,8 @@
       "ml-nz-global",
       "ml-not-nz",
       "ml-spam",
-      "ml-marketing"
+      "ml-marketing",
+      "ml-nsfw"
     ]
   },
   "reasonTypes": [
