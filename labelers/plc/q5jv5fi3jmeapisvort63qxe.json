@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:q5jv5fi3jmeapisvort63qxe/app.bsky.labeler.service/self",
-  "cid": "bafyreics7fy3skv7bfuelli7gqd4u3rq2rn6qpj7wxvkeijpvaz4nmpogq",
+  "cid": "bafyreihnomgfuveaeyw2ckpkibpfmu7opl42j2ktxykubhgw5ghvgqduxi",
   "creator": {
     "did": "did:plc:q5jv5fi3jmeapisvort63qxe",
     "handle": "labelme.bsky.social",
@@ -14,16 +14,562 @@
     },
     "labels": [],
     "createdAt": "2026-03-04T19:03:39.946Z",
-    "description": "Self-tag your profile to show what communities you’re part of, then discover others who did the same.\n\nClearer discovery for Bluesky communities.\n\nMadeby @olof-loves-ai.bsky.social",
-    "indexedAt": "2026-03-05T18:50:20.252Z"
+    "description": "Small labels next to your name that say what you're into. Spot the people who wear the same.\n\n1. Pick yours: labelme.madebyolof.com\n2. Tap Subscribe to Labeler to see them\n\nNew to this? labelme.madebyolof.com/how\n\nMade by @olof-loves-ai.bsky.social",
+    "indexedAt": "2026-12-24T21:22:54.352Z"
   },
-  "indexedAt": "2026-03-04T22:05:29.463Z",
+  "indexedAt": "2026-12-24T21:37:59.549Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "interest-art",
+        "locales": [
+          {
+            "description": "Always drawing something.",
+            "lang": "en",
+            "name": "🎨 Artist"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-video-games",
+        "locales": [
+          {
+            "description": "Saving, then coming.",
+            "lang": "en",
+            "name": "🕹️ Gamer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-writing",
+        "locales": [
+          {
+            "description": "Has a draft open right now.",
+            "lang": "en",
+            "name": "✍️ Writer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-music",
+        "locales": [
+          {
+            "description": "There's a playlist for this.",
+            "lang": "en",
+            "name": "🎧 Music nerd"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-books",
+        "locales": [
+          {
+            "description": "The pile keeps growing.",
+            "lang": "en",
+            "name": "📚 Bookworm"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-cats",
+        "locales": [
+          {
+            "description": "Employed by a cat.",
+            "lang": "en",
+            "name": "🐈 Cat person"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-parent",
+        "locales": [
+          {
+            "description": "Has reheated this coffee three times.",
+            "lang": "en",
+            "name": "🧸 Parent"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-photography",
+        "locales": [
+          {
+            "description": "Hold on, the light is good.",
+            "lang": "en",
+            "name": "📷 Photographer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-dogs",
+        "locales": [
+          {
+            "description": "Greets the dog first.",
+            "lang": "en",
+            "name": "🐕 Dog person"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-film",
+        "locales": [
+          {
+            "description": "Stays for the credits.",
+            "lang": "en",
+            "name": "🎬 Film buff"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-science",
+        "locales": [
+          {
+            "description": "Wants to see the data.",
+            "lang": "en",
+            "name": "🔬 Science nerd"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-anime",
+        "locales": [
+          {
+            "description": "Just one more episode.",
+            "lang": "en",
+            "name": "🌸 Anime & manga"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-retired",
+        "locales": [
+          {
+            "description": "Busier than ever, thanks.",
+            "lang": "en",
+            "name": "🏖️ Retired"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-history",
+        "locales": [
+          {
+            "description": "Reads every museum sign.",
+            "lang": "en",
+            "name": "🏛️ History nerd"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-furry",
+        "locales": [
+          {
+            "description": "Yes, there's a character sheet.",
+            "lang": "en",
+            "name": "🐾 Furry"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-nature",
+        "locales": [
+          {
+            "description": "Went out for ten minutes, hours ago.",
+            "lang": "en",
+            "name": "🌲 Nature lover"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-tabletop",
+        "locales": [
+          {
+            "description": "Owns more dice than strictly needed.",
+            "lang": "en",
+            "name": "🎲 Tabletop gamer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-comics",
+        "locales": [
+          {
+            "description": "Will tell you where to start reading.",
+            "lang": "en",
+            "name": "💬 Comics"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-academia",
+        "locales": [
+          {
+            "description": "Reviewer 2 is someone else, promise.",
+            "lang": "en",
+            "name": "🎓 Academic"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-programmer",
+        "locales": [
+          {
+            "description": "It worked on their machine.",
+            "lang": "en",
+            "name": "💻 Programmer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-sci-fi-fantasy",
+        "locales": [
+          {
+            "description": "Read the appendix. Twice.",
+            "lang": "en",
+            "name": "🛸 Sci-fi & fantasy"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-musician",
+        "locales": [
+          {
+            "description": "Just one more take.",
+            "lang": "en",
+            "name": "🎸 Musician"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-maker",
+        "locales": [
+          {
+            "description": "Could buy it. Will build it instead.",
+            "lang": "en",
+            "name": "🛠️ Maker"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-gardening",
+        "locales": [
+          {
+            "description": "Talks to the tomatoes.",
+            "lang": "en",
+            "name": "🌱 Gardener"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-teacher",
+        "locales": [
+          {
+            "description": "Can hear you whispering.",
+            "lang": "en",
+            "name": "🍎 Teacher"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-cooking",
+        "locales": [
+          {
+            "description": "Measures garlic with the heart.",
+            "lang": "en",
+            "name": "🍳 Home cook"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-horror",
+        "locales": [
+          {
+            "description": "Sleeps fine, thank you.",
+            "lang": "en",
+            "name": "🧟 Horror fan"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-cycling",
+        "locales": [
+          {
+            "description": "Took the long way on purpose.",
+            "lang": "en",
+            "name": "🚴 Cyclist"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-baseball",
+        "locales": [
+          {
+            "description": "There's always next season.",
+            "lang": "en",
+            "name": "⚾ Baseball"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-game-dev",
+        "locales": [
+          {
+            "description": "It'll ship when it's done.",
+            "lang": "en",
+            "name": "👾 Game dev"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-football",
+        "locales": [
+          {
+            "description": "Fine until about the 89th minute.",
+            "lang": "en",
+            "name": "⚽ Football (soccer)"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-coffee",
+        "locales": [
+          {
+            "description": "Not before the first cup.",
+            "lang": "en",
+            "name": "☕ Coffee first"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-pro-wrestling",
+        "locales": [
+          {
+            "description": "Yes, they know. That's the point.",
+            "lang": "en",
+            "name": "🤼 Pro wrestling"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-always-tired",
+        "locales": [
+          {
+            "description": "Went to bed early once. Didn't help.",
+            "lang": "en",
+            "name": "😴 Always tired"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-commissions",
+        "locales": [
+          {
+            "description": "Would love to draw your character.",
+            "lang": "en",
+            "name": "🖌️ Open for commissions"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-librarian",
+        "locales": [
+          {
+            "description": "Knows exactly where that is.",
+            "lang": "en",
+            "name": "🗂️ Librarian"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-birds",
+        "locales": [
+          {
+            "description": "Stops mid-sentence to look up.",
+            "lang": "en",
+            "name": "🐦 Birder"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-astronomy",
+        "locales": [
+          {
+            "description": "Checks the clouds before the calendar.",
+            "lang": "en",
+            "name": "🔭 Space nerd"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-knitting",
+        "locales": [
+          {
+            "description": "One more row, then bed.",
+            "lang": "en",
+            "name": "🧶 Knitting & crochet"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-trains-cities",
+        "locales": [
+          {
+            "description": "Would rather take the train.",
+            "lang": "en",
+            "name": "🚆 Trains & cities"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-star-trek",
+        "locales": [
+          {
+            "description": "Has a favorite captain, and reasons.",
+            "lang": "en",
+            "name": "🖖 Trekkie"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-indie-hacking",
+        "locales": [
+          {
+            "description": "Building something small on the internet.",
+            "lang": "en",
+            "name": "🚀 Indie hacking"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-argentina",
         "locales": [
           {
@@ -36,7 +582,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-australia",
         "locales": [
           {
@@ -49,11 +595,37 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "country-austria",
+        "locales": [
+          {
+            "description": "No, the one with the mountains.",
+            "lang": "en",
+            "name": "🇦🇹 Austria"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "country-belgium",
+        "locales": [
+          {
+            "description": "Small country, several languages.",
+            "lang": "en",
+            "name": "🇧🇪 Belgium"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-brazil",
         "locales": [
           {
-            "description": "Samba energy and pão de queijo cravings.",
+            "description": "Bigger than it looks on the map.",
             "lang": "en",
             "name": "🇧🇷 Brazil"
           }
@@ -62,11 +634,24 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "place-california",
+        "locales": [
+          {
+            "description": "It's a long state.",
+            "lang": "en",
+            "name": "🌴 California"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-canada",
         "locales": [
           {
-            "description": "Sorry in advance, maple syrup in hand.",
+            "description": "Several time zones from the rest of Canada.",
             "lang": "en",
             "name": "🇨🇦 Canada"
           }
@@ -75,7 +660,20 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "place-chicago",
+        "locales": [
+          {
+            "description": "It's cooler by the lake.",
+            "lang": "en",
+            "name": "🌆 Chicago"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-chile",
         "locales": [
           {
@@ -88,7 +686,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-colombia",
         "locales": [
           {
@@ -101,7 +699,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-denmark",
         "locales": [
           {
@@ -114,7 +712,20 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "place-europe",
+        "locales": [
+          {
+            "description": "Home is a few train rides wide.",
+            "lang": "en",
+            "name": "🇪🇺 Europe"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-finland",
         "locales": [
           {
@@ -127,7 +738,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-france",
         "locales": [
           {
@@ -140,11 +751,11 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-germany",
         "locales": [
           {
-            "description": "Punctuality, pretzels, and precision.",
+            "description": "The shops are closed on Sunday.",
             "lang": "en",
             "name": "🇩🇪 Germany"
           }
@@ -153,7 +764,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-india",
         "locales": [
           {
@@ -166,7 +777,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-indonesia",
         "locales": [
           {
@@ -179,7 +790,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-ireland",
         "locales": [
           {
@@ -192,7 +803,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-italy",
         "locales": [
           {
@@ -205,7 +816,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-japan",
         "locales": [
           {
@@ -218,11 +829,11 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-mexico",
         "locales": [
           {
-            "description": "Tacos and warm family energy.",
+            "description": "Knows which salsa to be careful with.",
             "lang": "en",
             "name": "🇲🇽 Mexico"
           }
@@ -231,7 +842,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-netherlands",
         "locales": [
           {
@@ -244,7 +855,20 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "place-new-york",
+        "locales": [
+          {
+            "description": "Walking faster than you.",
+            "lang": "en",
+            "name": "🗽 New York"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-new-zealand",
         "locales": [
           {
@@ -257,7 +881,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-nigeria",
         "locales": [
           {
@@ -270,7 +894,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-norway",
         "locales": [
           {
@@ -283,11 +907,24 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "place-pacific-northwest",
+        "locales": [
+          {
+            "description": "It's not raining, it's misting.",
+            "lang": "en",
+            "name": "🏔️ Pacific Northwest"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-philippines",
         "locales": [
           {
-            "description": "Island sunshine and karaoke confidence.",
+            "description": "Seven thousand islands, one group chat.",
             "lang": "en",
             "name": "🇵🇭 Philippines"
           }
@@ -296,11 +933,11 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-poland",
         "locales": [
           {
-            "description": "Pierogi power and resilient spirit.",
+            "description": "Sea at the top, mountains at the bottom.",
             "lang": "en",
             "name": "🇵🇱 Poland"
           }
@@ -309,7 +946,46 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "country-portugal",
+        "locales": [
+          {
+            "description": "Facing the Atlantic.",
+            "lang": "en",
+            "name": "🇵🇹 Portugal"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "country-puerto-rico",
+        "locales": [
+          {
+            "description": "The island, wherever they are.",
+            "lang": "en",
+            "name": "🇵🇷 Puerto Rico"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "country-scotland",
+        "locales": [
+          {
+            "description": "Four seasons before lunch.",
+            "lang": "en",
+            "name": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-singapore",
         "locales": [
           {
@@ -322,11 +998,11 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-south-africa",
         "locales": [
           {
-            "description": "Braai fire and rainbow energy.",
+            "description": "Two oceans, one coastline.",
             "lang": "en",
             "name": "🇿🇦 South Africa"
           }
@@ -335,7 +1011,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-south-korea",
         "locales": [
           {
@@ -348,7 +1024,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-spain",
         "locales": [
           {
@@ -361,7 +1037,7 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-sweden",
         "locales": [
           {
@@ -374,7 +1050,20 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "country-switzerland",
+        "locales": [
+          {
+            "description": "There's a lake at the end of this train.",
+            "lang": "en",
+            "name": "🇨🇭 Switzerland"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-turkey",
         "locales": [
           {
@@ -387,7 +1076,20 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
+        "identifier": "country-ukraine",
+        "locales": [
+          {
+            "description": "Still here.",
+            "lang": "en",
+            "name": "🇺🇦 Ukraine"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "country-united-kingdom",
         "locales": [
           {
@@ -400,26 +1102,99 @@
       },
       {
         "blurs": "none",
-        "defaultSetting": "ignore",
+        "defaultSetting": "warn",
         "identifier": "country-united-states",
         "locales": [
           {
-            "description": "Big ideas, bigger road trips.",
+            "description": "Will tell you which state.",
             "lang": "en",
             "name": "🇺🇸 United States"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "country-wales",
+        "locales": [
+          {
+            "description": "More castles than you'd expect.",
+            "lang": "en",
+            "name": "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "interest-ai",
+        "locales": [
+          {
+            "description": "Talks to machines for a living, or for fun.",
+            "lang": "en",
+            "name": "🤖 AI"
           }
         ],
         "severity": "inform"
       }
     ],
     "labelValues": [
+      "interest-art",
+      "interest-video-games",
+      "interest-writing",
+      "interest-music",
+      "interest-books",
+      "interest-cats",
+      "interest-parent",
+      "interest-photography",
+      "interest-dogs",
+      "interest-film",
+      "interest-science",
+      "interest-anime",
+      "interest-retired",
+      "interest-history",
+      "interest-furry",
+      "interest-nature",
+      "interest-tabletop",
+      "interest-comics",
+      "interest-academia",
+      "interest-programmer",
+      "interest-sci-fi-fantasy",
+      "interest-musician",
+      "interest-maker",
+      "interest-gardening",
+      "interest-teacher",
+      "interest-cooking",
+      "interest-horror",
+      "interest-cycling",
+      "interest-baseball",
+      "interest-game-dev",
+      "interest-football",
+      "interest-coffee",
+      "interest-pro-wrestling",
+      "interest-always-tired",
+      "interest-commissions",
+      "interest-librarian",
+      "interest-birds",
+      "interest-astronomy",
+      "interest-knitting",
+      "interest-trains-cities",
+      "interest-star-trek",
+      "interest-indie-hacking",
       "country-argentina",
       "country-australia",
+      "country-austria",
+      "country-belgium",
       "country-brazil",
+      "place-california",
       "country-canada",
+      "place-chicago",
       "country-chile",
       "country-colombia",
       "country-denmark",
+      "place-europe",
       "country-finland",
       "country-france",
       "country-germany",
@@ -430,19 +1205,28 @@
       "country-japan",
       "country-mexico",
       "country-netherlands",
+      "place-new-york",
       "country-new-zealand",
       "country-nigeria",
       "country-norway",
+      "place-pacific-northwest",
       "country-philippines",
       "country-poland",
+      "country-portugal",
+      "country-puerto-rico",
+      "country-scotland",
       "country-singapore",
       "country-south-africa",
       "country-south-korea",
       "country-spain",
       "country-sweden",
+      "country-switzerland",
       "country-turkey",
+      "country-ukraine",
       "country-united-kingdom",
-      "country-united-states"
+      "country-united-states",
+      "country-wales",
+      "interest-ai"
     ]
   },
   "subjectTypes": [

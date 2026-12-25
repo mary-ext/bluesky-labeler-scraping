@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:fmnlag6dlehqu4734z3npiuv/app.bsky.labeler.service/self",
-  "cid": "bafyreic2swccbfuf5jvw5v2okrentkpjlnezibzigahv3z72elqjq6ngmq",
+  "cid": "bafyreibbqyodl4awojzti3huuw7jbk3xy6csagyuydnzlrxeoalvbvbewi",
   "creator": {
     "did": "did:plc:fmnlag6dlehqu4734z3npiuv",
     "handle": "nospoilers.professorbutts.com",
@@ -15,16 +15,16 @@
       {
         "src": "did:plc:fmnlag6dlehqu4734z3npiuv",
         "uri": "at://did:plc:fmnlag6dlehqu4734z3npiuv/app.bsky.actor.profile/self",
-        "cid": "bafyreieqea6nbpqoxwghp33wxibajpzi3vhzk7alwnrsvt3bnjq72aesoq",
+        "cid": "bafyreiaotyq4b7djb764y5m5v3qal5jocjlxo4z6rqiwsm5jlafhb7vjiu",
         "val": "bot",
         "cts": "1970-01-01T00:00:00.000Z"
       }
     ],
     "createdAt": "2026-12-16T17:46:09.647Z",
-    "description": "Unofficial labeler by @professorbutts.com, not tied to any team or league.\nSubscribe to hide or blur posts that give away a game result until you’ve watched.\nReplaces @spoilers.professorbutts.com.",
-    "indexedAt": "2026-12-16T17:46:09.647Z"
+    "description": "Unofficial labeler by @professorbutts.com, not tied to any team or league.\nSubscribe to hide or blur posts that give away a game result until you’ve watched.",
+    "indexedAt": "2026-12-24T12:46:28.251Z"
   },
-  "indexedAt": "2026-12-16T17:46:09.557Z",
+  "indexedAt": "2026-12-24T12:47:03.641Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -105,7 +105,7 @@
         "identifier": "spoiler-epl",
         "locales": [
           {
-            "description": "Gives away a EPL result.",
+            "description": "Gives away an EPL result.",
             "lang": "en",
             "name": "EPL spoiler"
           }
@@ -119,7 +119,7 @@
         "identifier": "spoiler-ered",
         "locales": [
           {
-            "description": "Gives away a Eredivisie result.",
+            "description": "Gives away an Eredivisie result.",
             "lang": "en",
             "name": "Eredivisie spoiler"
           }
@@ -133,7 +133,7 @@
         "identifier": "spoiler-f1",
         "locales": [
           {
-            "description": "Gives away a F1 result.",
+            "description": "Gives away an F1 result.",
             "lang": "en",
             "name": "F1 spoiler"
           }
@@ -147,7 +147,7 @@
         "identifier": "spoiler-indycar",
         "locales": [
           {
-            "description": "Gives away a IndyCar result.",
+            "description": "Gives away an IndyCar result.",
             "lang": "en",
             "name": "IndyCar spoiler"
           }
@@ -217,7 +217,7 @@
         "identifier": "spoiler-lpga",
         "locales": [
           {
-            "description": "Gives away a LPGA result.",
+            "description": "Gives away an LPGA result.",
             "lang": "en",
             "name": "LPGA spoiler"
           }
@@ -231,7 +231,7 @@
         "identifier": "spoiler-mlb",
         "locales": [
           {
-            "description": "Gives away a MLB result.",
+            "description": "Gives away an MLB result.",
             "lang": "en",
             "name": "MLB spoiler"
           }
@@ -245,7 +245,7 @@
         "identifier": "spoiler-mls",
         "locales": [
           {
-            "description": "Gives away a MLS result.",
+            "description": "Gives away an MLS result.",
             "lang": "en",
             "name": "MLS spoiler"
           }
@@ -273,7 +273,7 @@
         "identifier": "spoiler-nba",
         "locales": [
           {
-            "description": "Gives away a NBA result.",
+            "description": "Gives away an NBA result.",
             "lang": "en",
             "name": "NBA spoiler"
           }
@@ -287,7 +287,7 @@
         "identifier": "spoiler-ncaam",
         "locales": [
           {
-            "description": "Gives away a NCAAM result.",
+            "description": "Gives away an NCAAM result.",
             "lang": "en",
             "name": "NCAAM spoiler"
           }
@@ -301,7 +301,7 @@
         "identifier": "spoiler-ncaaw",
         "locales": [
           {
-            "description": "Gives away a NCAAW result.",
+            "description": "Gives away an NCAAW result.",
             "lang": "en",
             "name": "NCAAW spoiler"
           }
@@ -315,7 +315,7 @@
         "identifier": "spoiler-nfl",
         "locales": [
           {
-            "description": "Gives away a NFL result.",
+            "description": "Gives away an NFL result.",
             "lang": "en",
             "name": "NFL spoiler"
           }
@@ -329,7 +329,7 @@
         "identifier": "spoiler-nhl",
         "locales": [
           {
-            "description": "Gives away a NHL result.",
+            "description": "Gives away an NHL result.",
             "lang": "en",
             "name": "NHL spoiler"
           }
@@ -343,7 +343,7 @@
         "identifier": "spoiler-nwsl",
         "locales": [
           {
-            "description": "Gives away a NWSL result.",
+            "description": "Gives away an NWSL result.",
             "lang": "en",
             "name": "NWSL spoiler"
           }
@@ -413,7 +413,7 @@
         "identifier": "spoiler-rwc",
         "locales": [
           {
-            "description": "Gives away a RWC result.",
+            "description": "Gives away an RWC result.",
             "lang": "en",
             "name": "RWC spoiler"
           }
@@ -559,6 +559,104 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-cbase",
+        "locales": [
+          {
+            "description": "Gives away a college baseball result.",
+            "lang": "en",
+            "name": "College baseball spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-csoft",
+        "locales": [
+          {
+            "description": "Gives away a college softball result.",
+            "lang": "en",
+            "name": "College softball spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-mch",
+        "locales": [
+          {
+            "description": "Gives away a men's college hockey result.",
+            "lang": "en",
+            "name": "Men's college hockey spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-mcvb",
+        "locales": [
+          {
+            "description": "Gives away a men's college volleyball result.",
+            "lang": "en",
+            "name": "Men's college volleyball spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-pwhl",
+        "locales": [
+          {
+            "description": "Gives away a PWHL result.",
+            "lang": "en",
+            "name": "PWHL spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-wch",
+        "locales": [
+          {
+            "description": "Gives away a women's college hockey result.",
+            "lang": "en",
+            "name": "Women's college hockey spoiler"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
+        "identifier": "spoiler-wcvb",
+        "locales": [
+          {
+            "description": "Gives away a women's college volleyball result.",
+            "lang": "en",
+            "name": "Women's college volleyball spoiler"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -599,7 +697,14 @@
       "spoiler-uecl",
       "spoiler-uel",
       "spoiler-usl",
-      "spoiler-wnba"
+      "spoiler-wnba",
+      "spoiler-cbase",
+      "spoiler-csoft",
+      "spoiler-mch",
+      "spoiler-mcvb",
+      "spoiler-pwhl",
+      "spoiler-wch",
+      "spoiler-wcvb"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:diitczh77g62vvea5fjbbz6b/app.bsky.labeler.service/self",
-  "cid": "bafyreibikkfvdvmbueifx2fr5dj35me6gqb6un5rznvll5545fuplrril4",
+  "cid": "bafyreibuvrvwjgwbpwlyrlqghohkapodheickpwndb4neuw4vn7sha6uhm",
   "creator": {
     "did": "did:plc:diitczh77g62vvea5fjbbz6b",
     "handle": "nyt-labeler-dev.bsky.social",
@@ -25,7 +25,7 @@
     "description": "This labeler will add annotations to any skeet that contains a link to a NY Times article. It will add what section of the paper it is from and sometimes also the author, so you can tell if you are about to click into a hellscape before you do it.",
     "indexedAt": "2026-10-27T02:58:13.775Z"
   },
-  "indexedAt": "2026-12-23T07:01:28.950Z",
+  "indexedAt": "2026-12-24T07:00:38.652Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -1085,6 +1085,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "newyorktoday",
+        "locales": [
+          {
+            "description": "Articles in the Newyorktoday subsection of The New York Times",
+            "lang": "en",
+            "name": "Newyorktoday Subsection"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "personaltech",
         "locales": [
           {
@@ -1514,12 +1527,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "emily-cochrane",
+        "identifier": "emily-davies",
         "locales": [
           {
-            "description": "Articles authored by Emily Cochrane for The New York Times",
+            "description": "Articles authored by Emily Davies for The New York Times",
             "lang": "en",
-            "name": "Emily Cochrane"
+            "name": "Emily Davies"
           }
         ],
         "severity": "inform"
@@ -1527,12 +1540,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "emily-davies",
+        "identifier": "emily-cochrane",
         "locales": [
           {
-            "description": "Articles authored by Emily Davies for The New York Times",
+            "description": "Articles authored by Emily Cochrane for The New York Times",
             "lang": "en",
-            "name": "Emily Davies"
+            "name": "Emily Cochrane"
           }
         ],
         "severity": "inform"
@@ -1631,12 +1644,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "neil-vigdor",
+        "identifier": "zach-montague",
         "locales": [
           {
-            "description": "Articles authored by Neil Vigdor for The New York Times",
+            "description": "Articles authored by Zach Montague for The New York Times",
             "lang": "en",
-            "name": "Neil Vigdor"
+            "name": "Zach Montague"
           }
         ],
         "severity": "inform"
@@ -1644,12 +1657,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "zach-montague",
+        "identifier": "neil-vigdor",
         "locales": [
           {
-            "description": "Articles authored by Zach Montague for The New York Times",
+            "description": "Articles authored by Neil Vigdor for The New York Times",
             "lang": "en",
-            "name": "Zach Montague"
+            "name": "Neil Vigdor"
           }
         ],
         "severity": "inform"
@@ -1735,12 +1748,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "karoun-demirjian",
+        "identifier": "carl-hulse",
         "locales": [
           {
-            "description": "Articles authored by Karoun Demirjian for The New York Times",
+            "description": "Articles authored by Carl Hulse for The New York Times",
             "lang": "en",
-            "name": "Karoun Demirjian"
+            "name": "Carl Hulse"
           }
         ],
         "severity": "inform"
@@ -1748,12 +1761,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "carl-hulse",
+        "identifier": "karoun-demirjian",
         "locales": [
           {
-            "description": "Articles authored by Carl Hulse for The New York Times",
+            "description": "Articles authored by Karoun Demirjian for The New York Times",
             "lang": "en",
-            "name": "Carl Hulse"
+            "name": "Karoun Demirjian"
           }
         ],
         "severity": "inform"
@@ -1787,12 +1800,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "tripp-mickle",
+        "identifier": "dana-rubinstein",
         "locales": [
           {
-            "description": "Articles authored by Tripp Mickle for The New York Times",
+            "description": "Articles authored by Dana Rubinstein for The New York Times",
             "lang": "en",
-            "name": "Tripp Mickle"
+            "name": "Dana Rubinstein"
           }
         ],
         "severity": "inform"
@@ -1800,12 +1813,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "dana-rubinstein",
+        "identifier": "tripp-mickle",
         "locales": [
           {
-            "description": "Articles authored by Dana Rubinstein for The New York Times",
+            "description": "Articles authored by Tripp Mickle for The New York Times",
             "lang": "en",
-            "name": "Dana Rubinstein"
+            "name": "Tripp Mickle"
           }
         ],
         "severity": "inform"
@@ -1956,12 +1969,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "john-ismay",
+        "identifier": "chris-cameron",
         "locales": [
           {
-            "description": "Articles authored by John Ismay for The New York Times",
+            "description": "Articles authored by Chris Cameron for The New York Times",
             "lang": "en",
-            "name": "John Ismay"
+            "name": "Chris Cameron"
           }
         ],
         "severity": "inform"
@@ -1969,12 +1982,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "chris-cameron",
+        "identifier": "john-ismay",
         "locales": [
           {
-            "description": "Articles authored by Chris Cameron for The New York Times",
+            "description": "Articles authored by John Ismay for The New York Times",
             "lang": "en",
-            "name": "Chris Cameron"
+            "name": "John Ismay"
           }
         ],
         "severity": "inform"
@@ -2073,6 +2086,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "katie-rogers",
+        "locales": [
+          {
+            "description": "Articles authored by Katie Rogers for The New York Times",
+            "lang": "en",
+            "name": "Katie Rogers"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "mark-walker",
         "locales": [
           {
@@ -2105,19 +2131,6 @@
             "description": "Articles authored by Frank Bruni for The New York Times",
             "lang": "en",
             "name": "Frank Bruni"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "katie-rogers",
-        "locales": [
-          {
-            "description": "Articles authored by Katie Rogers for The New York Times",
-            "lang": "en",
-            "name": "Katie Rogers"
           }
         ],
         "severity": "inform"
@@ -2333,6 +2346,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "olivia-diaz",
+        "locales": [
+          {
+            "description": "Articles authored by Olivia Diaz for The New York Times",
+            "lang": "en",
+            "name": "Olivia Diaz"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "greg-jaffe",
         "locales": [
           {
@@ -2365,19 +2391,6 @@
             "description": "Articles authored by Michael Crowley for The New York Times",
             "lang": "en",
             "name": "Michael Crowley"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "olivia-diaz",
-        "locales": [
-          {
-            "description": "Articles authored by Olivia Diaz for The New York Times",
-            "lang": "en",
-            "name": "Olivia Diaz"
           }
         ],
         "severity": "inform"
@@ -2476,19 +2489,6 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "sheryl-gay-stolberg",
-        "locales": [
-          {
-            "description": "Articles authored by Sheryl Gay Stolberg for The New York Times",
-            "lang": "en",
-            "name": "Sheryl Gay Stolberg"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "anatoly-kurmanaev",
         "locales": [
           {
@@ -2502,12 +2502,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "jazmine-ulloa",
+        "identifier": "nicholas-kristof",
         "locales": [
           {
-            "description": "Articles authored by Jazmine Ulloa for The New York Times",
+            "description": "Articles authored by Nicholas Kristof for The New York Times",
             "lang": "en",
-            "name": "Jazmine Ulloa"
+            "name": "Nicholas Kristof"
           }
         ],
         "severity": "inform"
@@ -2515,12 +2515,25 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "nicholas-kristof",
+        "identifier": "sheryl-gay-stolberg",
         "locales": [
           {
-            "description": "Articles authored by Nicholas Kristof for The New York Times",
+            "description": "Articles authored by Sheryl Gay Stolberg for The New York Times",
             "lang": "en",
-            "name": "Nicholas Kristof"
+            "name": "Sheryl Gay Stolberg"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "jazmine-ulloa",
+        "locales": [
+          {
+            "description": "Articles authored by Jazmine Ulloa for The New York Times",
+            "lang": "en",
+            "name": "Jazmine Ulloa"
           }
         ],
         "severity": "inform"
@@ -2671,12 +2684,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "andrew-duehren",
+        "identifier": "michael-s-schmidt",
         "locales": [
           {
-            "description": "Articles authored by Andrew Duehren for The New York Times",
+            "description": "Articles authored by Michael S. Schmidt for The New York Times",
             "lang": "en",
-            "name": "Andrew Duehren"
+            "name": "Michael S. Schmidt"
           }
         ],
         "severity": "inform"
@@ -2684,12 +2697,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "michael-s-schmidt",
+        "identifier": "andrew-duehren",
         "locales": [
           {
-            "description": "Articles authored by Michael S. Schmidt for The New York Times",
+            "description": "Articles authored by Andrew Duehren for The New York Times",
             "lang": "en",
-            "name": "Michael S. Schmidt"
+            "name": "Andrew Duehren"
           }
         ],
         "severity": "inform"
@@ -3022,6 +3035,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "minho-kim",
+        "locales": [
+          {
+            "description": "Articles authored by Minho Kim for The New York Times",
+            "lang": "en",
+            "name": "Minho Kim"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "sharon-lafraniere",
         "locales": [
           {
@@ -3152,19 +3178,6 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "minho-kim",
-        "locales": [
-          {
-            "description": "Articles authored by Minho Kim for The New York Times",
-            "lang": "en",
-            "name": "Minho Kim"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "taylor-robinson",
         "locales": [
           {
@@ -3243,12 +3256,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "annie-galvin",
+        "identifier": "ben-protess",
         "locales": [
           {
-            "description": "Articles authored by Annie Galvin for The New York Times",
+            "description": "Articles authored by Ben Protess for The New York Times",
             "lang": "en",
-            "name": "Annie Galvin"
+            "name": "Ben Protess"
           }
         ],
         "severity": "inform"
@@ -3256,12 +3269,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "ben-protess",
+        "identifier": "annie-galvin",
         "locales": [
           {
-            "description": "Articles authored by Ben Protess for The New York Times",
+            "description": "Articles authored by Annie Galvin for The New York Times",
             "lang": "en",
-            "name": "Ben Protess"
+            "name": "Annie Galvin"
           }
         ],
         "severity": "inform"
@@ -6183,6 +6196,7 @@
       "mind",
       "move",
       "music",
+      "newyorktoday",
       "personaltech",
       "politics",
       "review",
@@ -6216,8 +6230,8 @@
       "mack-liederman",
       "zolan-kanno-youngs",
       "jess-bidgood",
-      "emily-cochrane",
       "emily-davies",
+      "emily-cochrane",
       "john-yoon",
       "hamed-aleaziz",
       "jonathan-swan",
@@ -6225,20 +6239,20 @@
       "devlin-barrett",
       "mitch-smith",
       "robert-jimison",
-      "neil-vigdor",
       "zach-montague",
+      "neil-vigdor",
       "annie-karni",
       "david-e-sanger",
       "kellen-browning",
       "abbie-vansickle",
       "anna-griffin",
       "benjamin-oreskes",
-      "karoun-demirjian",
       "carl-hulse",
+      "karoun-demirjian",
       "farnaz-fassihi",
       "lisa-lerer",
-      "tripp-mickle",
       "dana-rubinstein",
+      "tripp-mickle",
       "david-ovalle",
       "edward-wong",
       "tony-romm",
@@ -6250,8 +6264,8 @@
       "nick-corasaniti",
       "ezra-klein",
       "glenn-thrush",
-      "john-ismay",
       "chris-cameron",
+      "john-ismay",
       "ernesto-londono",
       "shawn-hubler",
       "j-david-goodman",
@@ -6259,10 +6273,10 @@
       "bret-stephens",
       "ruth-igielnik",
       "laurel-rosenhall",
+      "katie-rogers",
       "mark-walker",
       "david-mccabe",
       "frank-bruni",
-      "katie-rogers",
       "the-editorial-board",
       "apoorva-mandavilli",
       "matina-stevis-gridneff",
@@ -6279,10 +6293,10 @@
       "linda-qiu",
       "adam-liptak",
       "helene-cooper",
+      "olivia-diaz",
       "greg-jaffe",
       "julie-bosman",
       "michael-crowley",
-      "olivia-diaz",
       "michelle-goldberg",
       "campbell-robertson",
       "christina-jewett",
@@ -6290,10 +6304,10 @@
       "jill-cowan",
       "adam-sella",
       "jessica-grose",
-      "sheryl-gay-stolberg",
       "anatoly-kurmanaev",
-      "jazmine-ulloa",
       "nicholas-kristof",
+      "sheryl-gay-stolberg",
+      "jazmine-ulloa",
       "caroline-soler",
       "michelle-cottle",
       "sarah-kliff",
@@ -6305,8 +6319,8 @@
       "michael-c-bender",
       "paul-mozur",
       "richard-fausset",
-      "andrew-duehren",
       "michael-s-schmidt",
+      "andrew-duehren",
       "rebecca-davis-o-brien",
       "ross-douthat",
       "david-a-fahrenthold",
@@ -6332,6 +6346,7 @@
       "beth-reinhard",
       "jack-mccordick",
       "stephanie-nolen",
+      "minho-kim",
       "sharon-lafraniere",
       "john-mcwhorter",
       "nicholas-nehamas",
@@ -6342,15 +6357,14 @@
       "elizabeth-williamson",
       "ken-bensinger",
       "michael-kruse",
-      "minho-kim",
       "taylor-robinson",
       "natasha-sarin",
       "matt-zdun",
       "tressie-mcmillan-cottom",
       "amy-harmon",
       "andrea-fuller",
-      "annie-galvin",
       "ben-protess",
+      "annie-galvin",
       "dan-watson",
       "eileen-sullivan",
       "kate-kelly",

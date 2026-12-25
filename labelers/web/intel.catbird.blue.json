@@ -1,6 +1,6 @@
 {
   "uri": "at://did:web:intel.catbird.blue/app.bsky.labeler.service/self",
-  "cid": "bafyreiehuli6bsmpu5akq6ep7ilft3el62pisqmyadofaddwoqyhscjqfe",
+  "cid": "bafyreierhvtozt4ubns5z5ph2zwjv2boulrf7l2ftfctl5wsw3gvtkoag4",
   "creator": {
     "did": "did:web:intel.catbird.blue",
     "handle": "intel.catbird.blue",
@@ -16,7 +16,7 @@
     "description": "Automated ATProto anti-spam & bot labeler for Catbird (catbird.blue). Emits signed labels for follow-spam (advisory warning only; never hides posts), reply/solicitation funnels, cloaked replies, mention spam, and temporary account takeovers.",
     "indexedAt": "2026-12-16T09:45:28.416Z"
   },
-  "indexedAt": "2026-12-16T09:45:28.416Z",
+  "indexedAt": "2026-12-24T18:12:55.448Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -103,6 +103,20 @@
           }
         ],
         "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "impostor-staff",
+        "locales": [
+          {
+            "description": "Account claims to represent a public figure's management, PR, assistant, or official team without mutual follow-back or verified domain affiliation. Exercise caution with unsolicited DMs or requests.",
+            "lang": "en",
+            "name": "Unverified Public-Figure Staff Claim"
+          }
+        ],
+        "severity": "alert"
       }
     ],
     "labelValues": [
@@ -111,7 +125,8 @@
       "compromised-account",
       "solicitation-funnel",
       "cloaked-reply",
-      "mention-spam"
+      "mention-spam",
+      "impostor-staff"
     ]
   },
   "subjectTypes": [
