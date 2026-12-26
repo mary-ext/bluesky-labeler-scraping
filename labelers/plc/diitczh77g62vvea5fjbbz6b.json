@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:diitczh77g62vvea5fjbbz6b/app.bsky.labeler.service/self",
-  "cid": "bafyreibuvrvwjgwbpwlyrlqghohkapodheickpwndb4neuw4vn7sha6uhm",
+  "cid": "bafyreigxxcu6fq5xnujpxq74gawdjrau32jsoked45pj252j2uiri24424",
   "creator": {
     "did": "did:plc:diitczh77g62vvea5fjbbz6b",
     "handle": "nyt-labeler-dev.bsky.social",
@@ -25,7 +25,7 @@
     "description": "This labeler will add annotations to any skeet that contains a link to a NY Times article. It will add what section of the paper it is from and sometimes also the author, so you can tell if you are about to click into a hellscape before you do it.",
     "indexedAt": "2026-10-27T02:58:13.775Z"
   },
-  "indexedAt": "2026-12-24T07:00:38.652Z",
+  "indexedAt": "2026-12-25T07:02:05.949Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -1475,6 +1475,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "zolan-kanno-youngs",
+        "locales": [
+          {
+            "description": "Articles authored by Zolan Kanno-Youngs for The New York Times",
+            "lang": "en",
+            "name": "Zolan Kanno-Youngs"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "ann-e-marimow",
         "locales": [
           {
@@ -1501,38 +1514,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "zolan-kanno-youngs",
-        "locales": [
-          {
-            "description": "Articles authored by Zolan Kanno-Youngs for The New York Times",
-            "lang": "en",
-            "name": "Zolan Kanno-Youngs"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "jess-bidgood",
         "locales": [
           {
             "description": "Articles authored by Jess Bidgood for The New York Times",
             "lang": "en",
             "name": "Jess Bidgood"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "emily-davies",
-        "locales": [
-          {
-            "description": "Articles authored by Emily Davies for The New York Times",
-            "lang": "en",
-            "name": "Emily Davies"
           }
         ],
         "severity": "inform"
@@ -1553,12 +1540,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "john-yoon",
+        "identifier": "emily-davies",
         "locales": [
           {
-            "description": "Articles authored by John Yoon for The New York Times",
+            "description": "Articles authored by Emily Davies for The New York Times",
             "lang": "en",
-            "name": "John Yoon"
+            "name": "Emily Davies"
           }
         ],
         "severity": "inform"
@@ -1572,6 +1559,19 @@
             "description": "Articles authored by Hamed Aleaziz for The New York Times",
             "lang": "en",
             "name": "Hamed Aleaziz"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "john-yoon",
+        "locales": [
+          {
+            "description": "Articles authored by John Yoon for The New York Times",
+            "lang": "en",
+            "name": "John Yoon"
           }
         ],
         "severity": "inform"
@@ -1670,6 +1670,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "anna-griffin",
+        "locales": [
+          {
+            "description": "Articles authored by Anna Griffin for The New York Times",
+            "lang": "en",
+            "name": "Anna Griffin"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "annie-karni",
         "locales": [
           {
@@ -1715,19 +1728,6 @@
             "description": "Articles authored by Abbie VanSickle for The New York Times",
             "lang": "en",
             "name": "Abbie VanSickle"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "anna-griffin",
-        "locales": [
-          {
-            "description": "Articles authored by Anna Griffin for The New York Times",
-            "lang": "en",
-            "name": "Anna Griffin"
           }
         ],
         "severity": "inform"
@@ -1813,6 +1813,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "edward-wong",
+        "locales": [
+          {
+            "description": "Articles authored by Edward Wong for The New York Times",
+            "lang": "en",
+            "name": "Edward Wong"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "tripp-mickle",
         "locales": [
           {
@@ -1832,19 +1845,6 @@
             "description": "Articles authored by David Ovalle for The New York Times",
             "lang": "en",
             "name": "David Ovalle"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "edward-wong",
-        "locales": [
-          {
-            "description": "Articles authored by Edward Wong for The New York Times",
-            "lang": "en",
-            "name": "Edward Wong"
           }
         ],
         "severity": "inform"
@@ -2073,12 +2073,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "laurel-rosenhall",
+        "identifier": "katie-rogers",
         "locales": [
           {
-            "description": "Articles authored by Laurel Rosenhall for The New York Times",
+            "description": "Articles authored by Katie Rogers for The New York Times",
             "lang": "en",
-            "name": "Laurel Rosenhall"
+            "name": "Katie Rogers"
           }
         ],
         "severity": "inform"
@@ -2086,12 +2086,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "katie-rogers",
+        "identifier": "laurel-rosenhall",
         "locales": [
           {
-            "description": "Articles authored by Katie Rogers for The New York Times",
+            "description": "Articles authored by Laurel Rosenhall for The New York Times",
             "lang": "en",
-            "name": "Katie Rogers"
+            "name": "Laurel Rosenhall"
           }
         ],
         "severity": "inform"
@@ -2151,12 +2151,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "apoorva-mandavilli",
+        "identifier": "matina-stevis-gridneff",
         "locales": [
           {
-            "description": "Articles authored by Apoorva Mandavilli for The New York Times",
+            "description": "Articles authored by Matina Stevis-Gridneff for The New York Times",
             "lang": "en",
-            "name": "Apoorva Mandavilli"
+            "name": "Matina Stevis-Gridneff"
           }
         ],
         "severity": "inform"
@@ -2164,12 +2164,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "matina-stevis-gridneff",
+        "identifier": "apoorva-mandavilli",
         "locales": [
           {
-            "description": "Articles authored by Matina Stevis-Gridneff for The New York Times",
+            "description": "Articles authored by Apoorva Mandavilli for The New York Times",
             "lang": "en",
-            "name": "Matina Stevis-Gridneff"
+            "name": "Apoorva Mandavilli"
           }
         ],
         "severity": "inform"
@@ -2294,6 +2294,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "adam-liptak",
+        "locales": [
+          {
+            "description": "Articles authored by Adam Liptak for The New York Times",
+            "lang": "en",
+            "name": "Adam Liptak"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "anton-troianovski",
         "locales": [
           {
@@ -2313,19 +2326,6 @@
             "description": "Articles authored by Linda Qiu for The New York Times",
             "lang": "en",
             "name": "Linda Qiu"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "adam-liptak",
-        "locales": [
-          {
-            "description": "Articles authored by Adam Liptak for The New York Times",
-            "lang": "en",
-            "name": "Adam Liptak"
           }
         ],
         "severity": "inform"
@@ -2567,6 +2567,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "richard-fausset",
+        "locales": [
+          {
+            "description": "Articles authored by Richard Fausset for The New York Times",
+            "lang": "en",
+            "name": "Richard Fausset"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "sarah-kliff",
         "locales": [
           {
@@ -2671,19 +2684,6 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "richard-fausset",
-        "locales": [
-          {
-            "description": "Articles authored by Richard Fausset for The New York Times",
-            "lang": "en",
-            "name": "Richard Fausset"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
         "identifier": "michael-s-schmidt",
         "locales": [
           {
@@ -2703,6 +2703,19 @@
             "description": "Articles authored by Andrew Duehren for The New York Times",
             "lang": "en",
             "name": "Andrew Duehren"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "mattathias-schwartz",
+        "locales": [
+          {
+            "description": "Articles authored by Mattathias Schwartz for The New York Times",
+            "lang": "en",
+            "name": "Mattathias Schwartz"
           }
         ],
         "severity": "inform"
@@ -2736,6 +2749,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "stuart-a-thompson",
+        "locales": [
+          {
+            "description": "Articles authored by Stuart A. Thompson for The New York Times",
+            "lang": "en",
+            "name": "Stuart A. Thompson"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "david-a-fahrenthold",
         "locales": [
           {
@@ -2762,12 +2788,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "stuart-a-thompson",
+        "identifier": "evan-reynolds",
         "locales": [
           {
-            "description": "Articles authored by Stuart A. Thompson for The New York Times",
+            "description": "Articles authored by Evan Reynolds for The New York Times",
             "lang": "en",
-            "name": "Stuart A. Thompson"
+            "name": "Evan Reynolds"
           }
         ],
         "severity": "inform"
@@ -2788,25 +2814,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "evan-reynolds",
+        "identifier": "thomas-l-friedman",
         "locales": [
           {
-            "description": "Articles authored by Evan Reynolds for The New York Times",
+            "description": "Articles authored by Thomas L. Friedman for The New York Times",
             "lang": "en",
-            "name": "Evan Reynolds"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "mattathias-schwartz",
-        "locales": [
-          {
-            "description": "Articles authored by Mattathias Schwartz for The New York Times",
-            "lang": "en",
-            "name": "Mattathias Schwartz"
+            "name": "Thomas L. Friedman"
           }
         ],
         "severity": "inform"
@@ -2833,19 +2846,6 @@
             "description": "Articles authored by Benjamin Weiser for The New York Times",
             "lang": "en",
             "name": "Benjamin Weiser"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "thomas-l-friedman",
-        "locales": [
-          {
-            "description": "Articles authored by Thomas L. Friedman for The New York Times",
-            "lang": "en",
-            "name": "Thomas L. Friedman"
           }
         ],
         "severity": "inform"
@@ -3022,12 +3022,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "stephanie-nolen",
+        "identifier": "minho-kim",
         "locales": [
           {
-            "description": "Articles authored by Stephanie Nolen for The New York Times",
+            "description": "Articles authored by Minho Kim for The New York Times",
             "lang": "en",
-            "name": "Stephanie Nolen"
+            "name": "Minho Kim"
           }
         ],
         "severity": "inform"
@@ -3035,12 +3035,12 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
-        "identifier": "minho-kim",
+        "identifier": "stephanie-nolen",
         "locales": [
           {
-            "description": "Articles authored by Minho Kim for The New York Times",
+            "description": "Articles authored by Stephanie Nolen for The New York Times",
             "lang": "en",
-            "name": "Minho Kim"
+            "name": "Stephanie Nolen"
           }
         ],
         "severity": "inform"
@@ -3080,6 +3080,19 @@
             "description": "Articles authored by Nicholas Nehamas for The New York Times",
             "lang": "en",
             "name": "Nicholas Nehamas"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "taylor-robinson",
+        "locales": [
+          {
+            "description": "Articles authored by Taylor Robinson for The New York Times",
+            "lang": "en",
+            "name": "Taylor Robinson"
           }
         ],
         "severity": "inform"
@@ -3171,19 +3184,6 @@
             "description": "Articles authored by Michael Kruse for The New York Times",
             "lang": "en",
             "name": "Michael Kruse"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "taylor-robinson",
-        "locales": [
-          {
-            "description": "Articles authored by Taylor Robinson for The New York Times",
-            "lang": "en",
-            "name": "Taylor Robinson"
           }
         ],
         "severity": "inform"
@@ -3620,6 +3620,19 @@
       {
         "blurs": "none",
         "defaultSetting": "warn",
+        "identifier": "mehron-abdi",
+        "locales": [
+          {
+            "description": "Articles authored by Mehron Abdi for The New York Times",
+            "lang": "en",
+            "name": "Mehron Abdi"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
         "identifier": "raina-raskin",
         "locales": [
           {
@@ -3756,19 +3769,6 @@
             "description": "Articles authored by Marie Cascione for The New York Times",
             "lang": "en",
             "name": "Marie Cascione"
-          }
-        ],
-        "severity": "inform"
-      },
-      {
-        "blurs": "none",
-        "defaultSetting": "warn",
-        "identifier": "mehron-abdi",
-        "locales": [
-          {
-            "description": "Articles authored by Mehron Abdi for The New York Times",
-            "lang": "en",
-            "name": "Mehron Abdi"
           }
         ],
         "severity": "inform"
@@ -6226,14 +6226,14 @@
       "michael-gold",
       "shane-goldmacher",
       "dustin-volz",
+      "zolan-kanno-youngs",
       "ann-e-marimow",
       "mack-liederman",
-      "zolan-kanno-youngs",
       "jess-bidgood",
-      "emily-davies",
       "emily-cochrane",
-      "john-yoon",
+      "emily-davies",
       "hamed-aleaziz",
+      "john-yoon",
       "jonathan-swan",
       "luke-broadwater",
       "devlin-barrett",
@@ -6241,20 +6241,20 @@
       "robert-jimison",
       "zach-montague",
       "neil-vigdor",
+      "anna-griffin",
       "annie-karni",
       "david-e-sanger",
       "kellen-browning",
       "abbie-vansickle",
-      "anna-griffin",
       "benjamin-oreskes",
       "carl-hulse",
       "karoun-demirjian",
       "farnaz-fassihi",
       "lisa-lerer",
       "dana-rubinstein",
+      "edward-wong",
       "tripp-mickle",
       "david-ovalle",
-      "edward-wong",
       "tony-romm",
       "erica-l-green",
       "david-french",
@@ -6272,14 +6272,14 @@
       "jamelle-bouie",
       "bret-stephens",
       "ruth-igielnik",
-      "laurel-rosenhall",
       "katie-rogers",
+      "laurel-rosenhall",
       "mark-walker",
       "david-mccabe",
       "frank-bruni",
       "the-editorial-board",
-      "apoorva-mandavilli",
       "matina-stevis-gridneff",
+      "apoorva-mandavilli",
       "maxine-joselow",
       "peter-baker",
       "jack-healy",
@@ -6289,9 +6289,9 @@
       "madeleine-ngo",
       "shawn-mccreesh",
       "david-wallace-wells",
+      "adam-liptak",
       "anton-troianovski",
       "linda-qiu",
-      "adam-liptak",
       "helene-cooper",
       "olivia-diaz",
       "greg-jaffe",
@@ -6310,6 +6310,7 @@
       "jazmine-ulloa",
       "caroline-soler",
       "michelle-cottle",
+      "richard-fausset",
       "sarah-kliff",
       "charlie-savage",
       "david-w-chen",
@@ -6318,20 +6319,19 @@
       "katie-glueck",
       "michael-c-bender",
       "paul-mozur",
-      "richard-fausset",
       "michael-s-schmidt",
       "andrew-duehren",
+      "mattathias-schwartz",
       "rebecca-davis-o-brien",
       "ross-douthat",
+      "stuart-a-thompson",
       "david-a-fahrenthold",
       "david-yaffe-bellany",
-      "stuart-a-thompson",
-      "thomas-b-edsall",
       "evan-reynolds",
-      "mattathias-schwartz",
+      "thomas-b-edsall",
+      "thomas-l-friedman",
       "aishvarya-kavi",
       "benjamin-weiser",
-      "thomas-l-friedman",
       "emily-badger",
       "rollin-hu",
       "ronen-bergman",
@@ -6345,11 +6345,12 @@
       "maureen-dowd",
       "beth-reinhard",
       "jack-mccordick",
-      "stephanie-nolen",
       "minho-kim",
+      "stephanie-nolen",
       "sharon-lafraniere",
       "john-mcwhorter",
       "nicholas-nehamas",
+      "taylor-robinson",
       "vishakha-darbha",
       "ashley-wu",
       "carlos-lozada",
@@ -6357,7 +6358,6 @@
       "elizabeth-williamson",
       "ken-bensinger",
       "michael-kruse",
-      "taylor-robinson",
       "natasha-sarin",
       "matt-zdun",
       "tressie-mcmillan-cottom",
@@ -6391,6 +6391,7 @@
       "alex-kent",
       "kate-shaw",
       "matthew-yglesias",
+      "mehron-abdi",
       "raina-raskin",
       "rochelle-widdowson",
       "sophia-alvarez-boyd",
@@ -6402,7 +6403,6 @@
       "katherine-miller",
       "mara-gay",
       "marie-cascione",
-      "mehron-abdi",
       "robinson-meyer",
       "roxane-gay",
       "stephen-witt",
