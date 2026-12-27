@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:xpxsa5aviwecd7cv6bzbmr5n/app.bsky.labeler.service/self",
-  "cid": "bafyreihe7bzpsorjddfdszaut5wxuw4jpeaqchnd6i33ss2v7kbxdiypxi",
+  "cid": "bafyreigpgbuebwxhbnse2t37qdicsyyazcu4jtum7pkrzemijcg37zodzy",
   "creator": {
     "did": "did:plc:xpxsa5aviwecd7cv6bzbmr5n",
     "handle": "github-labeler.bsky.social",
@@ -20,7 +20,7 @@
     "description": "Adds labels for repositories you contribute to (max 4)\n\nSetup Instructions:\n\n1. Follow this labeler (hint: click the \"...\" menu > \"Follow\")\n2. Subscribe to the labeler\n3. Like the labeler\n\nAll steps required. #3 sends a DM to continue setup",
     "indexedAt": "2024-11-12T05:48:43.805Z"
   },
-  "indexedAt": "2026-11-06T09:52:10.188Z",
+  "indexedAt": "2026-12-26T16:32:31.857Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -7205,6 +7205,34 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "openssl-openssl",
+        "locales": [
+          {
+            "description": "General purpose TLS and crypto library\nhttps://github.com/openssl/openssl",
+            "lang": "en",
+            "name": "openssl/openssl"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "efforg-rayhunter",
+        "locales": [
+          {
+            "description": "Rust tool to detect cell site simulators on an orbic mobile hotspot \nhttps://github.com/EFForg/rayhunter",
+            "lang": "en",
+            "name": "EFForg/rayhunter"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -7720,7 +7748,9 @@
       "jmelosegui-git-sweep",
       "mkizka-linkat",
       "tukasazerozerozeroone-townofhost",
-      "spuithori-tokimekibluesky"
+      "spuithori-tokimekibluesky",
+      "openssl-openssl",
+      "efforg-rayhunter"
     ]
   }
 }
