@@ -1,0 +1,46 @@
+{
+  "uri": "at://did:plc:mpdysjsn24xbilrryab43sc5/app.bsky.labeler.service/self",
+  "cid": "bafyreicrkn65i3kdmwaaxx25hm5yzimeuk7tkp2i3usvhg437s3xwx3f3a",
+  "creator": {
+    "did": "did:plc:mpdysjsn24xbilrryab43sc5",
+    "handle": "likelybot.hailey.at",
+    "displayName": "Likely Bot",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mpdysjsn24xbilrryab43sc5/bafkreibk3tkt5az5kg55w3znnmerdin4sefxoutikre7qhl7xglrxegdny",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-28T20:52:57.148Z",
+    "description": "Labels accounts that look like bots but don't say so. The labels are automated guesses and can be wrong. Run by @hailey.at.",
+    "indexedAt": "2026-12-28T20:52:57.148Z"
+  },
+  "indexedAt": "2026-12-28T21:12:35.358Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "likely-bot",
+        "locales": [
+          {
+            "description": "This account looks like it's run by software or posts AI-written text. This is an automated guess and can be wrong. Is it wrong? Mention @likelybot.hailey.at.",
+            "lang": "en",
+            "name": "Likely bot"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "likely-bot"
+    ]
+  },
+  "reasonTypes": [],
+  "subjectTypes": [],
+  "subjectCollections": []
+}

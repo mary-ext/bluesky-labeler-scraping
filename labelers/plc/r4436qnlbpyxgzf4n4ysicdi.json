@@ -1,0 +1,139 @@
+{
+  "uri": "at://did:plc:r4436qnlbpyxgzf4n4ysicdi/app.bsky.labeler.service/self",
+  "cid": "bafyreiceilnthbl7nq2gomy5yv5mzs2zvftfldg3l764r64h4utpn2nr4m",
+  "creator": {
+    "did": "did:plc:r4436qnlbpyxgzf4n4ysicdi",
+    "handle": "labels.infiniteuniverse.club",
+    "displayName": "Infinite Universe Labels",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:r4436qnlbpyxgzf4n4ysicdi/bafkreigrsokf6bv5z67i5yfu6sls5uqshimisberswjqolabzappomd5yi",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-28T17:46:59.846Z",
+    "indexedAt": "2026-12-28T18:35:37.345Z"
+  },
+  "indexedAt": "2026-12-28T18:43:13.852Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-member",
+        "locales": [
+          {
+            "description": "This account belongs to a screened member of Infinite Universe.",
+            "lang": "en",
+            "name": "IU Member"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-staff",
+        "locales": [
+          {
+            "description": "This account belongs to a current Infinite Universe staff member.",
+            "lang": "en",
+            "name": "IU Staff"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-artist",
+        "locales": [
+          {
+            "description": "An Infinite Universe member who makes visual art.",
+            "lang": "en",
+            "name": "IU Artist"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-voice-actor",
+        "locales": [
+          {
+            "description": "An Infinite Universe member who does voice work.",
+            "lang": "en",
+            "name": "IU Voice Actor"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-writer",
+        "locales": [
+          {
+            "description": "An Infinite Universe member who writes.",
+            "lang": "en",
+            "name": "IU Writer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-animator",
+        "locales": [
+          {
+            "description": "An Infinite Universe member who makes animation.",
+            "lang": "en",
+            "name": "IU Animator"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "iu-musician",
+        "locales": [
+          {
+            "description": "An Infinite Universe member who makes music.",
+            "lang": "en",
+            "name": "IU Musician"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "iu-member",
+      "iu-staff",
+      "iu-artist",
+      "iu-voice-actor",
+      "iu-writer",
+      "iu-animator",
+      "iu-musician"
+    ]
+  },
+  "reasonTypes": [
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonOther"
+  ],
+  "subjectTypes": [
+    "account"
+  ]
+}
