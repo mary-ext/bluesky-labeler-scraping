@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:hqyudxj3prlec2prd6vtpwjv/app.bsky.labeler.service/self",
-  "cid": "bafyreidczpd4bfqecgkehto44dsdci4yfpnj3bc6xcqowhatvysl2ge3uy",
+  "cid": "bafyreiblygmtiv3zf4tnjjw52wcxyjlncrav3sdpxnnjd6nbghtckh4nn4",
   "creator": {
     "did": "did:plc:hqyudxj3prlec2prd6vtpwjv",
     "handle": "labeler.xlz.ca",
@@ -25,7 +25,7 @@
     "description": "a labeler. run by @nsnw.ca.",
     "indexedAt": "2026-10-26T10:04:20.736Z"
   },
-  "indexedAt": "2026-12-20T20:05:23.244Z",
+  "indexedAt": "2026-12-30T04:20:55.245Z",
   "labels": [],
   "policies": {
     "$type": "app.bsky.labeler.defs#labelerPolicies",
@@ -333,6 +333,70 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "deleted-accounts",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Deleted accounts",
+            "lang": "en",
+            "name": "Deleted Accounts"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "suspended-accounts",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Suspended accounts",
+            "lang": "en",
+            "name": "Suspended Accounts"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "will-stancil-obsessives",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Users who are obsessed with Will Stancil",
+            "lang": "en",
+            "name": "Will Stancil Obsessives"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "annoying",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Generally annoying users",
+            "lang": "en",
+            "name": "Annoying"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -354,7 +418,11 @@
       "ai-bores",
       "vigilantism",
       "disingenuous",
-      "3rd-party-labelers"
+      "3rd-party-labelers",
+      "deleted-accounts",
+      "suspended-accounts",
+      "will-stancil-obsessives",
+      "annoying"
     ]
   },
   "reasonTypes": [
