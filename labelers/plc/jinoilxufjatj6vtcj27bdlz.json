@@ -1,0 +1,99 @@
+{
+  "uri": "at://did:plc:jinoilxufjatj6vtcj27bdlz/app.bsky.labeler.service/self",
+  "cid": "bafyreiakosqlqgstzvost6ucjy4aqh5wn4v36ukau6b2df7fv6x4w7otbi",
+  "creator": {
+    "did": "did:plc:jinoilxufjatj6vtcj27bdlz",
+    "handle": "phd-labeler.bsky.social",
+    "displayName": "",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jinoilxufjatj6vtcj27bdlz/bafkreigxgsimumnrhest6yb5wic525jci6jtpinsa32ymvyfsuhgead4fe",
+    "associated": {
+      "labeler": true,
+      "chat": {
+        "allowIncoming": "none",
+        "allowGroupInvites": "none"
+      },
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [
+      {
+        "src": "did:plc:jinoilxufjatj6vtcj27bdlz",
+        "uri": "at://did:plc:jinoilxufjatj6vtcj27bdlz/app.bsky.actor.profile/self",
+        "cid": "bafyreifm7m2jox56r437e576vgpebt23lemrwbg5jva77fz4qi3rs2c4ri",
+        "val": "bot",
+        "cts": "2026-12-30T10:52:19.529Z"
+      }
+    ],
+    "createdAt": "2026-12-30T10:52:20.343Z",
+    "indexedAt": "2026-12-30T10:52:46.545Z"
+  },
+  "indexedAt": "2026-12-30T15:24:46.243Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "phd-in-bio",
+        "locales": [
+          {
+            "description": "Mentions a PhD or DPhil (including PhD student/candidate) in their profile bio.",
+            "lang": "en",
+            "name": "📜 PhD in bio"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "phd-in-name",
+        "locales": [
+          {
+            "description": "Includes PhD or DPhil in their display name or handle.",
+            "lang": "en",
+            "name": "🎓 PhD in name/handle"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dr-in-name",
+        "locales": [
+          {
+            "description": "Uses the Dr. title in their display name or handle.",
+            "lang": "en",
+            "name": "🏷️ Dr. in name/handle"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dr-in-bio",
+        "locales": [
+          {
+            "description": "Uses the Dr. title in their profile bio.",
+            "lang": "en",
+            "name": "📝 Dr. in bio"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "phd-in-bio",
+      "phd-in-name",
+      "dr-in-name",
+      "dr-in-bio"
+    ]
+  }
+}

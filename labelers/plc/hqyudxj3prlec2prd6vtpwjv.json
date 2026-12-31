@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:hqyudxj3prlec2prd6vtpwjv/app.bsky.labeler.service/self",
-  "cid": "bafyreiblygmtiv3zf4tnjjw52wcxyjlncrav3sdpxnnjd6nbghtckh4nn4",
+  "cid": "bafyreieqfbkvsnqfvekkik2okwfmtyljaay23pe52st4f7s55tkwr34n5a",
   "creator": {
     "did": "did:plc:hqyudxj3prlec2prd6vtpwjv",
     "handle": "labeler.xlz.ca",
@@ -25,7 +25,7 @@
     "description": "a labeler. run by @nsnw.ca.",
     "indexedAt": "2026-10-26T10:04:20.736Z"
   },
-  "indexedAt": "2026-12-30T04:20:55.245Z",
+  "indexedAt": "2026-12-31T00:56:00.544Z",
   "labels": [],
   "policies": {
     "$type": "app.bsky.labeler.defs#labelerPolicies",
@@ -397,6 +397,22 @@
           }
         ],
         "severity": "inform"
+      },
+      {
+        "$type": "com.atproto.label.defs#labelValueDefinition",
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "tankies",
+        "locales": [
+          {
+            "$type": "com.atproto.label.defs#labelValueDefinitionStrings",
+            "description": "Tankies",
+            "lang": "en",
+            "name": "Tankies"
+          }
+        ],
+        "severity": "inform"
       }
     ],
     "labelValues": [
@@ -422,7 +438,8 @@
       "deleted-accounts",
       "suspended-accounts",
       "will-stancil-obsessives",
-      "annoying"
+      "annoying",
+      "tankies"
     ]
   },
   "reasonTypes": [
