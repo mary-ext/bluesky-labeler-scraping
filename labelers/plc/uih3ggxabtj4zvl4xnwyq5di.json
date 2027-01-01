@@ -1,0 +1,39 @@
+{
+  "uri": "at://did:plc:uih3ggxabtj4zvl4xnwyq5di/app.bsky.labeler.service/self",
+  "cid": "bafyreihpp3ow66jewnl5j7nvrffggka5osixalpawewn7rhcecou43wq5a",
+  "creator": {
+    "did": "did:plc:uih3ggxabtj4zvl4xnwyq5di",
+    "handle": "labeler.pds.cloudskyai.com",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": []
+  },
+  "indexedAt": "2026-11-11T17:27:04.877Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [],
+    "labelValues": [
+      "!hide",
+      "!warn"
+    ]
+  },
+  "reasonTypes": [
+    "com.atproto.moderation.defs#reasonSpam",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonSexual",
+    "com.atproto.moderation.defs#reasonRude",
+    "com.atproto.moderation.defs#reasonOther"
+  ],
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post",
+    "app.bsky.actor.profile"
+  ]
+}

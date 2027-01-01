@@ -1,0 +1,409 @@
+{
+  "uri": "at://did:plc:6qvsjdd53i3aelmdmthzuusx/app.bsky.labeler.service/self",
+  "cid": "bafyreig7fad2gzjdo5wcu5xr4tbnazibxwc72t3zbsyrpzuzo7babqu5dm",
+  "creator": {
+    "did": "did:plc:6qvsjdd53i3aelmdmthzuusx",
+    "handle": "moderation.partall.no",
+    "displayName": "Partall - Moderator",
+    "pronouns": "they/them",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6qvsjdd53i3aelmdmthzuusx/bafkreigcpwvmakudvdngz572xtuazttihe2ezq5pwxcc5ba6kzggu2ktdm",
+    "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:6qvsjdd53i3aelmdmthzuusx/bafkreif2i4sovmcs5a2zlemyxwb6kbaic2gnkp5n5es6p4bbhfgfmxsc4q",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-12-31T01:19:10.544Z",
+    "indexedAt": "2026-12-31T01:23:48.845Z"
+  },
+  "indexedAt": "2026-12-31T01:11:24.048Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "satire",
+        "locales": [
+          {
+            "description": "Satire or parody. Not meant literally.",
+            "lang": "en",
+            "name": "Satire"
+          },
+          {
+            "description": "Satire eller parodi. Ikke ment bokstavelig.",
+            "lang": "nb",
+            "name": "Satire"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "ai-generated",
+        "locales": [
+          {
+            "description": "The image or video is made with AI.",
+            "lang": "en",
+            "name": "AI-generated"
+          },
+          {
+            "description": "Bildet eller videoen er laget med KI.",
+            "lang": "nb",
+            "name": "KI-generert"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "undisclosed-bot",
+        "locales": [
+          {
+            "description": "An automated account that doesn't say it is a bot.",
+            "lang": "en",
+            "name": "Unmarked bot"
+          },
+          {
+            "description": "En automatisk konto som ikke sier at den er en robot.",
+            "lang": "nb",
+            "name": "Umerket robot"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "undisclosed-ad",
+        "locales": [
+          {
+            "description": "Paid promotion that isn't marked as an ad.",
+            "lang": "en",
+            "name": "Hidden ad"
+          },
+          {
+            "description": "Betalt reklame som ikke er merket som reklame.",
+            "lang": "nb",
+            "name": "Skjult reklame"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "distressing",
+        "locales": [
+          {
+            "description": "Death, accidents, violence or grief that may upset people.",
+            "lang": "en",
+            "name": "Distressing"
+          },
+          {
+            "description": "Død, ulykker, vold eller sorg som kan gjøre folk opprørt.",
+            "lang": "nb",
+            "name": "Opprivende"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "self-harm",
+        "locales": [
+          {
+            "description": "Talks about self-harm or suicide. In Norway, help is available on 116 123.",
+            "lang": "en",
+            "name": "Self-harm"
+          },
+          {
+            "description": "Handler om selvskading eller selvmord. Hjelp får du på 116 123.",
+            "lang": "nb",
+            "name": "Selvskading"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "hateful",
+        "locales": [
+          {
+            "description": "Hostile or degrading language about a group of people. Allowed, but you may not want to see it.",
+            "lang": "en",
+            "name": "Hateful language"
+          },
+          {
+            "description": "Fiendtlig eller nedverdigende språk om en gruppe mennesker. Lov, men du vil kanskje ikke se det.",
+            "lang": "nb",
+            "name": "Hatefullt språk"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "hostile",
+        "locales": [
+          {
+            "description": "An abusive or hostile tone towards a person.",
+            "lang": "en",
+            "name": "Hostile"
+          },
+          {
+            "description": "En hetsende eller fiendtlig tone mot en person.",
+            "lang": "nb",
+            "name": "Fiendtlig"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "media",
+        "defaultSetting": "warn",
+        "identifier": "manipulated-media",
+        "locales": [
+          {
+            "description": "The image or video is edited, or taken from a different time or place.",
+            "lang": "en",
+            "name": "Altered media"
+          },
+          {
+            "description": "Bildet eller videoen er redigert, eller hentet fra et annet tidspunkt eller sted.",
+            "lang": "nb",
+            "name": "Endret medieinnhold"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "spam",
+        "locales": [
+          {
+            "description": "Spam, or an account that mostly posts spam.",
+            "lang": "en",
+            "name": "Spam"
+          },
+          {
+            "description": "Spam, eller en konto som stort sett poster spam.",
+            "lang": "nb",
+            "name": "Spam"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "scam",
+        "locales": [
+          {
+            "description": "A scam, phishing or malware. Don't click links or send money.",
+            "lang": "en",
+            "name": "Scam"
+          },
+          {
+            "description": "Svindel, phishing eller skadevare. Ikke trykk på lenker eller send penger.",
+            "lang": "nb",
+            "name": "Svindel"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "impersonation",
+        "locales": [
+          {
+            "description": "Pretends to be someone else in a way that can fool people.",
+            "lang": "en",
+            "name": "Impersonation"
+          },
+          {
+            "description": "Later som den er noen andre, på en måte som kan lure folk.",
+            "lang": "nb",
+            "name": "Falsk identitet"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "harassment",
+        "locales": [
+          {
+            "description": "Targeted harassment of a person. Breaks Partall's rules.",
+            "lang": "en",
+            "name": "Harassment"
+          },
+          {
+            "description": "Målrettet trakassering av en person. Bryter Partalls regler.",
+            "lang": "nb",
+            "name": "Trakassering"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "hateful-attack",
+        "locales": [
+          {
+            "description": "Attacks people for who they are. Breaks Partall's rules.",
+            "lang": "en",
+            "name": "Hateful attack"
+          },
+          {
+            "description": "Angriper mennesker for hvem de er. Bryter Partalls regler.",
+            "lang": "nb",
+            "name": "Hatefullt angrep"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "threat",
+        "locales": [
+          {
+            "description": "A threat of violence or a call to attack someone. Breaks Partall's rules.",
+            "lang": "en",
+            "name": "Threat"
+          },
+          {
+            "description": "En trussel om vold eller en oppfordring til å angripe noen. Bryter Partalls regler.",
+            "lang": "nb",
+            "name": "Trussel"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "privacy-violation",
+        "locales": [
+          {
+            "description": "Shares someone's private details. Breaks Partall's rules.",
+            "lang": "en",
+            "name": "Private information"
+          },
+          {
+            "description": "Deler noens private opplysninger. Bryter Partalls regler.",
+            "lang": "nb",
+            "name": "Private opplysninger"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "satire",
+      "ai-generated",
+      "undisclosed-bot",
+      "undisclosed-ad",
+      "distressing",
+      "self-harm",
+      "hateful",
+      "hostile",
+      "manipulated-media",
+      "spam",
+      "scam",
+      "impersonation",
+      "harassment",
+      "hateful-attack",
+      "threat",
+      "privacy-violation"
+    ]
+  },
+  "reasonTypes": [
+    "tools.ozone.report.defs#reasonAppeal",
+    "tools.ozone.report.defs#reasonChildSafetyCSAM",
+    "tools.ozone.report.defs#reasonChildSafetyGroom",
+    "tools.ozone.report.defs#reasonChildSafetyHarassment",
+    "tools.ozone.report.defs#reasonChildSafetyOther",
+    "tools.ozone.report.defs#reasonChildSafetyPrivacy",
+    "tools.ozone.report.defs#reasonViolenceThreats",
+    "tools.ozone.report.defs#reasonViolenceExtremistContent",
+    "tools.ozone.report.defs#reasonViolenceTrafficking",
+    "tools.ozone.report.defs#reasonViolenceGlorification",
+    "tools.ozone.report.defs#reasonViolenceGraphicContent",
+    "tools.ozone.report.defs#reasonViolenceAnimal",
+    "tools.ozone.report.defs#reasonViolenceOther",
+    "tools.ozone.report.defs#reasonSelfHarmContent",
+    "tools.ozone.report.defs#reasonSelfHarmED",
+    "tools.ozone.report.defs#reasonSelfHarmStunts",
+    "tools.ozone.report.defs#reasonSelfHarmSubstances",
+    "tools.ozone.report.defs#reasonSelfHarmOther",
+    "tools.ozone.report.defs#reasonHarassmentDoxxing",
+    "tools.ozone.report.defs#reasonHarassmentHateSpeech",
+    "tools.ozone.report.defs#reasonHarassmentTargeted",
+    "tools.ozone.report.defs#reasonHarassmentTroll",
+    "tools.ozone.report.defs#reasonHarassmentOther",
+    "tools.ozone.report.defs#reasonSexualAbuseContent",
+    "tools.ozone.report.defs#reasonSexualAnimal",
+    "tools.ozone.report.defs#reasonSexualDeepfake",
+    "tools.ozone.report.defs#reasonSexualNCII",
+    "tools.ozone.report.defs#reasonSexualUnlabeled",
+    "tools.ozone.report.defs#reasonSexualOther",
+    "tools.ozone.report.defs#reasonMisleadingBot",
+    "tools.ozone.report.defs#reasonMisleadingImpersonation",
+    "tools.ozone.report.defs#reasonMisleadingScam",
+    "tools.ozone.report.defs#reasonMisleadingSpam",
+    "tools.ozone.report.defs#reasonMisleadingElections",
+    "tools.ozone.report.defs#reasonMisleadingOther",
+    "tools.ozone.report.defs#reasonRuleBanEvasion",
+    "tools.ozone.report.defs#reasonRuleProhibitedSales",
+    "tools.ozone.report.defs#reasonRuleSiteSecurity",
+    "tools.ozone.report.defs#reasonRuleOther",
+    "tools.ozone.report.defs#reasonOther",
+    "com.atproto.moderation.defs#reasonAppeal",
+    "com.atproto.moderation.defs#reasonSpam",
+    "com.atproto.moderation.defs#reasonViolation",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonSexual",
+    "com.atproto.moderation.defs#reasonRude",
+    "com.atproto.moderation.defs#reasonOther"
+  ],
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post",
+    "app.bsky.actor.profile",
+    "app.bsky.graph.list",
+    "app.bsky.graph.starterpack",
+    "app.bsky.feed.generator"
+  ]
+}

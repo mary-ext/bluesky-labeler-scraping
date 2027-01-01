@@ -1,0 +1,188 @@
+{
+  "uri": "at://did:plc:ecdevsyh4ejkdgtymtj6qbcg/app.bsky.labeler.service/self",
+  "cid": "bafyreiblmluzjqdomwwd37oicmsovs2mi6bxkel3kcchd4wmphzqrqvijy",
+  "creator": {
+    "did": "did:plc:ecdevsyh4ejkdgtymtj6qbcg",
+    "handle": "moderation.psky.social",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": []
+  },
+  "indexedAt": "2026-04-19T13:14:59.050Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "warn",
+        "identifier": "sexual",
+        "locales": [
+          {
+            "description": "Contains nudity or sexual content.",
+            "lang": "en",
+            "name": "Nudity / Sexual"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "misleading",
+        "locales": [
+          {
+            "description": "This content appears to be AI-generated or otherwise misleading.",
+            "lang": "en",
+            "name": "AI Generated or Fake"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "dmca-violation",
+        "locales": [
+          {
+            "description": "This content may violate copyright.",
+            "lang": "en",
+            "name": "Copyright Violation"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "intolerance",
+        "locales": [
+          {
+            "description": "Contains harassment, hate speech, or intolerant content.",
+            "lang": "en",
+            "name": "Harassment or Hate"
+          }
+        ],
+        "severity": "alert"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "verified-photographer",
+        "locales": [
+          {
+            "description": "A verified professional or notable photographer on PhotoSky.",
+            "lang": "en",
+            "name": "Verified Photographer"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "pro-member",
+        "locales": [
+          {
+            "description": "A PhotoSky PRO subscriber.",
+            "lang": "en",
+            "name": "PRO Member"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "verified-service",
+        "locales": [
+          {
+            "description": "A verified photography service provider on PhotoSky.",
+            "lang": "en",
+            "name": "Verified Service"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "verified-org",
+        "locales": [
+          {
+            "description": "A verified photography organization or club on PhotoSky.",
+            "lang": "en",
+            "name": "Verified Organization"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "verified-publication",
+        "locales": [
+          {
+            "description": "A verified photography publication or media outlet on PhotoSky.",
+            "lang": "en",
+            "name": "Verified Publication"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "verified-brand",
+        "locales": [
+          {
+            "description": "A verified camera brand or photography company on PhotoSky.",
+            "lang": "en",
+            "name": "Verified Brand"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "inform",
+        "identifier": "photosky-team",
+        "locales": [
+          {
+            "description": "An official PhotoSky team member or moderator.",
+            "lang": "en",
+            "name": "PhotoSky Team"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "sexual",
+      "misleading",
+      "dmca-violation",
+      "intolerance",
+      "verified-photographer",
+      "pro-member",
+      "verified-service",
+      "verified-org",
+      "verified-publication",
+      "verified-brand",
+      "photosky-team"
+    ]
+  }
+}

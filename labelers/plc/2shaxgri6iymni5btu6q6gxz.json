@@ -1,0 +1,45 @@
+{
+  "uri": "at://did:plc:2shaxgri6iymni5btu6q6gxz/app.bsky.labeler.service/self",
+  "cid": "bafyreigmg2dpxyrm7sh77fpo3bdrqkhfmo4hqfwjtroicrqfiryvejvoby",
+  "creator": {
+    "did": "did:plc:2shaxgri6iymni5btu6q6gxz",
+    "handle": "handle.invalid",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": []
+  },
+  "indexedAt": "2026-08-23T14:16:17.581Z",
+  "labels": [],
+  "policies": {
+    "labelValues": [
+      "!hide",
+      "!no-unauthenticated",
+      "!warn",
+      "gore",
+      "graphic-media",
+      "nudity",
+      "porn",
+      "sexual"
+    ]
+  },
+  "reasonTypes": [
+    "com.atproto.moderation.defs#reasonSpam",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "com.atproto.moderation.defs#reasonSexual",
+    "com.atproto.moderation.defs#reasonRude",
+    "com.atproto.moderation.defs#reasonAppeal",
+    "com.atproto.moderation.defs#reasonOther"
+  ],
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post",
+    "app.bsky.actor.profile"
+  ]
+}

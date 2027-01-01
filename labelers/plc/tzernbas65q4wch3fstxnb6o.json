@@ -1,0 +1,53 @@
+{
+  "uri": "at://did:plc:tzernbas65q4wch3fstxnb6o/app.bsky.labeler.service/self",
+  "cid": "bafyreieqkekap3ydkacstnfc2cyygjc7yqwqam2e7fe6wdcjjhwkjswnuq",
+  "creator": {
+    "did": "did:plc:tzernbas65q4wch3fstxnb6o",
+    "handle": "acc-athumi.eu",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": []
+  },
+  "indexedAt": "2026-09-29T12:25:27.863Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "verified-human",
+        "locales": [
+          {
+            "description": "The account holder completed identity verification.",
+            "lang": "en",
+            "name": "Verified human"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "verified-name",
+        "locales": [
+          {
+            "description": "The account holder completed identity verification and the Atmosphere account display name has been verified.",
+            "lang": "en",
+            "name": "Verified human"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "verified-human",
+      "verified-name"
+    ]
+  }
+}

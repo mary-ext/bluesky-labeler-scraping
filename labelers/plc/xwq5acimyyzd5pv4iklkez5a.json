@@ -1,0 +1,41 @@
+{
+  "uri": "at://did:plc:xwq5acimyyzd5pv4iklkez5a/app.bsky.labeler.service/self",
+  "cid": "bafyreifngk2nhu6ashqyqsr72qaooe7qdm36kb3jur3khwi5zlpqlqj2pa",
+  "creator": {
+    "did": "did:plc:xwq5acimyyzd5pv4iklkez5a",
+    "handle": "uspol.puppykitty.racing",
+    "displayName": "US Politics Labeler",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2026-11-04T20:33:24.488Z",
+    "description": "Labels Bluesky posts that contain or reference US politics: political figures, parties, elections, legislation, government policy, institutions, and political events.",
+    "indexedAt": "2026-11-04T20:33:24.488Z"
+  },
+  "indexedAt": "2026-11-04T20:31:13.073Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "us-politics",
+        "locales": [
+          {
+            "description": "The post contains or references United States politics: American political figures, parties, elections or voting, legislation or government policy, political institutions, or political events.",
+            "lang": "en",
+            "name": "US politics"
+          }
+        ],
+        "severity": "inform"
+      }
+    ],
+    "labelValues": [
+      "us-politics"
+    ]
+  }
+}

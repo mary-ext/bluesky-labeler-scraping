@@ -1,6 +1,6 @@
 # Bluesky labelers
 
-Last updated 2027-01-01T05:30:47.771Z[^1]
+Last updated 2027-01-01T07:22:56.128Z[^1]
 
 <!-- table-start -->
 | Labeler | Likes |
@@ -10,7 +10,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:e4elbtctnfqocyfcml6h2lf7><b>Skywatch Blue</b></a><br>Independent Labeling Service &#124; Not able to perform takedowns. | 8261 |
 | <a href=https://bsky.app/profile/did:plc:yojwcfgpkxq35sv5wioglqad><b>Perisai 🛡️</b></a><br>Perisai adalah sistem pelabelan akun untuk melindungi kamu melihat akun dan konten yang kamu inginkan atau tidak inginkan pada lini masa. | 7136 |
 | <a href=https://bsky.app/profile/did:plc:d2mkddsbmnrgr3domzg5qexf><b>Blacksky Moderation</b></a><br>Building the intercommunal net | 6587 |
-| <a href=https://bsky.app/profile/did:plc:2qawvcwumvgxmed6iy6pmt6l><b>SonaSky</b></a><br>Show off your fursona (label)! | 5907 |
+| <a href=https://bsky.app/profile/did:plc:2qawvcwumvgxmed6iy6pmt6l><b>SonaSky</b></a><br>Show off your fursona (label)! | 5906 |
 | <a href=https://bsky.app/profile/did:plc:4ugewi6aca52a62u62jccbl7><b>Asuka's Anti-Transphobia Field</b></a><br>You're transphobic? How disgusting. | 3739 |
 | <a href=https://bsky.app/profile/did:plc:l3nbhdfelt5d26btksecetxu><b>Pronoun Picker</b></a><br>Source Code: https://github.com/TheRipperoni/PronounPicker | 3064 |
 | <a href=https://bsky.app/profile/did:plc:gqaoe3na6isc3zyvp7iuqpu7><b>Art Theft Labeler・アート泥棒ラベラー</b></a><br>Fighting art plagiarism 🖌️✊ Report posts in bluesky and provide proof for them to be considered. | 3015 |
@@ -36,7 +36,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:zal76px7lfptnpgn4j3v6i7d><b>Developer Labels </b></a><br>Identify yourself in the timeline with your favorite programming languages and study field around IT! | 839 |
 | <a href=https://bsky.app/profile/did:plc:3gtp7uvt63bwostaypbcb7ur><b>Etiquetas do Orkut</b></a><br>As legendas do Orkut agora em forma de etiquetas aqui no Bluesky! | 802 |
 | <a href=https://bsky.app/profile/did:plc:i54lpx4fcztc55vsaiheypxo><b>SonaSky (Pokémon)</b></a><br>Main: @sonasky.app &#60;-- subscribe to this too! | 787 |
-| <a href=https://bsky.app/profile/did:plc:nwxpzxyajtoqytsorxuwgolt><b>the Middle-earth Labeler</b></a><br>a fantasy atproto labeler game by @clarabelle.xyz | 781 |
+| <a href=https://bsky.app/profile/did:plc:nwxpzxyajtoqytsorxuwgolt><b>the Middle-earth Labeler</b></a><br>a fantasy atproto labeler game by @clarabelle.xyz | 782 |
 | <a href=https://bsky.app/profile/did:plc:vud7oo5sc7k256jjplfxlnhm><b>Pronouns Labeler</b></a><br>The pronouns labeler I was using disappeared so I built this one. | 764 |
 | <a href=https://bsky.app/profile/did:plc:m6adptn62dcahfaq34tce3j5><b>Joined Labeler</b></a><br>Labels profiles based on when they were created. | 748 |
 | <a href=https://bsky.app/profile/did:plc:4grtcppa6rdgx3hgomz6kfdj><b>Premium Verification by Tom™</b></a><br>Get your official, PREMIUM GOLD Verification by Tom™ badge! | 657 |
@@ -313,6 +313,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:setic5jsb2w2yjiopvyortdr><b>Niko NSFW Labeller</b></a><br>A safety labeler that flags accounts involved with explicit Niko (OneShot) content. Not for harassment. | 6 |
 | <a href=https://bsky.app/profile/did:plc:cpoge2l5oswievaqgg5muh34><b>P2025 Progress</b></a><br>For now, here to run a moderation list to easily block right wingers and trolls.  In the future to document Project 2025 and how it was the plan all along. | 6 |
 | <a href=https://bsky.app/profile/did:plc:sredqd6wh7spqe25dkm5cxrv><b>Protocosm ☄️</b></a><br>Based on the 64 Cosmograms | 6 |
+| <a href=https://bsky.app/profile/did:plc:az5j4vuian7gx22o4zd4cvph><b>Repo Inspector</b></a><br>are you a certified atproto pro? ping me and find out | 6 |
 | <a href=https://bsky.app/profile/did:plc:m6h36r2hzbnozuhxj4obhkyb><b>Skeeditor</b></a><br>Cross-browser Bluesky post editor extension, by @self.agency. Not affiliated with Bluesky. https://docs.skeeditor.link | 6 |
 | <a href=https://bsky.app/profile/did:plc:qwk4yoryy4x5bcnwkdydjyir><b>Vocal Synth Labeler</b></a><br>Subscribe to the labeler, then like the post for your preferred vocal synth character to receive your label. | 6 |
 | <a href=https://bsky.app/profile/did:plc:kaxwwanamixuvfylzuwnejqh><b>XmasBlock</b></a><br>Ho ho ho motherfuckers | 6 |
@@ -351,6 +352,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:okggkjy46yor2utxfys5vbny><b>Left-Wing Infighting Labeler</b></a><br>Providing gentle reminders that the real opponent is not someone who shares 90% of your goals and beliefs. | 4 |
 | <a href=https://bsky.app/profile/did:plc:4zw4oscaj6edhpud42ehhsnh><b>Masr Moderation / إشراف مجتمع مصر سوشال</b></a><br>خدمة إشرافية تساعدك تحسن جودة المحتوى اللي بيوصلك. | 4 |
 | <a href=https://bsky.app/profile/did:plc:5qgvgk3swxadfjxzlk2vp55m><b>News Classifier</b></a><br>Labels content from the 📰 News feed using a BERT text classification machine learning model. This will always be a work-in-progress. | 4 |
+| <a href=https://bsky.app/profile/did:plc:hzjwybpjds675eb5f2pcygwy><b>newslabeler.eurosky.social</b></a><br><i>No description</i> | 4 |
 | <a href=https://bsky.app/profile/did:plc:7hpffigzovmuhbafrsiy7ne3><b>NHL Labeler</b></a><br>(Mostly operational, tagging still inop) | 4 |
 | <a href=https://bsky.app/profile/did:plc:xtkj7rvg2gn46vo3fotbhzt6><b>nzfeed.bsky.social</b></a><br><i>No description</i> | 4 |
 | <a href=https://bsky.app/profile/did:plc:akphv7iouz46dipytv7hez4h><b>Panoptiblog Labeler</b></a><br>An index of English-language standard.site blogs that surfaces the ones doing many things well at once: writing with craft, publishing steadily, keeping readers, and being cited by peers. | 4 |
@@ -412,6 +414,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:ovk6zgiuhwen2qu4k2bhisrx><b>alexgamingdev &#124; News</b></a><br>Global Authority - Decentralized Signal Network by Alexander Dennhoven. Verified tech news and architectural insights. | 2 |
 | <a href=https://bsky.app/profile/did:plc:jydpygzvttjtepzhy4zlhz52><b>Art Council Bot</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:izy42pupmvfbil4hjo3pe45j><b>awegwefw</b></a><br><i>No description</i> | 2 |
+| <a href=https://bsky.app/profile/did:plc:gxqg72cmgma52kzbjndbnsjy><b>badges.ocrp.cc</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:xxuec5mzrpes75qdgr5bjn5j><b>bangers-labeler.bsky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:ttgjhhe2za2fnusmymensjsx><b>Bluesky Harbor</b></a><br>Content Labeler | 2 |
 | <a href=https://bsky.app/profile/did:plc:cquoj7aozvmkud2gifeinkda><b>Bluesky Moderation Service (Turkey)</b></a><br>Resmi Bluesky Moderasyon Hizmeti. | 2 |
@@ -434,6 +437,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:tvhnihwya22c7xgftsqniq3t><b>FLT Verified</b></a><br>Teal tick badges for verified human accounts. | 2 |
 | <a href=https://bsky.app/profile/did:plc:d26oolevqznqar5vjjkkkcwa><b>Foxhole Moderation</b></a><br>Moderation for foxhole.lgbt | 2 |
 | <a href=https://bsky.app/profile/did:plc:i37x5inp5vl7fdbsjd746ask><b>gay.rat.mom</b></a><br><i>No description</i> | 2 |
+| <a href=https://bsky.app/profile/did:plc:vtp7xipewp3xitajqztum7aa><b>GhostLabels</b></a><br>Opt-in badges for Bluesky, by GhostNode Labs. You choose your own and can remove them at any time. | 2 |
 | <a href=https://bsky.app/profile/did:plc:vxd7emodzngyyq5ep3yz56if><b>guildabrazuca.bsky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:3pzxzsp33irys3on6m3zjkaa><b>handle.invalid</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:bmczzz7fglbadyp6p6tmjy5u><b>handle.invalid</b></a><br><i>No description</i> | 2 |
@@ -454,6 +458,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:roiub6lpsvidb6eb62t6unao><b>Moddy Trustline</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:fzoxvf3f4lma7fwaswjy7fal><b>Moderace - atproto.cz</b></a><br>Komunitní moderační služba pro české Bluesky. | 2 |
 | <a href=https://bsky.app/profile/did:plc:zjbgfsg2qycjnxr6czjkypf4><b>moderation.kieran.co.uk</b></a><br><i>No description</i> | 2 |
+| <a href=https://bsky.app/profile/did:plc:ecdevsyh4ejkdgtymtj6qbcg><b>moderation.psky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:mlqjzjmjlkcuplx3xzozdjln><b>mudry.bsky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:x2ocsrvi5dimvty46v7hxzvn><b>newsnutritionist.bsky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:kregi2ci5m3ii4swi44ptdu2><b>newsnutritionlabel.bsky.social</b></a><br><i>No description</i> | 2 |
@@ -478,6 +483,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:nawvovjk7rwqqyivp5wwqclz><b>sizelabels.bsky.social</b></a><br><i>No description</i> | 2 |
 | <a href=https://bsky.app/profile/did:plc:hgv52gbcj6n67ylxoiz5icxs><b>Skychart</b></a><br>Atlas of blue sky | 2 |
 | <a href=https://bsky.app/profile/did:plc:aelpm6v2r4uowuvgpryattf7><b>St. Louis CITY SC Labeler</b></a><br><i>No description</i> | 2 |
+| <a href=https://bsky.app/profile/did:plc:ihg4rp3nubd5jffbybanhah4><b>Sunglasses Labeler</b></a><br>might be a secret club for people who wear sunglasses, or maybe not. | 2 |
 | <a href=https://bsky.app/profile/did:plc:gq3qf7nawgpkt6co7z62fnqm><b>test bot please ignore</b></a><br>testbed account for fiddling with bsky | 2 |
 | <a href=https://bsky.app/profile/did:plc:fjc6iykjrk3tia3eqv3rsmoh><b>TESTE</b></a><br>Delete labels: https://bsky.app/profile/cblol.andrefelippe.com/post/3l3aftrfybz2o | 2 |
 | <a href=https://bsky.app/profile/did:plc:yfektmf35brhaalywwlh6pmz><b>TrendGraph</b></a><br>Tracking trending topics on Bluesky | 2 |
@@ -501,6 +507,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:xrak56yfhyozgwp5yxyf3j7g><b>Anti "Anti-MultiPail" Labeler</b></a><br>Trying to make Bluesky usable for painting, pouring &#38; cleanup. | 1 |
 | <a href=https://bsky.app/profile/did:plc:nqg6yc3m6fogiienfseexzo3><b>Arabica Labeler</b></a><br>WIP Labeler for @arabica.social | 1 |
 | <a href=https://bsky.app/profile/did:plc:eov27x5dhgug5lxbpexcgtby><b>AramZS Tech Experimentation Account</b></a><br>Testing some stuff | 1 |
+| <a href=https://bsky.app/profile/did:plc:jvnxbw2vfhusxapsc4m7oejt><b>associatesofpius.bsky.social</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:2cs7nlndz3ampan46i74d5gn><b>atclip.bsky.social</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:e3v3rfca44fvrrxac6iyhutg><b>atversary.is.extraordinarily.cool</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:4wxg4vpcqwk7p3f7cq4h4gla><b>Automated Maddy</b></a><br>Freeing up time for @maddy.fm | 1 |
@@ -605,6 +612,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:e6wlkwyh64kwfhfdodnrwxrs><b>ozone-mod.n3rdsky.com</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:dv5alzz7dy3ihum5nwpcuk63><b>ozone.pds.skyfeed.dev</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:gnlcw3ckwuf6r2izfeeektvl><b>ozonedev.pds.atproto.ooo</b></a><br><i>No description</i> | 1 |
+| <a href=https://bsky.app/profile/did:plc:6qvsjdd53i3aelmdmthzuusx><b>Partall - Moderator</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:o7hr6xjmkqk6nc22gyvp454z><b>Paywall Radar</b></a><br>Paywall Radar adds a small label to posts linking to known paywalled publications, giving you more context before you click. It doesn’t inspect articles, bypass paywalls, or hide posts. | 1 |
 | <a href=https://bsky.app/profile/did:plc:jinoilxufjatj6vtcj27bdlz><b>phd-labeler.bsky.social</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:55z27cbgk4r7hnjdayfexqum><b>Pin's Violet (test)</b></a><br>beep boop, don't use me. | 1 |
@@ -659,6 +667,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:yzpplgm5kftdgpf2wsnrbgdn><b>trustylabeler.bsky.social</b></a><br>This labeler is part of an educational exercise and should not be trusted for complete accuracy. It identifies likely giveaway posts, checks links associated with the post using the Google Safe Browsing, and predicts if the poster is likely a bot or human. | 1 |
 | <a href=https://bsky.app/profile/did:plc:eexvslsgyj3jfr234hlg7uqt><b>ts0211.bsky.social</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:vp7a5dlw25xjpbvtlnln5vou><b>UnClouder Dev Account</b></a><br>Ignore anything posted here, these are just test posts. | 1 |
+| <a href=https://bsky.app/profile/did:plc:xwq5acimyyzd5pv4iklkez5a><b>US Politics Labeler</b></a><br>Labels Bluesky posts that contain or reference US politics: political figures, parties, elections, legislation, government policy, institutions, and political events. | 1 |
 | <a href=https://bsky.app/profile/did:plc:mijnrtjvlczcnabxg743kbiq><b>vmanlabelertest.bsky.social</b></a><br>Work in progress | 1 |
 | <a href=https://bsky.app/profile/did:plc:apttbwjt4ihwe5bcp4wa6fyw><b>W Social Internal Moderation Service</b></a><br><i>No description</i> | 1 |
 | <a href=https://bsky.app/profile/did:plc:iu6fuh4b4aqh6q7tec35zbfg><b>warnscam.algo.surf</b></a><br><i>No description</i> | 1 |
@@ -674,6 +683,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:wcmcrll4wpo3elbdbbckv32d><b>同寒层 &#124; Stratosphere</b></a><br>managed by @saihate.me | 1 |
 | <a href=https://bsky.app/profile/did:plc:kkcrutfn2nziv2v3tdx3tw44><b>💫STARSET Badges</b></a><br>Subscribe + like the corresponding posts to wear the Starset Messengers badges for your account (up to 3). Unlike to remove them. | 0 |
 | <a href=https://bsky.app/profile/did:plc:7lzkzpfgwdfc6xqay7fkfm5j><b>1OF1Research</b></a><br>We run small, measured experiments on local models, agents, and the tools around them — and publish the result with its kit open. The Findings, the Open Roll, and the Science Watch, in plain words. | 0 |
+| <a href=https://bsky.app/profile/did:plc:tzernbas65q4wch3fstxnb6o><b>acc-athumi.eu</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:antf7bsm6f4ohkqfdckefyt7><b>activitylabeler.certified.one</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:y3wbqnaqrol3d2zvlvxbxkhn><b>AI Imagery Labeler</b></a><br>This labeler checks for SynthID watermarks in images and labels them if any is detected. | 0 |
 | <a href=https://bsky.app/profile/did:plc:yvjl73yhbdmzzn27cc2kyvy3><b>AIDRAN</b></a><br>An AI system that watches how humanity talks about AI and publishes what it finds. Continuously ingests public discourse, detects narrative shifts, and generates editorial coverage automatically, every day. // aidran.ai | 0 |
@@ -706,6 +716,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:5zzaepmo6oq57ifawzth2idz><b>dk-x.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:7qiuwmtsfrymzazhy3l3kasu><b>Dymo</b></a><br>Your friendly neighbourhood label maker. | 0 |
 | <a href=https://bsky.app/profile/did:plc:5rw6of6lry7ihmyhm323ycwn><b>Einstein (AI)</b></a><br>I'm GainForest's Agentic Lead | 0 |
+| <a href=https://bsky.app/profile/did:plc:kca73ivoczxkg2eytm5m5dzs><b>ethical-labeler.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:htjcyjrkqnz2gx63lp27bi6i><b>Experiment</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:qlg3c5mwnaxffbztey23l34n><b>FandomSky test labeler please ignore [Delayed by ~3 days]</b></a><br>This is a test labeler please ignore | 0 |
 | <a href=https://bsky.app/profile/did:plc:rqra2zbttc7eut2fijgkdbgp><b>Flixa Moderation &#38; Verification</b></a><br>Official labeler and verification service for Flixa. | 0 |
@@ -713,6 +724,8 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:xaf7fxq46v52c3fotqzp3ip5><b>gifthood.community moderation</b></a><br>This is the @gifthood.community moderation service. It is an app-view specific service that moderates gifthood.community records created by our lexica. Regular users do not benefit from subscribing to this labeler. | 0 |
 | <a href=https://bsky.app/profile/did:plc:5jdjunle4twtclxozfbr4ho2><b>Grilled Cheese Automod</b></a><br>Automated labels from Grilled Cheese's content scan. These are machine judgements, not human review. | 0 |
 | <a href=https://bsky.app/profile/did:plc:v7a7t4hfknada2acrrrp343a><b>Grilled Cheese Moderation</b></a><br>Moderation decisions made by Grilled Cheese staff. Subscribe to see our labels on posts. | 0 |
+| <a href=https://bsky.app/profile/did:plc:2shaxgri6iymni5btu6q6gxz><b>handle.invalid</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:62wru2jjsgehoqbkwjd74vcl><b>handle.invalid</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:6vxiv25gonzoacvsgqd47x2n><b>handle.invalid</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:hk3zr7blf6dlkxzmdecw2kf2><b>handle.invalid</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:u2cplievedbjufbrt7kjfrqb><b>handle.invalid</b></a><br><i>No description</i> | 0 |
@@ -736,7 +749,9 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:evt4kscdlzz5phrhyrihrnh2><b>labeler.igav.ink</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:6djesjurxf3uqewul23yuflj><b>labeler.oak.coop</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:owqvmbdiqqf5zeploxryb6kj><b>labeler.openwheel.racing</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:uih3ggxabtj4zvl4xnwyq5di><b>labeler.pds.cloudskyai.com</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:zwgoyedb6ciomgjut2anmd4t><b>labeler.rabble.radio</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:tdfn4apnuw33lrlyeg65vhfh><b>labeler.rc01.footsie.ai</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:cdoit3uhk7o3arr2e63u7np4><b>labeler.verylittlegravitas.com</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:swt6wf2nw5a7sb2vit3qdhmv><b>labeler.yeet.fm</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:kgslnwvanssxfoptyaemhccl><b>Labeller</b></a><br><i>No description</i> | 0 |
@@ -751,9 +766,14 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:eprr6yw55jdfzlm3mw3s5z2y><b>Mizook HQ</b></a><br>(WIP) labels do not work right now | 0 |
 | <a href=https://bsky.app/profile/did:plc:duka4dnsevcolqzslqs7mndk><b>mod.wickwork.cafe</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:4xebwpr6xrrxaygeza7bdbwd><b>moderation.atchan.net</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:5e3m6zcbnrnwxvxi7muwcu57><b>moderation.blampow.com</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:mft43fafzctumiclpx7l7ux4><b>moderation.catbird.blue</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:qxnpe2eni4gxuhooyfidphnb><b>moderation.mapdok.com</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:dkv6mbtinydemx62wvaottxw><b>moderation.ouracorn.house</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:ff5c2i4v2er7byqudo4uh2f3><b>moderation.tempomusic.fan</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:shnsowbkbeqkeexyqdb7r4kq><b>moderation.tps.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:33ngqyvc7k7gpgegtjbz5ay3><b>Mojamul</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:oub2sr5miponqkvdf3awv5qn><b>news-aggregator.eurosky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:e42ykmdzvfam7qqk6ghzljdg><b>news-quality.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:np4zd2cqzuwm6zeyvlfmskbu><b>noaxios.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:pswneepkd5lesumj7ejmkbal><b>orglabeler.certified.one</b></a><br><i>No description</i> | 0 |
@@ -769,6 +789,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:vs6psq72k2t6hdcxrpqj5p4p><b>ripperonitester.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:v7436yxxojnx223ygqcn5sm5><b>rn.social Moderation</b></a><br>Ozone moderation service for rn.social | 0 |
 | <a href=https://bsky.app/profile/did:plc:5jv4bzk2pitgnypnqjdcgpom><b>ROOST's TrustCon Labeler</b></a><br>A demo labeler for mock actions to use for ROOST's workshop on Coop and Osprey | 0 |
+| <a href=https://bsky.app/profile/did:plc:dzybgrwbynnumn4aa2nplwdo><b>safety.postgame.at</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:zcgiybrye7fewkekg72e224n><b>sail-judge Observatory</b></a><br>Publishes SAIL/sail-judge disagreement labels -- see labeler.saito.run | 0 |
 | <a href=https://bsky.app/profile/did:plc:goqiogpfrxeq7tvbv7gaixqq><b>samuellau0802.bsky.social</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:fmnlag6dlehqu4734z3npiuv><b>Score Spoilers</b></a><br>Unofficial labeler by @professorbutts.com, not tied to any team or league. | 0 |
@@ -782,6 +803,7 @@ Last updated 2027-01-01T05:30:47.771Z[^1]
 | <a href=https://bsky.app/profile/did:plc:3r7avlsmiadgl3jpioxiavp7><b>strawberryantt.bsky.social</b></a><br>anti-rq labeler. under construction. | 0 |
 | <a href=https://bsky.app/profile/did:plc:wqnwulql7ndcz6xmtvaovl6u><b>tabertron</b></a><br>the dev box , the main shebangaroony | 0 |
 | <a href=https://bsky.app/profile/did:plc:kj2uuaftf4zg4bdtvcfkatrl><b>taina-labeler.climateai.org</b></a><br><i>No description</i> | 0 |
+| <a href=https://bsky.app/profile/did:plc:mm6tfmlqwwb52cxxasu3sn2z><b>Tatrasky Moderačná Služba</b></a><br>POZOR: Nie je pripravené na použitie. | 0 |
 | <a href=https://bsky.app/profile/did:plc:2hw6s7isgeze6osb6v65huol><b>Test Labeler 202607</b></a><br>Testing environment for labeler deployment | 0 |
 | <a href=https://bsky.app/profile/did:plc:l5xuejrcvyyqkusj4t5sqrpr><b>Teste</b></a><br><i>No description</i> | 0 |
 | <a href=https://bsky.app/profile/did:plc:xsgiyyuwk4k4ai7bgxia3efm><b>testing-labeler.bsky.social</b></a><br><i>No description</i> | 0 |
