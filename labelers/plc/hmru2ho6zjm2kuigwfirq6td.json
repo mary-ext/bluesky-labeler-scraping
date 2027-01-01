@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:hmru2ho6zjm2kuigwfirq6td/app.bsky.labeler.service/self",
-  "cid": "bafyreie4yoz6mooicft5hzwaxcmwcrlqxiqcwhwv6a5cvf6cqjdfaumoda",
+  "cid": "bafyreidvy3c2ppmgokzk65piemlcozfz4vul4voohv43zai7z5y2v6smqe",
   "creator": {
     "did": "did:plc:hmru2ho6zjm2kuigwfirq6td",
     "handle": "random-labeler.bsky.girigiribauer.com",
@@ -15,13 +15,26 @@
     },
     "labels": [],
     "createdAt": "2025-02-22T00:52:20.445Z",
-    "description": "毎日日本時間0時にランダムに大吉〜大凶までの7種類をラベル付けします\n\n【フォロー・フォロー解除】\n自身へのおみくじラベルの貼り付け・剥がし（剥がすのは日をまたいでから）\n【いいね】\n当日だけおみくじラベルの貼り付け、日をまたぐと勝手に剥がれます\n【ラベラーを登録する・登録を解除】\n（自分含む）ラベルの表示・非表示の切り替え\n\n何かあれば @girigiribauer.com まで（背景は Unsplash より）",
-    "indexedAt": "2026-02-18T08:21:13.546Z"
+    "description": "毎日0時（日本時間）に、大大吉〜大凶のおみくじをラベルで付けます\n\n【遊び方】2つとも必要です\n1. 「ラベラーを登録する」を押す → おみくじが見える\n2. 右上の「…」からフォローする → 毎日おみくじが付く\n\n【お試し】いいねすると、その日だけ付きます\n【やめるとき】フォローを外すと、次の0時に剥がれます\n\n何かあれば @girigiribauer.com まで（背景は Unsplash より）",
+    "indexedAt": "2026-12-31T07:14:58.246Z"
   },
-  "indexedAt": "2026-02-01T12:56:40.754Z",
+  "indexedAt": "2026-12-31T06:33:57.541Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
+      {
+        "blurs": "none",
+        "defaultSetting": "warn",
+        "identifier": "daidaikichi",
+        "locales": [
+          {
+            "description": "今日の運勢は大大吉！！万事よし！何をやってもうまくいく！！",
+            "lang": "ja",
+            "name": "大大吉"
+          }
+        ],
+        "severity": "inform"
+      },
       {
         "blurs": "none",
         "defaultSetting": "warn",
@@ -115,6 +128,7 @@
       }
     ],
     "labelValues": [
+      "daidaikichi",
       "daikichi",
       "kichi",
       "chukichi",

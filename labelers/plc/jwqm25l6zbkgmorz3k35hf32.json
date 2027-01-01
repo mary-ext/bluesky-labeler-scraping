@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:jwqm25l6zbkgmorz3k35hf32/app.bsky.labeler.service/self",
-  "cid": "bafyreic3p4uuucy2xbqkj4xbd6cmbkl2johac3vporrb6wwryc4xcmnd4i",
+  "cid": "bafyreihxl5snjlzuoyg2bqpfho7sqsvzz5533nc2prhpvetwma43kirlni",
   "creator": {
     "did": "did:plc:jwqm25l6zbkgmorz3k35hf32",
     "handle": "curationkeeper.bsky.social",
@@ -37,7 +37,7 @@
     "description": "Just experimenting with labellers 🙃\n\n.\n\n. Hey this is a temp long description to test out spacing for something",
     "indexedAt": "2026-12-05T22:27:15.754Z"
   },
-  "indexedAt": "2026-12-31T01:50:39.544Z",
+  "indexedAt": "2026-12-31T21:52:49.046Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -87,6 +87,20 @@
         "adultOnly": false,
         "blurs": "content",
         "defaultSetting": "ignore",
+        "identifier": "contains-pin-emoji",
+        "locales": [
+          {
+            "description": "Stopped - Kept for historical use",
+            "lang": "en",
+            "name": "Contains the emoji: 📌️"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "ignore",
         "identifier": "has-link-chaturbate",
         "locales": [
           {
@@ -119,7 +133,8 @@
       "contains-xwitter",
       "has-link-chaturbate",
       "has-link-twitch",
-      "has-link-x"
+      "has-link-x",
+      "contains-pin-emoji"
     ]
   },
   "reasonTypes": [
