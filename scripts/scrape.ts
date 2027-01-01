@@ -1,54 +1,30 @@
-import '@atcute/bluesky/lexicons';
+import pmap from 'p-map';
 
-import { simpleFetchHandler, XRPC } from '@atcute/client';
-import type { AppBskyLabelerDefs, At } from '@atcute/client/lexicons';
+import { fetchLabelerViews } from '../src/appview.ts';
+import { DISK_CONCURRENCY, MAX_REMOVAL_RATIO } from '../src/constants.ts';
+import { discoverLabelers } from '../src/discovery.ts';
+import { listStoredLabelers, removeLabeler, writeLabeler } from '../src/io.ts';
+import { generateMarkdown } from '../src/markdown.ts';
 
-const chunked = <T>(arr: T[], size: number): T[][] => {
-	const chunks: T[][] = [];
+const [stored, discovered] = await Promise.all([listStoredLabelers(), discoverLabelers()]);
 
-	for (let i = 0, il = arr.length; i < il; i += size) {
-		chunks.push(arr.slice(i, i + size));
-	}
+// stored labelers are looked up again even if no index lists them, as the AppView keeps serving labelers whose
+// PDS has gone away
+const dids = [...stored.union(discovered)];
+const views = await fetchLabelerViews(dids);
 
-	return chunks;
-};
+const served = new Set(views.map((view) => view.creator.did));
+const added = served.difference(stored);
+const removed = stored.difference(served);
 
-let dids: At.DID[];
+console.log(
+	`[appview] ${served.size}/${dids.length} labelers served (${added.size} added, ${removed.size} removed)`,
+);
 
-await Deno.remove('./labelers/', { recursive: true }).catch(() => {});
-await Deno.mkdir('./labelers/plc', { recursive: true });
-await Deno.mkdir('./labelers/web', { recursive: true });
-
-{
-	const resp = await fetch('https://blue.mackuba.eu/xrpc/blue.feeds.mod.getLabellers');
-	const json = await resp.json();
-
-	// deno-lint-ignore no-explicit-any
-	dids = json.labellers.map((labeler: any) => labeler.did);
+if (removed.size > stored.size * MAX_REMOVAL_RATIO) {
+	throw new Error(`refusing to remove ${removed.size} of ${stored.size} stored labelers`);
 }
 
-{
-	const rpc = new XRPC({
-		handler: simpleFetchHandler({ service: 'https://public.api.bsky.app' }),
-	});
-
-	await Promise.all(
-		chunked(dids, 10).map(async (chunk) => {
-			const { data } = await rpc.get('app.bsky.labeler.getServices', {
-				params: {
-					dids: chunk,
-					detailed: true,
-				},
-			});
-
-			const views = data.views as AppBskyLabelerDefs.LabelerViewDetailed[];
-
-			for (const view of views) {
-				const did = view.creator.did;
-				const filename = `./labelers/${did.slice(4).replaceAll(':', '/')}.json`;
-
-				await Deno.writeTextFile(filename, JSON.stringify(view, null, 2) + '\n');
-			}
-		}),
-	);
-}
+await pmap(views, writeLabeler, { concurrency: DISK_CONCURRENCY });
+await pmap(removed, removeLabeler, { concurrency: DISK_CONCURRENCY });
+await generateMarkdown(views);
