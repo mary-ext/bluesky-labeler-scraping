@@ -1,6 +1,6 @@
 {
   "uri": "at://did:plc:7c7tx56n64jhzezlwox5dja6/app.bsky.labeler.service/self",
-  "cid": "bafyreidjiejbeohlsm7djfjenhebo4yk57sgpp2vwhdscisq5q6mncchvi",
+  "cid": "bafyreiezxb3lzpltqucgy2qdylym3tlkrt6pkiwb47yo2bj6kpplyjduau",
   "creator": {
     "did": "did:plc:7c7tx56n64jhzezlwox5dja6",
     "handle": "lea.ac",
@@ -18,7 +18,7 @@
     "description": "A curated garden for researchers, built by researchers 🌱 Stay connected with your academic community via paper discussions, custom feeds, conference support, job and grant boards, and more  🌱 lea.ac",
     "indexedAt": "2026-12-31T03:34:52.349Z"
   },
-  "indexedAt": "2026-12-20T17:59:11.453Z",
+  "indexedAt": "2027-01-02T02:56:04.441Z",
   "labels": [],
   "policies": {
     "labelValueDefinitions": [
@@ -130,5 +130,29 @@
       "orcid",
       "openalex"
     ]
-  }
+  },
+  "reasonTypes": [
+    "com.atproto.moderation.defs#reasonSpam",
+    "tools.ozone.report.defs#reasonMisleadingSpam",
+    "com.atproto.moderation.defs#reasonRude",
+    "tools.ozone.report.defs#reasonHarassmentOther",
+    "tools.ozone.report.defs#reasonHarassmentTargeted",
+    "com.atproto.moderation.defs#reasonMisleading",
+    "tools.ozone.report.defs#reasonMisleadingOther",
+    "tools.ozone.report.defs#reasonMisleadingImpersonation",
+    "com.atproto.moderation.defs#reasonSexual",
+    "tools.ozone.report.defs#reasonSexualUnlabeled",
+    "tools.ozone.report.defs#reasonSexualOther",
+    "com.atproto.moderation.defs#reasonViolation",
+    "tools.ozone.report.defs#reasonRuleOther",
+    "com.atproto.moderation.defs#reasonOther",
+    "tools.ozone.report.defs#reasonOther"
+  ],
+  "subjectTypes": [
+    "account",
+    "record"
+  ],
+  "subjectCollections": [
+    "app.bsky.feed.post"
+  ]
 }

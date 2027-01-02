@@ -1,0 +1,73 @@
+{
+  "uri": "at://did:plc:xrxnlxohy2wdkycmtuusefvk/app.bsky.labeler.service/self",
+  "cid": "bafyreih63fzsqyc463qa2o5czp27j2ywziarlqgiznfzoghosau6zna7ui",
+  "creator": {
+    "did": "did:plc:xrxnlxohy2wdkycmtuusefvk",
+    "handle": "moderation.awoo.fm",
+    "displayName": "awoo.fm moderation",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xrxnlxohy2wdkycmtuusefvk/bafkreigq63jhh7fr2rkank6zwz7phvssi4dkhcyx56sowserhsi5v6ifh4",
+    "associated": {
+      "labeler": true,
+      "activitySubscription": {
+        "allowSubscriptions": "followers"
+      }
+    },
+    "labels": [],
+    "createdAt": "2027-01-01T22:22:58.547Z",
+    "description": "Official awoo.fm moderation service. \n\nTo report a post or account, use Report in the app. To appeal, use the app or email moderation@lunega.dev",
+    "indexedAt": "2027-01-01T22:22:58.547Z"
+  },
+  "indexedAt": "2027-01-01T23:04:24.653Z",
+  "labels": [],
+  "policies": {
+    "labelValueDefinitions": [
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "untrusted",
+        "locales": [
+          {
+            "description": "Suspected of faking plays or gaming charts.",
+            "lang": "en",
+            "name": "Untrusted"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "none",
+        "defaultSetting": "ignore",
+        "identifier": "hidden",
+        "locales": [
+          {
+            "description": "Spam or harassment.",
+            "lang": "en",
+            "name": "Hidden"
+          }
+        ],
+        "severity": "inform"
+      },
+      {
+        "adultOnly": false,
+        "blurs": "content",
+        "defaultSetting": "hide",
+        "identifier": "removed",
+        "locales": [
+          {
+            "description": "Removed from awoo.fm for repeated or serious abuse.",
+            "lang": "en",
+            "name": "Removed"
+          }
+        ],
+        "severity": "alert"
+      }
+    ],
+    "labelValues": [
+      "untrusted",
+      "hidden",
+      "removed"
+    ]
+  }
+}
